@@ -5,15 +5,19 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Testing in Pkl :: Pkl Docs</title>
     <link rel="canonical" href="https://pkl-lang.org/blog/testing-in-pkl.html">
-    <meta name="generator" content="Antora 3.1.7">
+    <meta name="generator" content="Antora 3.2.0">
     <link rel="stylesheet" href="../_/css/site.css">
+<link rel="stylesheet" href="../_/css/theme-vars.css">
+<link rel="stylesheet" href="../_/css/theme-switch.css">
 <link rel="stylesheet" href="../_/css/site-extra.css">
 <link rel="stylesheet" href="../_/css/search.css">
+<link rel="stylesheet" href="../_/css/syntax-highlights.css">
 <link rel="stylesheet" href="../_/css/vendor/tabs.css">
 <link rel="icon" type="image/svg+xml" href="../_/img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../_/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../_/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../_/img/favicon-16x16.png">
+<script src="../_/js/theme-switcher.js"></script>
   </head>
   <body class="article">
 <header class="header">
@@ -38,7 +42,14 @@
         </div>
       </div>
       <div class="navbar-end">
-        <a class="navbar-item" href="../main/current/index.html">Language</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a href="../main/current/index.html" class="navbar-link">Language</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="../main/current/introduction/index.html">Introduction</a>
+            <a class="navbar-item" href="../main/current/language-reference/index.html">Reference</a>
+            <a class="navbar-item" href="../main/current/pkl-cli/index.html">CLI</a>
+          </div>
+        </div>
         <div class="navbar-item has-dropdown is-hoverable">
           <a href="../main/current/language-bindings.html" class="navbar-link">Bindings</a>
           <div class="navbar-dropdown">
@@ -67,14 +78,15 @@
           <a href="../main/current/resources.html" class="navbar-link">Resources</a>
           <div class="navbar-dropdown">
             <a class="navbar-item" href="https://github.com/apple/pkl">GitHub</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/pkl/current/index.html">Standard Library</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/">Package Docs</a>
+            <a class="navbar-item" href="../package-docs/pkl/current/index.html">Standard Library</a>
+            <a class="navbar-item" href="../package-docs/">Package Docs</a>
             <a class="navbar-item" href="../main/current/style-guide/index.html">Style Guide</a>
+            <a class="navbar-item" href="../main/current/release-notes/index.html">Release Notes</a>
             <a class="navbar-item" href="../security.html">Security</a>
           </div>
         </div>
         <div class="navbar-item has-dropdown is-hoverable">
-          <a href="../main/current/community.html" class="navbar-link">Community</a>
+          <a href="../community.html" class="navbar-link">Community</a>
           <div class="navbar-dropdown is-right">
             <a class="navbar-item" href="https://github.com/apple/pkl/discussions" target="_blank">GitHub Discussions</a>
             <a class="navbar-item" href="../blog/index.html">Blog</a>
@@ -95,6 +107,21 @@
 <ul class="nav-list">
   <li class="nav-item" data-depth="0">
 <ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="authenticating-with-netrc.html">Authenticating with .netrc in Pkl</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="building-cli-tools-with-pkl.html">Building CLI Tools with Pkl</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="how-we-manage-github-actions.html">How we manage GitHub Actions</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="using-packages-in-air-gapped-environments.html">Using packages in air-gapped environments</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="know-your-place.html">Know Your Place</a>
+  </li>
   <li class="nav-item" data-depth="1">
     <a class="nav-link" href="using-types.html">Taking types to the next level</a>
   </li>
@@ -125,22 +152,46 @@
       <div class="title"><a href="../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../intellij/current/index.html">0.31.1</a>
+          <a href="../intellij/current/index.html">0.39</a>
         </li>
         <li class="version">
-          <a href="../intellij/0.30.1/index.html">0.30.1</a>
+          <a href="../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
-          <a href="../intellij/0.29.0/index.html">0.29.0</a>
+          <a href="../intellij/0.37/index.html">0.37</a>
         </li>
         <li class="version">
-          <a href="../intellij/0.28.0/index.html">0.28.0</a>
+          <a href="../intellij/0.36/index.html">0.36</a>
         </li>
         <li class="version">
-          <a href="../intellij/0.27.0/index.html">0.27.0</a>
+          <a href="../intellij/0.35/index.html">0.35</a>
         </li>
         <li class="version">
-          <a href="../intellij/0.26.0/index.html">0.26.0</a>
+          <a href="../intellij/0.34/index.html">0.34</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.33/index.html">0.33</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.32/index.html">0.32</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../intellij/0.26/index.html">0.26</a>
         </li>
       </ul>
     </li>
@@ -148,16 +199,34 @@
       <div class="title"><a href="../main/current/index.html">Main Project</a></div>
       <ul class="versions">
         <li class="version">
-          <a href="../main/latest/index.html">0.28.0-dev</a>
+          <a href="../main/latest/index.html">0.34.0-dev</a>
         </li>
         <li class="version is-latest">
-          <a href="../main/current/index.html">0.27.1</a>
+          <a href="../main/current/index.html">0.33</a>
         </li>
         <li class="version">
-          <a href="../main/0.26.3/index.html">0.26.3</a>
+          <a href="../main/0.32/index.html">0.32</a>
         </li>
         <li class="version">
-          <a href="../main/0.25.3/index.html">0.25.3</a>
+          <a href="../main/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../main/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../main/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../main/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../main/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../main/0.26/index.html">0.26</a>
+        </li>
+        <li class="version">
+          <a href="../main/0.25/index.html">0.25</a>
         </li>
       </ul>
     </li>
@@ -165,7 +234,7 @@
       <div class="title"><a href="../neovim/current/index.html">Neovim Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../neovim/current/index.html">0.6.0</a>
+          <a href="../neovim/current/index.html">0.6</a>
         </li>
       </ul>
     </li>
@@ -176,19 +245,72 @@
       <div class="title"><a href="../go/current/index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../go/current/index.html">0.9.0</a>
+          <a href="../go/current/index.html">0.15</a>
         </li>
         <li class="version">
-          <a href="../go/0.8.0/index.html">0.8.0</a>
+          <a href="../go/0.14/index.html">0.14</a>
         </li>
         <li class="version">
-          <a href="../go/0.7.0/index.html">0.7.0</a>
+          <a href="../go/0.13/index.html">0.13</a>
         </li>
         <li class="version">
-          <a href="../go/0.6.0/index.html">0.6.0</a>
+          <a href="../go/0.12/index.html">0.12</a>
         </li>
         <li class="version">
-          <a href="../go/0.5.3/index.html">0.5.3</a>
+          <a href="../go/0.11/index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../go/0.10/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../go/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../go/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../go/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../go/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../go/0.5/index.html">0.5</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../lsp/current/index.html">Pkl Language Server</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.2/index.html">0.2</a>
+        </li>
+        <li class="version">
+          <a href="../lsp/0.1/index.html">0.1</a>
         </li>
       </ul>
     </li>
@@ -196,18 +318,34 @@
       <div class="title"><a href="../swift/current/index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../swift/current/index.html">0.3.0</a>
+          <a href="../swift/current/index.html">0.11</a>
         </li>
         <li class="version">
-          <a href="../swift/0.2.3/index.html">0.2.3</a>
+          <a href="../swift/0.10/index.html">0.10</a>
         </li>
-      </ul>
-    </li>
-    <li class="component">
-      <div class="title"><a href="../lsp/current/index.html">pkl-lsp</a></div>
-      <ul class="versions">
-        <li class="version is-latest">
-          <a href="../lsp/current/index.html">0.1.2</a>
+        <li class="version">
+          <a href="../swift/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../swift/0.2/index.html">0.2</a>
         </li>
       </ul>
     </li>
@@ -218,10 +356,16 @@
       <div class="title"><a href="../spring/current/index.html">Spring Boot Integration</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../spring/current/index.html">0.16.0</a>
+          <a href="../spring/current/index.html">0.18</a>
         </li>
         <li class="version">
-          <a href="../spring/0.15.0/index.html">0.15.0</a>
+          <a href="../spring/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../spring/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../spring/0.15/index.html">0.15</a>
         </li>
       </ul>
     </li>
@@ -229,16 +373,37 @@
       <div class="title"><a href="../vscode/current/index.html">VS Code Extension</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../vscode/current/index.html">0.18.2</a>
+          <a href="../vscode/current/index.html">0.25</a>
         </li>
         <li class="version">
-          <a href="../vscode/0.17.0/index.html">0.17.0</a>
+          <a href="../vscode/0.24/index.html">0.24</a>
         </li>
         <li class="version">
-          <a href="../vscode/0.16.0/index.html">0.16.0</a>
+          <a href="../vscode/0.23/index.html">0.23</a>
         </li>
         <li class="version">
-          <a href="../vscode/0.11.0/index.html">0.11.0</a>
+          <a href="../vscode/0.22/index.html">0.22</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.21/index.html">0.21</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.20/index.html">0.20</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.19/index.html">0.19</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.18/index.html">0.18</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../vscode/0.11/index.html">0.11</a>
         </li>
       </ul>
     </li>
@@ -257,7 +422,7 @@
     <li><a href="testing-in-pkl.html">Testing in Pkl</a></li>
   </ul>
 </nav>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-lang.org/edit/main/blog/modules/ROOT/pages/testing-in-pkl.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/kelvinelove/pkl-lang.org/edit/main/blog/modules/ROOT/pages/testing-in-pkl.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -307,9 +472,9 @@ They are useful for unit tests, where the behavior of functions, types, or any e
 
 <span class="hljs-property">facts</span> <span class="hljs-punctuation">{</span>
   [<span class="hljs-string">&quot;one&quot;</span><span class="hljs-punctuation">]</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-number">1</span><span class="hljs-punctuation">.</span><span class="hljs-property">isOdd</span>
+    <span class="hljs-number">1</span><span class="hljs-punctuation">.</span><span class="hljs-variable">isOdd</span>
     <span class="hljs-number">1</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">isBetween</span><span class="hljs-punctuation">(</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span> <span class="hljs-number">3</span><span class="hljs-punctuation">)</span>
-    <span class="hljs-number">1</span> <span class="hljs-operator">==</span> <span class="hljs-number">2</span>
+    <span class="hljs-number">1</span> <span class="hljs-operator">+</span> <span class="hljs-number">5</span> <span class="hljs-operator">==</span> <span class="hljs-number">3</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
 </div>
@@ -319,14 +484,19 @@ They are useful for unit tests, where the behavior of functions, types, or any e
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">$ pkl test math.pkl
-module test
+<pre class="highlightjs highlight"><code class="language-text hljs" data-lang="text">module math
   facts
-    ✘ one
-       1 == 2 (file:///math.pkl, line 7)
+    <span style="color:var(--ansi-red, #cc0000);">✘ </span><span style="opacity:var(--ansi-dim-opacity, 0.7);">one</span>
+       1 + 5 == 3 <span style="opacity:var(--ansi-dim-opacity, 0.7);">(file:///math.pkl, line 7</span><span style="opacity:var(--ansi-dim-opacity, 0.7);">)</span>
+         <span style="opacity:var(--ansi-dim-opacity, 0.7);">│</span>   <span style="opacity:var(--ansi-dim-opacity, 0.7);">│</span>
+         <span style="color:var(--ansi-green, #4e9a06);">6</span>   <span style="color:var(--ansi-cyan, #06989a);">false</span>
 
-0.0% tests pass [1/1 failed], 66.7% asserts pass [1/3 failed]</code></pre>
+<span style="color:var(--ansi-red, #cc0000);">0.0% tests pass</span> [1/1 failed], <span style="color:var(--ansi-red, #cc0000);">66.6% asserts pass</span> [1/3 failed]</code></pre>
 </div>
+</div>
+<div class="paragraph">
+<p>Test failures show a <em>power assertion</em> about the failing test (introduced in Pkl 0.31).
+This is a diagram that displays the values produced by sub-expressions in the test.</p>
 </div>
 <div class="paragraph">
 <p><code>facts</code> in Pkl are most useful for writing fine-grained assertions about specific behavior of your code.</p>
@@ -340,12 +510,12 @@ module test
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-property">facts</span> <span class="hljs-punctuation">{</span>
   [<span class="hljs-string">&quot;encode&quot;</span><span class="hljs-punctuation">]</span> <span class="hljs-punctuation">{</span>
     <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;https://example.com/some path&quot;</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-string">&quot;https://example.com/some%20path&quot;</span>
-    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-property">alphaLower</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-property">alphaLower</span>
-    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-property">alphaUpper</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-property">alphaUpper</span>
-    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-property">nums</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-property">nums</span>
+    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span>alphaLower<span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> alphaLower
+    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span>alphaUpper<span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> alphaUpper
+    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span>nums<span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> nums
 
     <span class="hljs-keyword">local</span> <span class="hljs-property">safeChars</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;!#$&amp;&#39;()*+,-./:;=?@_~&quot;</span>
-    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-property">safeChars</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-property">safeChars</span>
+    <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span>safeChars<span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> safeChars
     <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;<span class="hljs-char escape_">\u{ffff}</span>&quot;</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-string">&quot;%EF%BF%BF&quot;</span>
     <span class="hljs-title class_">URI</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">encode</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;🏀&quot;</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">==</span> <span class="hljs-string">&quot;%F0%9F%8F%80&quot;</span>
   <span class="hljs-punctuation">}</span><span class="hljs-punctuation"></span></code></pre>
@@ -376,7 +546,7 @@ For simplicity&#8217;s sake, we are just declaring it as a local class.</p>
 
   <span class="hljs-property">lastName</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">String</span>
 
-  <span class="hljs-property">fullName</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">String</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;<span class="hljs-subst"><span class="hljs-char escape_">\(</span><span class="hljs-property">firstName</span><span class="hljs-char escape_">)</span></span> <span class="hljs-subst"><span class="hljs-char escape_">\(</span><span class="hljs-property">lastName</span><span class="hljs-char escape_">)</span></span>&quot;</span>
+  <span class="hljs-property">fullName</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">String</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;<span class="hljs-subst"><span class="hljs-char escape_">\(</span>firstName<span class="hljs-char escape_">)</span></span> <span class="hljs-subst"><span class="hljs-char escape_">\(</span>lastName<span class="hljs-char escape_">)</span></span>&quot;</span>
 <span class="hljs-punctuation">}</span>
 
 <span class="hljs-property">examples</span> <span class="hljs-punctuation">{</span>
@@ -442,11 +612,11 @@ The directory tree now looks like this:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">module test
+<pre class="highlightjs highlight"><code class="language-text hljs" data-lang="text">module person
   examples
-    ✔ person
+    <span style="color:var(--ansi-green, #4e9a06);">✔ </span><span style="opacity:var(--ansi-dim-opacity, 0.7);">person</span>
 
-100.0% tests pass [1 passed], 100.0% asserts pass [1 passed]</code></pre>
+<span style="color:var(--ansi-green, #4e9a06);">100.0% tests pass</span> [1 passed], <span style="color:var(--ansi-green, #4e9a06);">100.0% asserts pass</span> [1 passed]</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -470,24 +640,24 @@ The directory tree now looks like this:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">module test
+<pre class="highlightjs highlight"><code class="language-text hljs" data-lang="text">module person
   examples
-    ✘ person
-       #0: (file:///test.pkl, line 13)
-         Expected: (file:///test.pkl-expected.pcf, line 3)
-         new {
-           firstName = "Johnny"
-           lastName = "Appleseed"
-           fullName = "Johnny Appleseed"
-         }
-         Actual: (file:///test.pkl-actual.pcf, line 3)
-         new {
-           firstName = "Sally"
-           lastName = "Appleseed"
-           fullName = "Sally Appleseed"
-         }
+    <span style="color:var(--ansi-red, #cc0000);">✘ </span><span style="opacity:var(--ansi-dim-opacity, 0.7);">person</span>
+       <span style="opacity:var(--ansi-dim-opacity, 0.7);">#0: </span><span style="color:var(--ansi-red, #cc0000);opacity:var(--ansi-dim-opacity, 0.7);">(file:///person.pkl, line 13</span><span style="color:var(--ansi-red, #cc0000);opacity:var(--ansi-dim-opacity, 0.7);">)</span><span style="color:var(--ansi-red, #cc0000);">
+         Expected: </span><span style="color:var(--ansi-red, #cc0000);opacity:var(--ansi-dim-opacity, 0.7);">(file:///person.pkl-expected.pcf, line 3</span><span style="color:var(--ansi-red, #cc0000);opacity:var(--ansi-dim-opacity, 0.7);">)</span><span style="color:var(--ansi-red, #cc0000);">
+         </span><span style="color:var(--ansi-red, #cc0000);font-weight:var(--ansi-bold-font-weight, 600);">new {
+           firstName = &quot;Johnny&quot;
+           lastName = &quot;Appleseed&quot;
+           fullName = &quot;Johnny Appleseed&quot;
+         }</span><span style="color:var(--ansi-red, #cc0000);">
+         Actual: </span><span style="color:var(--ansi-red, #cc0000);opacity:var(--ansi-dim-opacity, 0.7);">(file:///person.pkl-actual.pcf, line 3</span><span style="color:var(--ansi-red, #cc0000);opacity:var(--ansi-dim-opacity, 0.7);">)</span><span style="color:var(--ansi-red, #cc0000);">
+         </span><span style="color:var(--ansi-red, #cc0000);font-weight:var(--ansi-bold-font-weight, 600);">new {
+           firstName = &quot;Sally&quot;
+           lastName = &quot;Appleseed&quot;
+           fullName = &quot;Sally Appleseed&quot;
+         }</span>
 
-0.0% tests pass [1/1 failed], 0.0% asserts pass [1/1 failed]</code></pre>
+<span style="color:var(--ansi-red, #cc0000);">0.0% tests pass</span> [1/1 failed], <span style="color:var(--ansi-red, #cc0000);">0.0% asserts pass</span> [1/1 failed]</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -533,7 +703,7 @@ The directory tree now looks like this:</p>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-none hljs">$ pkl test person.pkl --overwrite
-module test
+module person
   examples
     ✍️ person
 
@@ -559,7 +729,7 @@ It defines some converters for <code>DataSize</code> and <code>Duration</code>, 
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">module</span> <span class="hljs-title class_">Logger</span>
 
 <span class="hljs-comment">/// The list of targets to send log output to.</span>
-<span class="hljs-property">targets</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Listing</span><span class="hljs-punctuation">&lt;</span><span class="hljs-title class_">LogTarget</span><span class="hljs-punctuation">&gt;</span>
+<span class="hljs-property">targets</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Listing</span><span class="hljs-operator">&lt;</span><span class="hljs-title class_">LogTarget</span><span class="hljs-operator">&gt;</span>
 
 <span class="hljs-keyword">abstract</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">LogTarget</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-comment">/// The logging level to write at.</span>
@@ -585,8 +755,8 @@ It defines some converters for <code>DataSize</code> and <code>Duration</code>, 
 <span class="hljs-property">output</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">renderer</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">YamlRenderer</span> <span class="hljs-punctuation">{</span>
     <span class="hljs-property">converters</span> <span class="hljs-punctuation">{</span>
-      [<span class="hljs-title class_">DataSize</span><span class="hljs-punctuation">]</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">it</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> <span class="hljs-string">&quot;<span class="hljs-subst"><span class="hljs-char escape_">\(</span><span class="hljs-params">it</span><span class="hljs-punctuation">.</span><span class="hljs-property">unit</span><span class="hljs-char escape_">)</span></span><span class="hljs-subst"><span class="hljs-char escape_">\(</span><span class="hljs-params">it</span><span class="hljs-punctuation">.</span><span class="hljs-property">value</span><span class="hljs-char escape_">)</span></span>&quot;</span>
-      [<span class="hljs-title class_">Duration</span><span class="hljs-punctuation">]</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">it</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> <span class="hljs-params">it</span><span class="hljs-punctuation">.</span><span class="hljs-property">isoString</span>
+      [<span class="hljs-title class_">DataSize</span><span class="hljs-punctuation">]</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">it</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> <span class="hljs-string">&quot;<span class="hljs-subst"><span class="hljs-char escape_">\(</span>it<span class="hljs-punctuation">.</span><span class="hljs-variable">unit</span><span class="hljs-char escape_">)</span></span><span class="hljs-subst"><span class="hljs-char escape_">\(</span>it<span class="hljs-punctuation">.</span><span class="hljs-variable">value</span><span class="hljs-char escape_">)</span></span>&quot;</span>
+      [<span class="hljs-title class_">Duration</span><span class="hljs-punctuation">]</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">it</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> it<span class="hljs-punctuation">.</span><span class="hljs-variable">isoString</span>
     <span class="hljs-punctuation">}</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
@@ -606,7 +776,7 @@ We&#8217;d also like to provide some sample code for our users, that demonstrate
 
 <span class="hljs-property">targets</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-keyword">new</span> <span class="hljs-title class_">RotatingFileTarget</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-property">maxSize</span> <span class="hljs-operator">=</span> <span class="hljs-number">5</span><span class="hljs-punctuation">.</span><span class="hljs-property">mb</span>
+    <span class="hljs-property">maxSize</span> <span class="hljs-operator">=</span> <span class="hljs-number">5</span><span class="hljs-punctuation">.</span><span class="hljs-variable">mb</span>
     <span class="hljs-property">directory</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;/vat/etc/log&quot;</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
@@ -619,7 +789,7 @@ We&#8217;d also like to provide some sample code for our users, that demonstrate
 
 <span class="hljs-property">targets</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-keyword">new</span> <span class="hljs-title class_">NetworkLogTarget</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-property">timeout</span> <span class="hljs-operator">=</span> <span class="hljs-number">5</span><span class="hljs-punctuation">.</span><span class="hljs-property">s</span>
+    <span class="hljs-property">timeout</span> <span class="hljs-operator">=</span> <span class="hljs-number">5</span><span class="hljs-punctuation">.</span><span class="hljs-variable">s</span>
     <span class="hljs-property">connectionString</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;https://example.com/foo/bar&quot;</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
@@ -631,16 +801,16 @@ We&#8217;d also like to provide some sample code for our users, that demonstrate
 <div class="listingblock">
 <div class="title">tests/Logger.pkl</div>
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">module</span> <span class="hljs-property">tests</span><span class="hljs-punctuation">.</span><span class="hljs-title class_">Logger</span>
+<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">module</span> tests<span class="hljs-punctuation">.</span><span class="hljs-title class_">Logger</span>
 
 <span class="hljs-keyword">amends</span> <span class="hljs-string">&quot;pkl:test&quot;</span>
 
-<span class="hljs-keyword">import*</span> <span class="hljs-string">&quot;../examples/*.pkl&quot;</span> <span class="hljs-keyword">as</span> <span class="hljs-property">allExamples</span>
+<span class="hljs-keyword">import*</span> <span class="hljs-string">&quot;../examples/*.pkl&quot;</span> <span class="hljs-keyword">as</span> allExamples
 
 <span class="hljs-property">examples</span> <span class="hljs-punctuation">{</span>
-  <span class="hljs-keyword">for</span> <span class="hljs-punctuation">(</span><span class="hljs-property">key</span> <span class="hljs-keyword">in</span> <span class="hljs-property">allExamples</span><span class="hljs-punctuation">.</span><span class="hljs-property">keys</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="1"></i><b>(1)</b>
-    [<span class="hljs-property">key</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">drop</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;../examples/&quot;</span><span class="hljs-punctuation">.</span><span class="hljs-property">length</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">replaceLast</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;pkl&quot;</span><span class="hljs-punctuation">,</span> <span class="hljs-string">&quot;yml&quot;</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">]</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="2"></i><b>(2)</b>
-      <span class="hljs-property">allExamples</span>[<span class="hljs-property">key</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">.</span><span class="hljs-property">output</span><span class="hljs-punctuation">.</span><span class="hljs-property">text</span>
+  <span class="hljs-keyword">for</span> <span class="hljs-punctuation">(</span>key <span class="hljs-keyword">in</span> allExamples<span class="hljs-punctuation">.</span><span class="hljs-variable">keys</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="1"></i><b>(1)</b>
+    [key<span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">drop</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;../examples/&quot;</span><span class="hljs-punctuation">.</span><span class="hljs-variable">length</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">replaceLast</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;pkl&quot;</span><span class="hljs-punctuation">,</span> <span class="hljs-string">&quot;yml&quot;</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">]</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="2"></i><b>(2)</b>
+      allExamples[key<span class="hljs-punctuation">]</span><span class="hljs-punctuation">.</span><span class="hljs-variable">output</span><span class="hljs-punctuation">.</span><span class="hljs-variable">text</span>
     <span class="hljs-punctuation">}</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
@@ -718,7 +888,7 @@ If <code>pkl test</code> is run without any input source modules, it will run al
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">amends</span> <span class="hljs-string">&quot;pkl:Project&quot;</span>
 
 <span class="hljs-property">tests</span> <span class="hljs-punctuation">{</span>
-  ...<span class="hljs-built_in">import*</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;tests/**.pkl&quot;</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">.</span><span class="hljs-property">keys</span>
+  ...<span class="hljs-keyword">import*</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;tests/**.pkl&quot;</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">.</span><span class="hljs-variable">keys</span>
 <span class="hljs-punctuation">}</span></code></pre>
 </div>
 </div>
@@ -736,51 +906,24 @@ When publishing a new version of the same package, running <code>apiTests</code>
 </div>
 </div>
 </div>
-<div class="sect1">
-<h2 id="future-improvements-power-assertions"><a class="anchor" href="#future-improvements-power-assertions"></a><a class="link" href="#future-improvements-power-assertions">Future improvements: power assertions</a></h2>
-<div class="sectionbody">
-<div class="paragraph">
-<p>Testing in Pkl is already tremendously useful.
-With that said, there is still room improvements.</p>
-</div>
-<div class="paragraph">
-<p>One feature that we would like to implement is power assert style reporting.
-Power assertions are a form of reporting that displays a diagram that shows parts of the syntax tree, and their resolved values.</p>
-</div>
-<div class="paragraph">
-<p>A power-assertion report might look like:</p>
-</div>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">module test
-  facts
-    ✘ math
-        num1 == num2
-         |   |   |
-         | false |
-         1       2</code></pre>
-</div>
-</div>
-<div class="paragraph">
-<p>This feature improves the developer experience when testing <a href="#facts">facts</a>.
-Currently, only the expression is printed, as well as a report that the test failed.</p>
-</div>
-<div class="paragraph">
-<p>In lieu of this feature, <a href="https://pkl-lang.org/main/current/language-reference/index.html#debugging"><code>trace()</code></a> expressions can be used to add more debugging output.</p>
-</div>
-<div class="paragraph">
-<p>Frameworks that provide power assertions include <a href="https://github.com/spockframework/spock">Spock</a>, <a href="https://github.com/power-assert-js/power-assert">power-assert-js</a>, and <a href="https://github.com/kishikawakatsumi/swift-power-assert">swift-power-assert</a>.</p>
-</div>
-</div>
-</div>
 </article>
   </div>
 </main>
 </div>
 <footer class="footer">
-  <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+  <div class="footer-content">
+    <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+    <div class="theme-selector">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select" class="theme-dropdown">
+        <option value="system">💻 System</option>
+        <option value="light">☀️ Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+    </div>
+  </div>
 </footer>
-<script src="../_/js/site.js"></script>
+<script id="site-script" src="../_/js/site.js" data-ui-root-path="../_"></script>
 <script src="../_/js/site-support.js"></script>
 <script async src="../_/js/vendor/highlight.js"></script>
 <script async src="../_/js/vendor/tabs.js"></script>

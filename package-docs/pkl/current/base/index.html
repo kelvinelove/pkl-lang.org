@@ -1,24 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
   <head>
-    <title>base (pkl:0.27.1) • Packages</title>
+    <meta charset="UTF-8">
+    <title>base (pkl:0.33.1) • Packages</title>
     <script src="../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../data/pkl/_/base/index.json" with { type: "json" }
+      import perPackageVersionData from "../../../data/pkl/0.33.1/base/index.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "0.33.1");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
     <script src="../../../scripts/scroll-into-view.min.js" defer="defer"></script>
-    <script src="../../../data/pkl/0.27.1/base/index.js" defer="defer"></script>
     <link href="../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../../../images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../../../images/favicon-16x16.png">
-    <meta charset="UTF-8">
   </head>
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../index.html">Packages</a></div>
-      <div id="search"><i id="search-icon" class="material-icons">search</i><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.27.1" data-package-url-prefix="../" data-module-name="pkl.base" data-root-url-prefix="../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.33.1" data-package-url-prefix="../" data-module-name="pkl.base" data-root-url-prefix="../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../index.html">pkl</a>
-      <h1 id="declaration-title">pkl.base<span id="declaration-version">0.27.1</span></h1>
+      <h1 id="declaration-title">pkl.base<span id="declaration-version">0.33.1</span></h1>
       <ul class="member-group-links">
         <li><a href="#_overview">Overview</a></li>
         <li><a href="#_properties">Properties</a></li>
@@ -34,10 +41,10 @@
           <dt class="">Module URI:</dt>
           <dd><span class="import-uri">pkl:base</span><i class="copy-uri-button material-icons">content_copy</i></dd>
           <dt class="">Pkl version:</dt>
-          <dd>0.27.0 or higher</dd>
-          <dt class="runtime-data hidden">Known subtypes:</dt>
+          <dd>0.33.1 or higher</dd>
+          <dt class="runtime-data hidden">Known subtypes in package:</dt>
           <dd id="known-subtypes" class="runtime-data hidden"></dd>
-          <dt class="runtime-data hidden">Known usages:</dt>
+          <dt class="runtime-data hidden">Known usages in package:</dt>
           <dd id="known-usages" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">All versions:</dt>
           <dd id="known-versions" class="runtime-data hidden"></dd>
@@ -57,7 +64,8 @@
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">output</span>: <a href="ModuleOutput.html" class="name-ref">ModuleOutput</a><span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>The output of this module.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Defaults to all module properties rendered as either Pcf or the format specified on the command line.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Defaults to all module properties rendered as either Pcf or the format specified on the
+command line.</p></div>
               </div>
             </div>
           </li>
@@ -98,7 +106,7 @@
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a><span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a>&lt;this&gt;<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns the class of <code>this</code>.</p></div>
               </div>
             </div>
@@ -125,9 +133,10 @@
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="index.html#NonNull" class="name-ref">NonNull</a>) -&gt; <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (this) -&gt; <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns <code>this |&gt; transform</code> if <code>this</code> is non-null, and <code>null</code> otherwise.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's <code>map</code> and <code>flatMap</code> methods.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's
+<code>map</code> and <code>flatMap</code> methods.</p></div>
               </div>
             </div>
           </li>
@@ -207,10 +216,12 @@
                 <div class="member-signature"><span class="name-decl">relativePathTo</span>(<span class="param1">other</span>: <a href="Module.html" class="name-ref">Module</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="String.html" class="name-ref">String</a>&gt;<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns the relative, descendent directory path between this module and <code>other</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Throws if no such path exists.</p>
-<p>For example, if module <code>mod1</code> has path <code>/dir1/mod1.pkl</code>, and module <code>mod2</code> has path <code>/dir1/dir2/dir3/mod2.pkl</code>,
-then <code>mod1.relativePathTo(mod2)</code> will return <code>List(&quot;dir2&quot;, &quot;dir3&quot;)</code>.</p>
-<p>A common use case is to compute the directory path between a template located at the root of a hierarchy
-(say <code>rootModule.pkl</code>) and the currently evaluated module (accessible via the <code>module</code> keyword):</p>
+<p>For example, if module <code>mod1</code> has path <code>/dir1/mod1.pkl</code>, and module <code>mod2</code> has path
+<code>/dir1/dir2/dir3/mod2.pkl</code>, then <code>mod1.relativePathTo(mod2)</code> will return
+<code>List(&quot;dir2&quot;, &quot;dir3&quot;)</code>.</p>
+<p>A common use case is to compute the directory path between a template located at the root of a
+hierarchy (say <code>rootModule.pkl</code>) and the currently evaluated module (accessible via the
+<code>module</code> keyword):</p>
 <pre><code>import &quot;rootModule.pkl&quot; // self-import
 path = rootModule.relativePathTo(module)
 </code></pre></div>
@@ -354,7 +365,23 @@ Set(&quot;one&quot;, &quot;two&quot;, &quot;three&quot;).contains(&quot;two&quot
 Facts:</p>
 <pre><code>Map().isEmpty
 Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).keys == Set(&quot;name&quot;, &quot;age&quot;)
-Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&quot;Pigeon&quot;, 42)
+Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == List(&quot;Pigeon&quot;, 42)
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="Bytes()" class="anchor"> </div>
+            <div id="Bytes().values" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#Bytes()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">Bytes</span>(<span class="param1">values</span>: <a href="VarArgs.html" class="name-ref">VarArgs</a>&lt;<a href="index.html#UInt8" class="name-ref">UInt8</a>&gt;): <a href="Bytes.html" class="name-ref">Bytes</a></div>
+                <div class="doc-comment"><p>Creates <a href="Bytes.html"><code>Bytes</code></a> from the given numbers.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Examples:</p>
+<pre><code>bytes = Bytes(0x1, 0x2, 0x3, 0x4)
 </code></pre></div>
               </div>
             </div>
@@ -546,14 +573,50 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
             </div>
           </li>
           <li>
+            <div id="BaseValueRenderer" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#BaseValueRenderer">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">abstract class </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a href="BaseValueRenderer.html" class="name-decl">BaseValueRenderer</a></div>
+                <div class="doc-comment"><p>Base class for rendering Pkl values in some output format.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="ConvertProperty" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#ConvertProperty">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">open class </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a href="ConvertProperty.html" class="name-decl">ConvertProperty</a> extends <a href="Annotation.html" class="name-ref">Annotation</a></div>
+                <div class="doc-comment"><p>Conversion to be applied to properties when rendered through <a href="BaseValueRenderer.html"><code>BaseValueRenderer</code></a>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="ValueRenderer" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#ValueRenderer">link</a>
               <div class="member-left">
                 <div class="member-modifiers">abstract class </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><a href="ValueRenderer.html" class="name-decl">ValueRenderer</a></div>
-                <div class="doc-comment"><p>Base class for rendering Pkl values in some output format.</p></div>
+                <div class="member-signature"><a href="ValueRenderer.html" class="name-decl">ValueRenderer</a> extends <a href="BaseValueRenderer.html" class="name-ref">BaseValueRenderer</a></div>
+                <div class="doc-comment"><p>Base class for rendering Pkl values in some textual output format.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="BytesRenderer" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#BytesRenderer">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">abstract class </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a href="BytesRenderer.html" class="name-decl">BytesRenderer</a> extends <a href="BaseValueRenderer.html" class="name-ref">BaseValueRenderer</a></div>
+                <div class="doc-comment"><p>Base class for rendering Pkl values in some binary output format.</p></div>
               </div>
             </div>
           </li>
@@ -625,7 +688,8 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="PListRenderer.html" class="name-decl">PListRenderer</a> extends <a href="ValueRenderer.html" class="name-ref">ValueRenderer</a></div>
-                <div class="doc-comment"><p>Renders values as <a href="https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/PropertyLists/UnderstandXMLPlist/UnderstandXMLPlist.html">XML property lists</a>.</p></div>
+                <div class="doc-comment"><p>Renders values as
+<a href="https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/PropertyLists/UnderstandXMLPlist/UnderstandXMLPlist.html">XML property lists</a>.</p></div>
               </div>
             </div>
           </li>
@@ -637,7 +701,8 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="PropertiesRenderer.html" class="name-decl">PropertiesRenderer</a> extends <a href="ValueRenderer.html" class="name-ref">ValueRenderer</a></div>
-                <div class="doc-comment"><p>Renders values as <a href="https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html">Java Properties</a>.</p></div>
+                <div class="doc-comment"><p>Renders values as
+<a href="https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html">Java Properties</a>.</p></div>
               </div>
             </div>
           </li>
@@ -973,7 +1038,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="Set.html" class="name-decl">Set</a>&lt;out <a class="param1">Element</a>&gt; extends <a href="Collection.html" class="name-ref">Collection</a>&lt;<a href="Set.html#Element" class="name-ref">Element</a>&gt;</div>
-                <div class="doc-comment"><p>An unordered collection of unique elements.</p></div>
+                <div class="doc-comment"><p>A collection of unique elements.</p></div>
               </div>
             </div>
           </li>
@@ -985,7 +1050,19 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="Map.html" class="name-decl">Map</a>&lt;out <a class="param1">Key</a>, out <a class="param2">Value</a>&gt; extends <a href="Any.html" class="name-ref">Any</a></div>
-                <div class="doc-comment"><p>An unordered mapping from keys to values.</p></div>
+                <div class="doc-comment"><p>A mapping from keys to values.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="Bytes" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#Bytes">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">external class </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a href="Bytes.html" class="name-decl">Bytes</a> extends <a href="Any.html" class="name-ref">Any</a></div>
+                <div class="doc-comment"><p>A sequence of <a href="index.html#UInt8"><code>UInt8</code></a> values.</p></div>
               </div>
             </div>
           </li>
@@ -1015,7 +1092,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#Int8" class="name-decl">Int8</a> = <a href="Int.html" class="name-ref">Int</a>(isBetween(-128, 127))</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <a href="not_found"><code>math.minInt8</code></a>..<a href="not_found"><code>math.maxInt8</code></a>.</p></div>
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <a href="../math/index.html#minInt8"><code>math.minInt8</code></a>..<a href="../math/index.html#maxInt8"><code>math.maxInt8</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -1027,7 +1104,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#Int16" class="name-decl">Int16</a> = <a href="Int.html" class="name-ref">Int</a>(isBetween(-32768, 32767))</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <a href="not_found"><code>math.minInt16</code></a>..<a href="not_found"><code>math.maxInt16</code></a>.</p></div>
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <a href="../math/index.html#minInt16"><code>math.minInt16</code></a>..<a href="../math/index.html#maxInt16"><code>math.maxInt16</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -1039,7 +1116,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#Int32" class="name-decl">Int32</a> = <a href="Int.html" class="name-ref">Int</a>(isBetween(-2147483648, 2147483647))</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <a href="not_found"><code>math.minInt32</code></a>..<a href="not_found"><code>math.maxInt32</code></a>.</p></div>
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <a href="../math/index.html#minInt32"><code>math.minInt32</code></a>..<a href="../math/index.html#maxInt32"><code>math.maxInt32</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -1051,7 +1128,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#UInt8" class="name-decl">UInt8</a> = <a href="Int.html" class="name-ref">Int</a>(isBetween(0, 255))</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="not_found"><code>math.maxUInt8</code></a>.</p></div>
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="../math/index.html#maxUInt8"><code>math.maxUInt8</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -1063,7 +1140,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#UInt16" class="name-decl">UInt16</a> = <a href="Int.html" class="name-ref">Int</a>(isBetween(0, 65535))</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="not_found"><code>math.maxUInt16</code></a>.</p></div>
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="../math/index.html#maxUInt16"><code>math.maxUInt16</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -1075,7 +1152,7 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#UInt32" class="name-decl">UInt32</a> = <a href="Int.html" class="name-ref">Int</a>(isBetween(0, 4294967295))</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="not_found"><code>math.maxUInt32</code></a>.</p></div>
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="../math/index.html#maxUInt32"><code>math.maxUInt32</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -1087,8 +1164,8 @@ Map(&quot;name&quot;, &quot;Pigeon&quot;, &quot;age&quot;, 42).values == Set(&qu
               </div>
               <div class="member-main">
                 <div class="member-signature"><a href="index.html#UInt" class="name-decl">UInt</a> = <a href="Int.html" class="name-ref">Int</a>(isPositive)</div>
-                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="not_found"><code>math.maxUInt</code></a>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Note that <a href="not_found"><code>math.maxUInt</code></a> is equal to <a href="not_found"><code>math.maxInt</code></a>,
+                <div class="doc-comment"><p>An <a href="Int.html"><code>Int</code></a> value in range <code>0</code>..<a href="../math/index.html#maxUInt"><code>math.maxUInt</code></a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Note that <a href="../math/index.html#maxUInt"><code>math.maxUInt</code></a> is equal to <a href="../math/index.html#maxInt"><code>math.maxInt</code></a>,
 not <code>maxInt * 2 + 1</code> as one might expect.
 That is, <code>UInt</code> has half the range of <a href="Int.html"><code>Int</code></a>.</p></div>
               </div>
@@ -1119,13 +1196,30 @@ That is, <code>UInt</code> has half the range of <a href="Int.html"><code>Int</c
             </div>
           </li>
           <li>
+            <div id="Charset" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#Charset">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">typealias </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a href="index.html#Charset" class="name-decl">Charset</a> = &quot;UTF-8&quot;|&quot;UTF-16&quot;|&quot;ISO-8859-1&quot;</div>
+                <div class="doc-comment"><p>An identifier for a <a href="https://en.wikipedia.org/wiki/Character_encoding">character encoding</a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><ul>
+<li><code>&quot;UTF-8&quot;</code>: <a href="https://en.wikipedia.org/wiki/UTF-8">https://en.wikipedia.org/wiki/UTF-8</a></li>
+<li><code>&quot;UTF-16&quot;</code>: <a href="https://en.wikipedia.org/wiki/UTF-16">https://en.wikipedia.org/wiki/UTF-16</a></li>
+<li><code>&quot;ISO-8859-1&quot;</code> (also known as latin1): <a href="https://en.wikipedia.org/wiki/ISO/IEC_8859-1">https://en.wikipedia.org/wiki/ISO/IEC_8859-1</a></li>
+</ul></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="Uri" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#Uri">link</a>
               <div class="member-left">
                 <div class="member-modifiers">typealias </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><a href="index.html#Uri" class="name-decl">Uri</a> = <a href="String.html" class="name-ref">String</a></div>
+                <div class="member-signature"><a href="index.html#Uri" class="name-decl">Uri</a> = <a href="String.html" class="name-ref">String</a>(isValidUrl)</div>
                 <div class="doc-comment"><p>A string representing a <a href="https://en.wikipedia.org/wiki/Uniform_Resource_Identifier">URI</a>.</p></div>
               </div>
             </div>

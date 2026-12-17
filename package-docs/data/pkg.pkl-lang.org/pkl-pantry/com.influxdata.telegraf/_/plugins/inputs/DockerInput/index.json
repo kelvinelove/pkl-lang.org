@@ -1,0 +1,16 @@
+{
+  "knownVersions": [
+    {
+      "text": "1.8.1",
+      "href": "../../../../1.8.1/plugins/inputs/DockerInput/index.html"
+    },
+    {
+      "text": "1.8.0",
+      "href": "../../../../1.8.0/plugins/inputs/DockerInput/index.html"
+    },
+    {
+      "text": "1.7.0",
+      "href": "../../../../1.7.0/plugins/inputs/DockerInput/index.html"
+    }
+  ]
+}

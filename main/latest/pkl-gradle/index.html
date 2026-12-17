@@ -7,15 +7,19 @@
     <link rel="canonical" href="https://pkl-lang.org/main/current/pkl-gradle/index.html">
     <link rel="prev" href="../pkl-doc/index.html">
     <link rel="next" href="../../../intellij/current/index.html">
-    <meta name="generator" content="Antora 3.1.7">
+    <meta name="generator" content="Antora 3.2.0">
     <link rel="stylesheet" href="../../../_/css/site.css">
+<link rel="stylesheet" href="../../../_/css/theme-vars.css">
+<link rel="stylesheet" href="../../../_/css/theme-switch.css">
 <link rel="stylesheet" href="../../../_/css/site-extra.css">
 <link rel="stylesheet" href="../../../_/css/search.css">
+<link rel="stylesheet" href="../../../_/css/syntax-highlights.css">
 <link rel="stylesheet" href="../../../_/css/vendor/tabs.css">
 <link rel="icon" type="image/svg+xml" href="../../../_/img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../../_/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../../_/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../../../_/img/favicon-16x16.png">
+<script src="../../../_/js/theme-switcher.js"></script>
   </head>
   <body class="article">
 <header class="header">
@@ -40,7 +44,14 @@
         </div>
       </div>
       <div class="navbar-end">
-        <a class="navbar-item" href="../../../main/current/index.html">Language</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a href="../../../main/current/index.html" class="navbar-link">Language</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="../../../main/current/introduction/index.html">Introduction</a>
+            <a class="navbar-item" href="../../../main/current/language-reference/index.html">Reference</a>
+            <a class="navbar-item" href="../../../main/current/pkl-cli/index.html">CLI</a>
+          </div>
+        </div>
         <div class="navbar-item has-dropdown is-hoverable">
           <a href="../../../main/current/language-bindings.html" class="navbar-link">Bindings</a>
           <div class="navbar-dropdown">
@@ -69,14 +80,15 @@
           <a href="../../../main/current/resources.html" class="navbar-link">Resources</a>
           <div class="navbar-dropdown">
             <a class="navbar-item" href="https://github.com/apple/pkl">GitHub</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/pkl/current/index.html">Standard Library</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/">Package Docs</a>
+            <a class="navbar-item" href="../../../package-docs/pkl/current/index.html">Standard Library</a>
+            <a class="navbar-item" href="../../../package-docs/">Package Docs</a>
             <a class="navbar-item" href="../../../main/current/style-guide/index.html">Style Guide</a>
+            <a class="navbar-item" href="../../../main/current/release-notes/index.html">Release Notes</a>
             <a class="navbar-item" href="../../../security.html">Security</a>
           </div>
         </div>
         <div class="navbar-item has-dropdown is-hoverable">
-          <a href="../../../main/current/community.html" class="navbar-link">Community</a>
+          <a href="../../../community.html" class="navbar-link">Community</a>
           <div class="navbar-dropdown is-right">
             <a class="navbar-item" href="https://github.com/apple/pkl/discussions" target="_blank">GitHub Discussions</a>
             <a class="navbar-item" href="../../../blog/index.html">Blog</a>
@@ -87,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="main" data-version="0.28.0-dev">
+<div class="nav-container" data-component="main" data-version="0.34.0-dev">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -178,6 +190,9 @@
     <a class="nav-link" href="../../../go/current/index.html">Go</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../libpkl/index.html">libpkl</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../bindings-specification/index.html">Specification</a>
 <ul class="nav-list">
@@ -227,9 +242,30 @@
     <a class="nav-link" href="../examples.html">Examples</a>
   </li>
   <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../evolution-and-roadmap.html">Evolution and Roadmap</a>
+  </li>
+  <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../release-notes/index.html">Release Notes</a>
 <ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.34.html">0.34 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.33.html">0.33 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.32.html">0.32 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.31.html">0.31 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.30.html">0.30 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.29.html">0.29 Release Notes</a>
+  </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="../release-notes/0.28.html">0.28 Release Notes</a>
   </li>
@@ -255,29 +291,53 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Main Project</span>
-    <span class="version">0.28.0-dev</span>
+    <span class="version">0.34.0-dev</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../intellij/current/index.html">0.31.1</a>
+          <a href="../../../intellij/current/index.html">0.39</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.30.1/index.html">0.30.1</a>
+          <a href="../../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.29.0/index.html">0.29.0</a>
+          <a href="../../../intellij/0.37/index.html">0.37</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.28.0/index.html">0.28.0</a>
+          <a href="../../../intellij/0.36/index.html">0.36</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.27.0/index.html">0.27.0</a>
+          <a href="../../../intellij/0.35/index.html">0.35</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.26.0/index.html">0.26.0</a>
+          <a href="../../../intellij/0.34/index.html">0.34</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.33/index.html">0.33</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.32/index.html">0.32</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.26/index.html">0.26</a>
         </li>
       </ul>
     </li>
@@ -285,16 +345,34 @@
       <div class="title"><a href="../../current/index.html">Main Project</a></div>
       <ul class="versions">
         <li class="version is-current">
-          <a href="../index.html">0.28.0-dev</a>
+          <a href="../index.html">0.34.0-dev</a>
         </li>
         <li class="version is-latest">
-          <a href="../../current/index.html">0.27.1</a>
+          <a href="../../current/index.html">0.33</a>
         </li>
         <li class="version">
-          <a href="../../0.26.3/index.html">0.26.3</a>
+          <a href="../../0.32/index.html">0.32</a>
         </li>
         <li class="version">
-          <a href="../../0.25.3/index.html">0.25.3</a>
+          <a href="../../0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../0.26/index.html">0.26</a>
+        </li>
+        <li class="version">
+          <a href="../../0.25/index.html">0.25</a>
         </li>
       </ul>
     </li>
@@ -302,7 +380,7 @@
       <div class="title"><a href="../../../neovim/current/index.html">Neovim Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../neovim/current/index.html">0.6.0</a>
+          <a href="../../../neovim/current/index.html">0.6</a>
         </li>
       </ul>
     </li>
@@ -313,19 +391,72 @@
       <div class="title"><a href="../../../go/current/index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../go/current/index.html">0.9.0</a>
+          <a href="../../../go/current/index.html">0.15</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.8.0/index.html">0.8.0</a>
+          <a href="../../../go/0.14/index.html">0.14</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.7.0/index.html">0.7.0</a>
+          <a href="../../../go/0.13/index.html">0.13</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.6.0/index.html">0.6.0</a>
+          <a href="../../../go/0.12/index.html">0.12</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.5.3/index.html">0.5.3</a>
+          <a href="../../../go/0.11/index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.10/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.5/index.html">0.5</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../../lsp/current/index.html">Pkl Language Server</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.2/index.html">0.2</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.1/index.html">0.1</a>
         </li>
       </ul>
     </li>
@@ -333,18 +464,34 @@
       <div class="title"><a href="../../../swift/current/index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../swift/current/index.html">0.3.0</a>
+          <a href="../../../swift/current/index.html">0.11</a>
         </li>
         <li class="version">
-          <a href="../../../swift/0.2.3/index.html">0.2.3</a>
+          <a href="../../../swift/0.10/index.html">0.10</a>
         </li>
-      </ul>
-    </li>
-    <li class="component">
-      <div class="title"><a href="../../../lsp/current/index.html">pkl-lsp</a></div>
-      <ul class="versions">
-        <li class="version is-latest">
-          <a href="../../../lsp/current/index.html">0.1.2</a>
+        <li class="version">
+          <a href="../../../swift/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.2/index.html">0.2</a>
         </li>
       </ul>
     </li>
@@ -355,10 +502,16 @@
       <div class="title"><a href="../../../spring/current/index.html">Spring Boot Integration</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../spring/current/index.html">0.16.0</a>
+          <a href="../../../spring/current/index.html">0.18</a>
         </li>
         <li class="version">
-          <a href="../../../spring/0.15.0/index.html">0.15.0</a>
+          <a href="../../../spring/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.15/index.html">0.15</a>
         </li>
       </ul>
     </li>
@@ -366,16 +519,37 @@
       <div class="title"><a href="../../../vscode/current/index.html">VS Code Extension</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../vscode/current/index.html">0.18.2</a>
+          <a href="../../../vscode/current/index.html">0.25</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.17.0/index.html">0.17.0</a>
+          <a href="../../../vscode/0.24/index.html">0.24</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.16.0/index.html">0.16.0</a>
+          <a href="../../../vscode/0.23/index.html">0.23</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.11.0/index.html">0.11.0</a>
+          <a href="../../../vscode/0.22/index.html">0.22</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.21/index.html">0.21</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.20/index.html">0.20</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.19/index.html">0.19</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.18/index.html">0.18</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.11/index.html">0.11</a>
         </li>
       </ul>
     </li>
@@ -396,12 +570,18 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.28.0-dev</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.34.0-dev</button>
   <div class="version-menu">
-    <a class="version is-current" href="index.html">0.28.0-dev</a>
-    <a class="version" href="../../current/pkl-gradle/index.html">0.27.1</a>
-    <a class="version" href="../../0.26.3/pkl-gradle/index.html">0.26.3</a>
-    <a class="version" href="../../0.25.3/pkl-gradle/index.html">0.25.3</a>
+    <a class="version is-current" href="index.html">0.34.0-dev</a>
+    <a class="version" href="../../current/pkl-gradle/index.html">0.33</a>
+    <a class="version" href="../../0.32/pkl-gradle/index.html">0.32</a>
+    <a class="version" href="../../0.31/pkl-gradle/index.html">0.31</a>
+    <a class="version" href="../../0.30/pkl-gradle/index.html">0.30</a>
+    <a class="version" href="../../0.29/pkl-gradle/index.html">0.29</a>
+    <a class="version" href="../../0.28/pkl-gradle/index.html">0.28</a>
+    <a class="version" href="../../0.27/pkl-gradle/index.html">0.27</a>
+    <a class="version" href="../../0.26/pkl-gradle/index.html">0.26</a>
+    <a class="version" href="../../0.25/pkl-gradle/index.html">0.25</a>
   </div>
 </div>
 <div class="edit-this-page"><a href="https://github.com/apple/pkl/edit/main/docs/modules/pkl-gradle/pages/index.adoc">Edit this Page</a></div>
@@ -454,7 +634,7 @@ Earlier Gradle versions are not supported.</p>
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-Snapshots are published to repository <code><a href="https://s01.oss.sonatype.org/content/groups/public" class="bare">https://s01.oss.sonatype.org/content/groups/public</a></code>.
+Snapshots are published to repository <code><a href="https://central.sonatype.com/repository/maven-snapshots" class="bare">https://central.sonatype.com/repository/maven-snapshots</a></code>.
 </td>
 </tr>
 </table>
@@ -479,7 +659,7 @@ Snapshots are published to repository <code><a href="https://s01.oss.sonatype.or
 <div class="title">build.gradle.kts</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-kotlin hljs" data-lang="kotlin">plugins {
-  id("org.pkl-lang") version "0.28.0-SNAPSHOT"
+  id("org.pkl-lang") version "0.34.0-SNAPSHOT"
 }</code></pre>
 </div>
 </div>
@@ -488,7 +668,7 @@ Snapshots are published to repository <code><a href="https://s01.oss.sonatype.or
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-kotlin hljs" data-lang="kotlin">pluginManagement {
     repositories {
-        maven(url = "https://s01.oss.sonatype.org/content/groups/public")
+        maven(url = "https://central.sonatype.com/repository/maven-snapshots")
     }
 }</code></pre>
 </div>
@@ -499,7 +679,7 @@ Snapshots are published to repository <code><a href="https://s01.oss.sonatype.or
 <div class="title">build.gradle</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-groovy hljs" data-lang="groovy">plugins {
-  id "org.pkl-lang" version "0.28.0-SNAPSHOT"
+  id "org.pkl-lang" version "0.34.0-SNAPSHOT"
 }</code></pre>
 </div>
 </div>
@@ -508,7 +688,7 @@ Snapshots are published to repository <code><a href="https://s01.oss.sonatype.or
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-groovy hljs" data-lang="groovy">pluginManagement {
     repositories {
-        maven { url "https://s01.oss.sonatype.org/content/groups/public" }
+        maven { url "https://central.sonatype.com/repository/maven-snapshots" }
     }
 }</code></pre>
 </div>
@@ -584,7 +764,7 @@ Hence the above evaluator can be run with:</p>
 </div>
 <div class="paragraph">
 <p>For a ready-to-go example with full source code,
-see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/build-eval">codegen-java</a> in the <em>pkl/pkl-examples</em> repository.</p>
+see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/build-eval">codegen-java</a> in the <em>pkl-jvm-examples</em> repository.</p>
 </div>
 </div>
 <div class="sect2">
@@ -614,9 +794,6 @@ The default output renderer for a module supports the following formats:</p>
 </li>
 <li>
 <p><code>"properties"</code></p>
-</li>
-<li>
-<p><code>"textproto"</code></p>
 </li>
 <li>
 <p><code>"xml"</code></p>
@@ -848,7 +1025,7 @@ The Pkl settings module to use.
 This property accepts the same input types as the <code>sourceModules</code> property.</p>
 </div>
 <div class="paragraph">
-<p>If <code>null</code>, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+<p>If <code>null</code>, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -932,7 +1109,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -984,6 +1164,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -1055,12 +1276,51 @@ Whether and where to generate JUnit XML reports.</p>
 </div>
 </div>
 </details>
+<details id="junit-aggregate-reports">
+<summary class="title">junitAggregateReports: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code><br>
+Aggregate JUnit reports into a single file.</p>
+</div>
+</div>
+</details>
+<details id="junit-aggregate-suite-name">
+<summary class="title">junitAggregateSuiteName: Property&lt;String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+The name of the root JUnit test suite.</p>
+</div>
+</div>
+</details>
 <details id="overwrite">
 <summary class="title">overwrite: Property&lt;Boolean&gt;</summary>
 <div class="content">
 <div class="paragraph">
 <p>Default: <code>false</code><br>
 Whether to ignore expected example files and generate them again.</p>
+</div>
+</div>
+</details>
+<details id="test-reporter">
+<summary class="title">testReporter: Property&lt;String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>"spec"</code><br>
+Example: <code>reporter = "minimal"</code><br>
+Which test reporter to use for CLI output. Possible values are <code>"spec"</code> and <code>"minimal"</code>.</p>
+</div>
+</div>
+</details>
+<details id="power-assertions-test">
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>true</code> (for test tasks)<br>
+Example: <code>powerAssertions = false</code><br>
+Enable or disable power assertions for detailed assertion failure messages.
+When enabled, test failures will show intermediate values in the assertion expression, making it easier to understand why a test failed.</p>
 </div>
 </div>
 </details>
@@ -1172,7 +1432,7 @@ The Pkl settings module to use.
 This property accepts the same input types as the <code>sourceModules</code> property.</p>
 </div>
 <div class="paragraph">
-<p>If <code>null</code>, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+<p>If <code>null</code>, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -1256,7 +1516,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -1308,6 +1571,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -1382,7 +1686,7 @@ Hence, the above generator can be run with:</p>
 </div>
 <div class="paragraph">
 <p>For a ready-to-go example with full source code,
-see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/codegen-java">codegen-java</a> in the <em>pkl/pkl-examples</em> repository.</p>
+see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/codegen-java">codegen-java</a> in the <em>pkl-jvm-examples</em> repository.</p>
 </div>
 </div>
 <div class="sect2">
@@ -1415,7 +1719,7 @@ For Spring Boot applications, and for users of <code>pkl-config-java</code> comp
 <summary class="title">nonNullAnnotation: Property&lt;String&gt;</summary>
 <div class="content">
 <div class="paragraph">
-<p>Default: <code>"org.pkl.config.java.mapper.NonNull"</code><br>
+<p>Default: <code>"org.jspecify.annotations.NonNull"</code><br>
 Example: <code>nonNullAnnotation = "org.project.MyAnnotation"</code><br>
 Fully qualified name of the annotation type to use for annotating non-null types.<br>
 The specified annotation type must be annotated with <code>@java.lang.annotation.Target(ElementType.TYPE_USE)</code>
@@ -1476,12 +1780,41 @@ Whether to generate config classes for use with Spring Boot.</p>
 </div>
 </details>
 <details>
+<summary class="title">springBootConfigurationProperties: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>[:]</code><br>
+Example: <code>springBootConfigurationProperties = ["my.mod": "", "my.mod#Server": "server"]</code><br>
+Explicitly configures which generated classes receive the Spring Boot <code>@ConfigurationProperties</code> annotation, and with what prefix.
+Only applies if <code>generateSpringBootConfig</code> is <code>true</code>.</p>
+</div>
+<div class="paragraph">
+<p>The key is the Pkl class name (for example, <code>my.mod</code> for a module class, or <code>my.mod#Server</code> for a class within a module), and the value is the annotation&#8217;s prefix.
+An empty value generates a bare <code>@ConfigurationProperties</code> annotation.</p>
+</div>
+<div class="paragraph">
+<p>If this property is empty, the annotations are inferred from the structure of the input modules.
+If this property is set, no annotations are inferred, and only the specified classes are annotated.</p>
+</div>
+</div>
+</details>
+<details>
 <summary class="title">implementSerializable: Property&lt;Boolean&gt;</summary>
 <div class="content">
 <div class="paragraph">
 <p>Default: <code>false</code><br>
 Example: <code>implementSerializable = true</code><br>
 Whether to generate classes that implement <code>java.io.Serializable</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">addGeneratedAnnotation: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code><br>
+Example: <code>addGeneratedAnnotation = true</code><br>
+Whether to add the <code>org.pkl.config.java.Generated</code> annotation to generated types.</p>
 </div>
 </div>
 </details>
@@ -1651,7 +1984,7 @@ The Pkl settings module to use.
 This property accepts the same input types as the <code>sourceModules</code> property.</p>
 </div>
 <div class="paragraph">
-<p>If <code>null</code>, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+<p>If <code>null</code>, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -1735,7 +2068,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -1787,6 +2123,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -1857,7 +2234,7 @@ Hosts can be specified by name, IP address, or IP range using <a href="https://e
 </div>
 <div class="paragraph">
 <p>For a ready-to-go example with full source code,
-see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/codegen-kotlin">codegen-kotlin</a> in the <em>pkl/pkl-examples</em> repository.</p>
+see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/codegen-kotlin">codegen-kotlin</a> in the <em>pkl-jvm-examples</em> repository.</p>
 </div>
 </div>
 <div class="sect2">
@@ -1929,12 +2306,41 @@ Whether to generate config classes for use with Spring Boot.</p>
 </div>
 </details>
 <details>
+<summary class="title">springBootConfigurationProperties: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>[:]</code><br>
+Example: <code>springBootConfigurationProperties = ["my.mod": "", "my.mod#Server": "server"]</code><br>
+Explicitly configures which generated classes receive the Spring Boot <code>@ConfigurationProperties</code> annotation, and with what prefix.
+Only applies if <code>generateSpringBootConfig</code> is <code>true</code>.</p>
+</div>
+<div class="paragraph">
+<p>The key is the Pkl class name (for example, <code>my.mod</code> for a module class, or <code>my.mod#Server</code> for a class within a module), and the value is the annotation&#8217;s prefix.
+An empty value generates a bare <code>@ConfigurationProperties</code> annotation.</p>
+</div>
+<div class="paragraph">
+<p>If this property is empty, the annotations are inferred from the structure of the input modules.
+If this property is set, no annotations are inferred, and only the specified classes are annotated.</p>
+</div>
+</div>
+</details>
+<details>
 <summary class="title">implementSerializable: Property&lt;Boolean&gt;</summary>
 <div class="content">
 <div class="paragraph">
 <p>Default: <code>false</code><br>
 Example: <code>implementSerializable = true</code><br>
 Whether to generate classes that implement <code>java.io.Serializable</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">addGeneratedAnnotation: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code><br>
+Example: <code>addGeneratedAnnotation = true</code><br>
+Whether to add the <code>org.pkl.config.java.Generated</code> annotation to generated types.</p>
 </div>
 </div>
 </details>
@@ -2104,7 +2510,7 @@ The Pkl settings module to use.
 This property accepts the same input types as the <code>sourceModules</code> property.</p>
 </div>
 <div class="paragraph">
-<p>If <code>null</code>, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+<p>If <code>null</code>, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -2188,7 +2594,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -2240,6 +2649,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -2308,7 +2758,7 @@ Hence, the above generator can be run with:</p>
 </div>
 <div class="paragraph">
 <p>For a ready-to-go example with full source code,
-see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/pkldoc">pkldoc</a> in the <em>pkl/pkl-examples</em> repository.</p>
+see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/pkldoc">pkldoc</a> in the <em>pkl-jvm-examples</em> repository.</p>
 </div>
 </div>
 <div class="sect2">
@@ -2323,6 +2773,19 @@ see <a href="https://github.com/apple/pkl-jvm-examples/tree/main/pkldoc">pkldoc<
 <p>Default: <code>layout.buildDirectory.dir("pkldoc/&lt;generator_name&gt;")</code><br>
 Example: <code>outputDir = layout.projectDirectory.dir("pkl-docs")</code><br>
 The directory where generated documentation is placed.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">noSymlinks: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code><br>
+Example: <code>noSymlinks = true</code><br>
+Create copies of files and directories instead of symbolic links.
+In particular, this affects how the "current" directories containing documentation content for the last generated version should be created.
+By default, a symbolic link is created pointing to the last generated version.
+If symlinks are disabled, a full copy of the last generated version is created.</p>
 </div>
 </div>
 </details>
@@ -2434,7 +2897,7 @@ The Pkl settings module to use.
 This property accepts the same input types as the <code>sourceModules</code> property.</p>
 </div>
 <div class="paragraph">
-<p>If <code>null</code>, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+<p>If <code>null</code>, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -2518,7 +2981,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -2570,6 +3036,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -2723,6 +3230,25 @@ Whether to ignore expected example files and generate them again.</p>
 </div>
 </div>
 </details>
+<details>
+<summary class="title">testReporter: Property&lt;String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>"spec"</code><br>
+Example: <code>reporter = "minimal"</code><br>
+Which test reporter to use for CLI output. Possible values are <code>"spec"</code> and <code>"minimal"</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">install: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code><br>
+Install the built package into the module cache dir.</p>
+</div>
+</div>
+</details>
 <div class="paragraph">
 <p>Common properties:</p>
 </div>
@@ -2806,7 +3332,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -2858,6 +3387,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -3022,7 +3592,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -3074,6 +3647,47 @@ The URI must have scheme <code>http</code>, and may not contain anything other t
 Example: <code>noProxy = ["example.com", "169.254.0.0/16"]</code><br>
 Hosts to which all connections should bypass the proxy.
 Hosts can be specified by name, IP address, or IP range using <a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation">CIDR notation</a>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
 </div>
 </div>
 </details>
@@ -3259,7 +3873,7 @@ The Pkl settings module to use.
 This property accepts the same input types as the <code>sourceModules</code> property.</p>
 </div>
 <div class="paragraph">
-<p>If <code>null</code>, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+<p>If <code>null</code>, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -3343,7 +3957,10 @@ External properties that can be read by Pkl code with <code>read("prop:&lt;prope
 Example 1: <code>moduleCacheDir = layout.buildDirectory.dir("pkl-module-cache")</code><br>
 Example 2: <code>moduleCacheDir.fileValue file("/absolute/path/to/cache")</code><br>
 The cache directory for storing packages.
-If <code>null</code>, defaults to <code>~/.pkl/cache</code>.</p>
+If <code>null</code>, defaults to <code>~/.cache/pkl</code> on Unix or <code>%LOCALAPPDATA%/pkl/Cache</code> on Windows.</p>
+</div>
+<div class="paragraph">
+<p>This setting can also be configured using the <code>$XDG_CACHE_HOME</code> environment variable.</p>
 </div>
 </div>
 </details>
@@ -3398,6 +4015,47 @@ Hosts can be specified by name, IP address, or IP range using <a href="https://e
 </div>
 </div>
 </details>
+<details>
+<summary class="title">httpRewrites: MapProperty&lt;String, String&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpRewrites = [uri("https://pkg.pkl-lang.org/"): uri("https://my.internal.mirror/")]</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">httpHeaders: MapProperty&lt;String, Map&lt;String, List&lt;String&gt;&gt;&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>null</code><br>
+Example: <code>httpHeaders = ["**": ["User-Agent": ["My User Agent"]]]</code><br>
+Additional headers to add to outbound HTTP requests.
+The key is a glob pattern that is used to match against the URLs of outbound HTTP calls, and the value is the header name and values to add.
+Each header value becomes its own HTTP header.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">powerAssertions: Property&lt;Boolean&gt;</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>false</code> (except for test tasks, which default to <code>true</code>)<br>
+Example: <code>powerAssertions = true</code><br>
+Enable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+This option has a performance impact when constraint failures occur.</p>
+</div>
+</div>
+</details>
 </div>
 </div>
 </div>
@@ -3410,9 +4068,19 @@ Hosts can be specified by name, IP address, or IP range using <a href="https://e
 </main>
 </div>
 <footer class="footer">
-  <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+  <div class="footer-content">
+    <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+    <div class="theme-selector">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select" class="theme-dropdown">
+        <option value="system">💻 System</option>
+        <option value="light">☀️ Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+    </div>
+  </div>
 </footer>
-<script src="../../../_/js/site.js"></script>
+<script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
 <script src="../../../_/js/site-support.js"></script>
 <script async src="../../../_/js/vendor/highlight.js"></script>
 <script async src="../../../_/js/vendor/tabs.js"></script>

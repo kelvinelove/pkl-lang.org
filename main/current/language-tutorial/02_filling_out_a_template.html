@@ -7,15 +7,19 @@
     <link rel="canonical" href="https://pkl-lang.org/main/current/language-tutorial/02_filling_out_a_template.html">
     <link rel="prev" href="01_basic_config.html">
     <link rel="next" href="03_writing_a_template.html">
-    <meta name="generator" content="Antora 3.1.7">
+    <meta name="generator" content="Antora 3.2.0">
     <link rel="stylesheet" href="../../../_/css/site.css">
+<link rel="stylesheet" href="../../../_/css/theme-vars.css">
+<link rel="stylesheet" href="../../../_/css/theme-switch.css">
 <link rel="stylesheet" href="../../../_/css/site-extra.css">
 <link rel="stylesheet" href="../../../_/css/search.css">
+<link rel="stylesheet" href="../../../_/css/syntax-highlights.css">
 <link rel="stylesheet" href="../../../_/css/vendor/tabs.css">
 <link rel="icon" type="image/svg+xml" href="../../../_/img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../../_/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../../_/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../../../_/img/favicon-16x16.png">
+<script src="../../../_/js/theme-switcher.js"></script>
   </head>
   <body class="article">
 <header class="header">
@@ -40,7 +44,14 @@
         </div>
       </div>
       <div class="navbar-end">
-        <a class="navbar-item" href="../../../main/current/index.html">Language</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a href="../../../main/current/index.html" class="navbar-link">Language</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="../../../main/current/introduction/index.html">Introduction</a>
+            <a class="navbar-item" href="../../../main/current/language-reference/index.html">Reference</a>
+            <a class="navbar-item" href="../../../main/current/pkl-cli/index.html">CLI</a>
+          </div>
+        </div>
         <div class="navbar-item has-dropdown is-hoverable">
           <a href="../../../main/current/language-bindings.html" class="navbar-link">Bindings</a>
           <div class="navbar-dropdown">
@@ -69,14 +80,15 @@
           <a href="../../../main/current/resources.html" class="navbar-link">Resources</a>
           <div class="navbar-dropdown">
             <a class="navbar-item" href="https://github.com/apple/pkl">GitHub</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/pkl/current/index.html">Standard Library</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/">Package Docs</a>
+            <a class="navbar-item" href="../../../package-docs/pkl/current/index.html">Standard Library</a>
+            <a class="navbar-item" href="../../../package-docs/">Package Docs</a>
             <a class="navbar-item" href="../../../main/current/style-guide/index.html">Style Guide</a>
+            <a class="navbar-item" href="../../../main/current/release-notes/index.html">Release Notes</a>
             <a class="navbar-item" href="../../../security.html">Security</a>
           </div>
         </div>
         <div class="navbar-item has-dropdown is-hoverable">
-          <a href="../../../main/current/community.html" class="navbar-link">Community</a>
+          <a href="../../../community.html" class="navbar-link">Community</a>
           <div class="navbar-dropdown is-right">
             <a class="navbar-item" href="https://github.com/apple/pkl/discussions" target="_blank">GitHub Discussions</a>
             <a class="navbar-item" href="../../../blog/index.html">Blog</a>
@@ -87,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="main" data-version="0.27.1">
+<div class="nav-container" data-component="main" data-version="0.33.1">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -178,6 +190,9 @@
     <a class="nav-link" href="../../../go/current/index.html">Go</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../libpkl/index.html">libpkl</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../bindings-specification/index.html">Specification</a>
 <ul class="nav-list">
@@ -227,9 +242,30 @@
     <a class="nav-link" href="../examples.html">Examples</a>
   </li>
   <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../evolution-and-roadmap.html">Evolution and Roadmap</a>
+  </li>
+  <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../release-notes/index.html">Release Notes</a>
 <ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.33.html">0.33 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.32.html">0.32 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.31.html">0.31 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.30.html">0.30 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.29.html">0.29 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.28.html">0.28 Release Notes</a>
+  </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="../release-notes/0.27.html">0.27 Release Notes</a>
   </li>
@@ -252,29 +288,53 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Main Project</span>
-    <span class="version">0.27.1</span>
+    <span class="version">0.33</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../intellij/current/index.html">0.31.1</a>
+          <a href="../../../intellij/current/index.html">0.39</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.30.1/index.html">0.30.1</a>
+          <a href="../../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.29.0/index.html">0.29.0</a>
+          <a href="../../../intellij/0.37/index.html">0.37</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.28.0/index.html">0.28.0</a>
+          <a href="../../../intellij/0.36/index.html">0.36</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.27.0/index.html">0.27.0</a>
+          <a href="../../../intellij/0.35/index.html">0.35</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.26.0/index.html">0.26.0</a>
+          <a href="../../../intellij/0.34/index.html">0.34</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.33/index.html">0.33</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.32/index.html">0.32</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.26/index.html">0.26</a>
         </li>
       </ul>
     </li>
@@ -282,16 +342,34 @@
       <div class="title"><a href="../index.html">Main Project</a></div>
       <ul class="versions">
         <li class="version">
-          <a href="../../latest/index.html">0.28.0-dev</a>
+          <a href="../../latest/index.html">0.34.0-dev</a>
         </li>
         <li class="version is-current is-latest">
-          <a href="../index.html">0.27.1</a>
+          <a href="../index.html">0.33</a>
         </li>
         <li class="version">
-          <a href="../../0.26.3/index.html">0.26.3</a>
+          <a href="../../0.32/index.html">0.32</a>
         </li>
         <li class="version">
-          <a href="../../0.25.3/index.html">0.25.3</a>
+          <a href="../../0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../0.26/index.html">0.26</a>
+        </li>
+        <li class="version">
+          <a href="../../0.25/index.html">0.25</a>
         </li>
       </ul>
     </li>
@@ -299,7 +377,7 @@
       <div class="title"><a href="../../../neovim/current/index.html">Neovim Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../neovim/current/index.html">0.6.0</a>
+          <a href="../../../neovim/current/index.html">0.6</a>
         </li>
       </ul>
     </li>
@@ -310,19 +388,72 @@
       <div class="title"><a href="../../../go/current/index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../go/current/index.html">0.9.0</a>
+          <a href="../../../go/current/index.html">0.15</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.8.0/index.html">0.8.0</a>
+          <a href="../../../go/0.14/index.html">0.14</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.7.0/index.html">0.7.0</a>
+          <a href="../../../go/0.13/index.html">0.13</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.6.0/index.html">0.6.0</a>
+          <a href="../../../go/0.12/index.html">0.12</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.5.3/index.html">0.5.3</a>
+          <a href="../../../go/0.11/index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.10/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.5/index.html">0.5</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../../lsp/current/index.html">Pkl Language Server</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.2/index.html">0.2</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.1/index.html">0.1</a>
         </li>
       </ul>
     </li>
@@ -330,18 +461,34 @@
       <div class="title"><a href="../../../swift/current/index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../swift/current/index.html">0.3.0</a>
+          <a href="../../../swift/current/index.html">0.11</a>
         </li>
         <li class="version">
-          <a href="../../../swift/0.2.3/index.html">0.2.3</a>
+          <a href="../../../swift/0.10/index.html">0.10</a>
         </li>
-      </ul>
-    </li>
-    <li class="component">
-      <div class="title"><a href="../../../lsp/current/index.html">pkl-lsp</a></div>
-      <ul class="versions">
-        <li class="version is-latest">
-          <a href="../../../lsp/current/index.html">0.1.2</a>
+        <li class="version">
+          <a href="../../../swift/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.2/index.html">0.2</a>
         </li>
       </ul>
     </li>
@@ -352,10 +499,16 @@
       <div class="title"><a href="../../../spring/current/index.html">Spring Boot Integration</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../spring/current/index.html">0.16.0</a>
+          <a href="../../../spring/current/index.html">0.18</a>
         </li>
         <li class="version">
-          <a href="../../../spring/0.15.0/index.html">0.15.0</a>
+          <a href="../../../spring/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.15/index.html">0.15</a>
         </li>
       </ul>
     </li>
@@ -363,16 +516,37 @@
       <div class="title"><a href="../../../vscode/current/index.html">VS Code Extension</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../vscode/current/index.html">0.18.2</a>
+          <a href="../../../vscode/current/index.html">0.25</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.17.0/index.html">0.17.0</a>
+          <a href="../../../vscode/0.24/index.html">0.24</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.16.0/index.html">0.16.0</a>
+          <a href="../../../vscode/0.23/index.html">0.23</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.11.0/index.html">0.11.0</a>
+          <a href="../../../vscode/0.22/index.html">0.22</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.21/index.html">0.21</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.20/index.html">0.20</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.19/index.html">0.19</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.18/index.html">0.18</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.11/index.html">0.11</a>
         </li>
       </ul>
     </li>
@@ -393,15 +567,21 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.27.1</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.33</button>
   <div class="version-menu">
-    <a class="version" href="../../latest/language-tutorial/02_filling_out_a_template.html">0.28.0-dev</a>
-    <a class="version is-current" href="02_filling_out_a_template.html">0.27.1</a>
-    <a class="version" href="../../0.26.3/language-tutorial/02_filling_out_a_template.html">0.26.3</a>
-    <a class="version" href="../../0.25.3/language-tutorial/02_filling_out_a_template.html">0.25.3</a>
+    <a class="version" href="../../latest/language-tutorial/02_filling_out_a_template.html">0.34.0-dev</a>
+    <a class="version is-current" href="02_filling_out_a_template.html">0.33</a>
+    <a class="version" href="../../0.32/language-tutorial/02_filling_out_a_template.html">0.32</a>
+    <a class="version" href="../../0.31/language-tutorial/02_filling_out_a_template.html">0.31</a>
+    <a class="version" href="../../0.30/language-tutorial/02_filling_out_a_template.html">0.30</a>
+    <a class="version" href="../../0.29/language-tutorial/02_filling_out_a_template.html">0.29</a>
+    <a class="version" href="../../0.28/language-tutorial/02_filling_out_a_template.html">0.28</a>
+    <a class="version" href="../../0.27/language-tutorial/02_filling_out_a_template.html">0.27</a>
+    <a class="version" href="../../0.26/language-tutorial/02_filling_out_a_template.html">0.26</a>
+    <a class="version" href="../../0.25/language-tutorial/02_filling_out_a_template.html">0.25</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl/edit/release/0.27/docs/modules/language-tutorial/pages/02_filling_out_a_template.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl/edit/release/0.33/docs/modules/language-tutorial/pages/02_filling_out_a_template.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -439,7 +619,7 @@ Consider the following example.</p>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
 
-<span class="hljs-property">parrot</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-property">bird</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
+<span class="hljs-property">parrot</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>bird<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Parrot&quot;</span>
   <span class="hljs-property">diet</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Berries&quot;</span>
   <span class="hljs-property">taxonomy</span> <span class="hljs-punctuation">{</span>
@@ -483,8 +663,8 @@ When you run this, Pkl expands everything fully.</p>
 </td>
 <td class="content">
 <div class="paragraph">
-<p>So far, you have only worked with <a href="https://pkl-lang.org/package-docs/pkl/0.27.1/base/Dynamic">Dynamic</a> objects.
-Pkl also offers <a href="https://pkl-lang.org/package-docs/pkl/0.27.1/base/Typed">Typed</a> objects.
+<p>So far, you have only worked with <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/Dynamic">Dynamic</a> objects.
+Pkl also offers <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/Typed">Typed</a> objects.
 <em>Amending</em> allows you to override, amend, and add new properties to a dynamic object.
 Typed objects will only let you amend or override existing properties, not add entirely new ones.
 The <a href="03_writing_a_template.html" class="xref page">next part of the tutorial</a> discusses types in more detail.
@@ -513,14 +693,14 @@ Consider the following example.</p>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
 
-<span class="hljs-property">woodPigeon</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-property">stockPigeon</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
+<span class="hljs-property">woodPigeon</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>stockPigeon<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Common wood pigeon&quot;</span>
   <span class="hljs-property">taxonomy</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="1"></i><b>(1)</b>
     <span class="hljs-property">species</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Columba palumbus&quot;</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
 
-<span class="hljs-property">dodo</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-property">woodPigeon</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="2"></i><b>(2)</b>
+<span class="hljs-property">dodo</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>woodPigeon<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="2"></i><b>(2)</b>
   <span class="hljs-property">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Dodo&quot;</span>
   <span class="hljs-property">extinct</span> <span class="hljs-operator">=</span> <span class="hljs-literal">true</span> <i class="conum" data-value="3"></i><b>(3)</b>
   <span class="hljs-property">taxonomy</span> <span class="hljs-punctuation">{</span>
@@ -606,7 +786,7 @@ What if you include <em>elements</em> or <em>entries</em> in an amends expressio
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
 
-<span class="hljs-property">adultBirdFoods</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-property">favoriteFoods</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
+<span class="hljs-property">adultBirdFoods</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>favoriteFoods<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
   [<span class="hljs-number">1</span><span class="hljs-punctuation">]</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;pebbles&quot;</span> <i class="conum" data-value="1"></i><b>(1)</b>
   <span class="hljs-string">&quot;worms&quot;</span> <i class="conum" data-value="2"></i><b>(2)</b>
   [<span class="hljs-string">&quot;Falcon&quot;</span><span class="hljs-punctuation">]</span> <span class="hljs-punctuation">{</span> <i class="conum" data-value="3"></i><b>(3)</b>
@@ -675,7 +855,7 @@ Result:</p>
 <div class="paragraph">
 <p>A <code>.pkl</code> file describes a <em>module</em>.
 Modules are objects that can be referred to from other modules.
-Going back to the example above, you can write <code>parrot</code> as a separate module.</p>
+Going back to the example above, you can write <code>pigeon</code> as a separate module.</p>
 </div>
 <div class="listingblock">
 <div class="title">pigeon.pkl</div>
@@ -697,7 +877,7 @@ Going back to the example above, you can write <code>parrot</code> as a separate
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">import</span> <span class="hljs-string">&quot;pigeon.pkl&quot;</span> <i class="conum" data-value="1"></i><b>(1)</b>
 
-<span class="hljs-property">parrot</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-property">pigeon</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
+<span class="hljs-property">parrot</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>pigeon<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Great green macaw&quot;</span>
   <span class="hljs-property">diet</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Berries&quot;</span>
   <span class="hljs-property">taxonomy</span> <span class="hljs-punctuation">{</span>
@@ -720,7 +900,7 @@ Looking at the result, however, you see a (possibly) unexpected difference.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-property">$</span> <span class="hljs-property">pkl</span> <span class="hljs-property">eval</span> <span class="hljs-operator">/</span><span class="hljs-title class_">Users</span><span class="hljs-operator">/</span><span class="hljs-property">me</span><span class="hljs-operator">/</span><span class="hljs-property">tutorial</span><span class="hljs-operator">/</span><span class="hljs-property">pigeon</span><span class="hljs-punctuation">.</span><span class="hljs-property">pkl</span>
+<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl">$ pkl eval <span class="hljs-operator">/</span><span class="hljs-title class_">Users</span><span class="hljs-operator">/</span>me<span class="hljs-operator">/</span>tutorial<span class="hljs-operator">/</span>pigeon<span class="hljs-punctuation">.</span>pkl
 <span class="hljs-property">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Common wood pigeon&quot;</span>
 <span class="hljs-property">diet</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Seeds&quot;</span>
 <span class="hljs-property">taxonomy</span> <span class="hljs-punctuation">{</span>
@@ -729,7 +909,7 @@ Looking at the result, however, you see a (possibly) unexpected difference.</p>
   <span class="hljs-property">species</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Columba palumbus&quot;</span>
 <span class="hljs-punctuation">}</span>
 
-<span class="hljs-property">$</span> <span class="hljs-property">pkl</span> <span class="hljs-property">eval</span> <span class="hljs-operator">/</span><span class="hljs-title class_">Users</span><span class="hljs-operator">/</span><span class="hljs-property">me</span><span class="hljs-operator">/</span><span class="hljs-property">tutorial</span><span class="hljs-operator">/</span><span class="hljs-property">parrot</span><span class="hljs-punctuation">.</span><span class="hljs-property">pkl</span>
+$ pkl eval <span class="hljs-operator">/</span><span class="hljs-title class_">Users</span><span class="hljs-operator">/</span>me<span class="hljs-operator">/</span>tutorial<span class="hljs-operator">/</span>parrot<span class="hljs-punctuation">.</span>pkl
 <span class="hljs-property">parrot</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Great green macaw&quot;</span>
   <span class="hljs-property">diet</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Berries&quot;</span>
@@ -795,10 +975,10 @@ In other words: just by looking at Pkl code, you can&#8217;t tell whether it is 
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">module</span> <span class="hljs-title class_">AcmeCICD</span>
 
 <span class="hljs-keyword">class</span> <span class="hljs-title class_">Pipeline</span> <span class="hljs-punctuation">{</span>
-  <span class="hljs-property">name</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">String</span><span class="hljs-punctuation">(</span><span class="hljs-property">nameRequiresBranchName</span><span class="hljs-punctuation">)</span><span class="hljs-operator">?</span>
+  <span class="hljs-property">name</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">String</span><span class="hljs-punctuation">(</span>nameRequiresBranchName<span class="hljs-punctuation">)</span><span class="hljs-operator">?</span>
 
-  <span class="hljs-keyword">hidden</span> <span class="hljs-property">nameRequiresBranchName</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">_</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span>
-      <span class="hljs-keyword">if</span> <span class="hljs-punctuation">(</span><span class="hljs-property">branchName</span> <span class="hljs-operator">==</span> <span class="hljs-literal">null</span><span class="hljs-punctuation">)</span>
+  <span class="hljs-keyword">hidden</span> <span class="hljs-property">nameRequiresBranchName</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>_<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span>
+      <span class="hljs-keyword">if</span> <span class="hljs-punctuation">(</span>branchName <span class="hljs-operator">==</span> <span class="hljs-literal">null</span><span class="hljs-punctuation">)</span>
         <span class="hljs-built_in">throw</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;Pipelines that set a &#39;name&#39; must also set a &#39;branchName&#39;.&quot;</span><span class="hljs-punctuation">)</span>
       <span class="hljs-keyword">else</span> <span class="hljs-literal">true</span>
 
@@ -807,7 +987,7 @@ In other words: just by looking at Pkl code, you can&#8217;t tell whether it is 
 
 <span class="hljs-property">timeout</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Int</span><span class="hljs-punctuation">(</span><span class="hljs-keyword">this</span> <span class="hljs-operator">&gt;=</span> <span class="hljs-number">3</span><span class="hljs-punctuation">)</span>
 
-<span class="hljs-property">pipelines</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Listing</span><span class="hljs-punctuation">&lt;</span><span class="hljs-title class_">Pipeline</span><span class="hljs-punctuation">&gt;</span>
+<span class="hljs-property">pipelines</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Listing</span><span class="hljs-operator">&lt;</span><span class="hljs-title class_">Pipeline</span><span class="hljs-operator">&gt;</span>
 
 <span class="hljs-property">output</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">renderer</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">YamlRenderer</span> <span class="hljs-punctuation">{</span><span class="hljs-punctuation">}</span>
@@ -881,7 +1061,7 @@ at pkl.base#Module.output.text (https://github.com/apple/pkl/blob/e4d8c882d/stdl
 </div>
 <div class="paragraph">
 <p>When Pkl prints source locations, it also prints clickable links for easy access.
-For local files, it generates a link for your development environment (<a href="https://pkl-lang.org/main/current/pkl-cli/index.html#settings-file">configurable in <code>~/.pkl/settings.pkl</code></a>).
+For local files, it generates a link for your development environment (<a href="https://pkl-lang.org/main/current/pkl-cli/index.html#settings-file">configurable in <code>~/.config/pkl/settings.pkl</code></a>).
 For packages imported from elsewhere, if available, Pkl produces <code>https://</code> links to their repository.</p>
 </div>
 <div class="paragraph">
@@ -987,11 +1167,11 @@ When constraints are complicated or very application specific, template authors 
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-property">$</span> <span class="hljs-property">pkl</span> <span class="hljs-property">eval</span> <span class="hljs-operator">-</span><span class="hljs-property">f</span> <span class="hljs-property">yml</span> <span class="hljs-operator">/</span><span class="hljs-title class_">Users</span><span class="hljs-operator">/</span><span class="hljs-property">me</span><span class="hljs-operator">/</span><span class="hljs-property">tutorial</span><span class="hljs-operator">/</span><span class="hljs-property">cicd</span><span class="hljs-punctuation">.</span><span class="hljs-property">pkl</span>
+<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl">$ pkl eval <span class="hljs-operator">-</span>f yml <span class="hljs-operator">/</span><span class="hljs-title class_">Users</span><span class="hljs-operator">/</span>me<span class="hljs-operator">/</span>tutorial<span class="hljs-operator">/</span>cicd<span class="hljs-punctuation">.</span>pkl
 <span class="hljs-property">timeout</span><span class="hljs-punctuation">:</span> <span class="hljs-number">3</span>
-<span class="hljs-property">pipelines</span><span class="hljs-punctuation">:</span>
-<span class="hljs-operator">-</span> <span class="hljs-property">name</span><span class="hljs-punctuation">:</span> <span class="hljs-property">prb</span>
-  <span class="hljs-property">branchName</span><span class="hljs-punctuation">:</span> <span class="hljs-property">main</span></code></pre>
+pipelines<span class="hljs-punctuation">:</span>
+<span class="hljs-operator">-</span> <span class="hljs-property">name</span><span class="hljs-punctuation">:</span> prb
+  <span class="hljs-property">branchName</span><span class="hljs-punctuation">:</span> main</code></pre>
 </div>
 </div>
 </div>
@@ -1005,9 +1185,19 @@ When constraints are complicated or very application specific, template authors 
 </main>
 </div>
 <footer class="footer">
-  <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+  <div class="footer-content">
+    <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+    <div class="theme-selector">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select" class="theme-dropdown">
+        <option value="system">💻 System</option>
+        <option value="light">☀️ Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+    </div>
+  </div>
 </footer>
-<script src="../../../_/js/site.js"></script>
+<script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
 <script src="../../../_/js/site-support.js"></script>
 <script async src="../../../_/js/vendor/highlight.js"></script>
 <script async src="../../../_/js/vendor/tabs.js"></script>

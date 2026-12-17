@@ -1,24 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
   <head>
-    <title>Number (pkl/base:0.27.1) • Packages</title>
+    <meta charset="UTF-8">
+    <title>Number (pkl/base:0.33.1) • Packages</title>
     <script src="../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../data/pkl/_/base/Number.json" with { type: "json" }
+      import perPackageVersionData from "../../../data/pkl/0.33.1/base/Number.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "0.33.1");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
     <script src="../../../scripts/scroll-into-view.min.js" defer="defer"></script>
-    <script src="../../../data/pkl/0.27.1/base/Number.js" defer="defer"></script>
     <link href="../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../../../images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../../../images/favicon-16x16.png">
-    <meta charset="UTF-8">
   </head>
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../index.html">Packages</a></div>
-      <div id="search"><i id="search-icon" class="material-icons">search</i><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.27.1" data-package-url-prefix="../" data-module-name="pkl.base" data-class-name="Number" data-root-url-prefix="../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.33.1" data-package-url-prefix="../" data-module-name="pkl.base" data-class-name="Number" data-root-url-prefix="../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../index.html">pkl</a> &gt; <a class="declaration-parent-link" href="index.html">pkl.base</a>
-      <h1 id="declaration-title">Number<span id="declaration-version">0.27.1</span></h1>
+      <h1 id="declaration-title">Number<span id="declaration-version">0.33.1</span></h1>
       <ul class="member-group-links">
         <li><a href="#_overview">Overview</a></li>
         <li><a href="#_properties">Properties</a></li>
@@ -29,9 +36,9 @@
         <div class="member-signature">abstract external class <span class="name-decl">Number</span> extends <a href="Any.html" class="name-ref">Any</a></div>
         <div class="doc-comment"><p>Common base class of <a href="Int.html"><code>Int</code></a> and <a href="Float.html"><code>Float</code></a>.</p></div>
         <dl class="member-info">
-          <dt class="runtime-data hidden">Known subtypes:</dt>
+          <dt class="runtime-data hidden">Known subtypes in package:</dt>
           <dd id="known-subtypes" class="runtime-data hidden"></dd>
-          <dt class="runtime-data hidden">Known usages:</dt>
+          <dt class="runtime-data hidden">Known usages in package:</dt>
           <dd id="known-usages" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">All versions:</dt>
           <dd id="known-versions" class="runtime-data hidden"></dd>
@@ -66,7 +73,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="ns" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#ns">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">ns</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -78,7 +85,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="us" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#us">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">us</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -90,7 +97,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="ms" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#ms">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">ms</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -102,7 +109,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="s" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#s">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">s</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -114,7 +121,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="min" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#min">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">min</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -126,7 +133,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="h" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#h">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">h</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -138,7 +145,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="d" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#d">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">d</span>: <a href="Duration.html" class="name-ref">Duration</a></div>
@@ -150,7 +157,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="b" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#b">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">b</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -162,7 +169,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="kb" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#kb">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">kb</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -177,7 +184,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="mb" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#mb">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">mb</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -192,7 +199,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="gb" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#gb">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">gb</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -207,7 +214,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="tb" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#tb">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">tb</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -222,7 +229,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="pb" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#pb">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">pb</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -237,7 +244,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="kib" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#kib">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">kib</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -252,7 +259,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="mib" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#mib">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">mib</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -267,7 +274,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="gib" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#gib">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">gib</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -282,7 +289,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="tib" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#tib">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">tib</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -297,7 +304,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="pib" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#pib">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">pib</span>: <a href="DataSize.html" class="name-ref">DataSize</a></div>
@@ -312,7 +319,7 @@ use <code>Number</code> instead of <code>Float</code> in type annotations.</p></
             <div id="sign" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#sign">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">sign</span>: <a href="Number.html" class="name-ref">Number</a></div>
@@ -327,7 +334,7 @@ and <code>-1</code> for negative numbers (including <code>-</code><code>Infinity
             <div id="abs" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#abs">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">abs</span>: <a href="Number.html" class="name-ref">Number</a></div>
@@ -348,7 +355,7 @@ NaN.abs == NaN
             <div id="ceil" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#ceil">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">ceil</span>: <a href="Number.html" class="name-ref">Number</a></div>
@@ -364,7 +371,7 @@ and is equal to a mathematical integer.</p></div>
             <div id="floor" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#floor">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">floor</span>: <a href="Number.html" class="name-ref">Number</a></div>
@@ -380,7 +387,7 @@ and is equal to a mathematical integer.</p></div>
             <div id="isPositive" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isPositive">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isPositive</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
@@ -406,7 +413,7 @@ Infinity.isPositive
             <div id="isFinite" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#isFinite">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isFinite</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
@@ -418,7 +425,7 @@ Infinity.isPositive
             <div id="isInfinite" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#isInfinite">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isInfinite</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
@@ -430,13 +437,14 @@ Infinity.isPositive
             <div id="isNaN" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isNaN">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isNaN</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
                 <div class="doc-comment"><p>Tells if this number is <a href="index.html#NaN"><code>NaN</code></a>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Always use this method when testing for <a href="index.html#NaN"><code>NaN</code></a>.
-Note that <code>x == NaN</code> is <em>not</em> a correct way to test for <code>NaN</code> because <code>NaN != NaN</code> as per the IEEE spec.</p></div>
+Note that <code>x == NaN</code> is <em>not</em> a correct way to test for <code>NaN</code> because <code>NaN != NaN</code> as per the
+IEEE spec.</p></div>
               </div>
             </div>
           </li>
@@ -444,7 +452,7 @@ Note that <code>x == NaN</code> is <em>not</em> a correct way to test for <code>
             <div id="isNonZero" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#isNonZero">link</a>
               <div class="member-left">
-                <div class="member-modifiers">abstract </div>
+                <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isNonZero</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
@@ -465,7 +473,7 @@ Note that <code>x == NaN</code> is <em>not</em> a correct way to test for <code>
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a><span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a>&lt;this&gt;<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns the class of <code>this</code>.</p></div>
               </div>
             </div>
@@ -491,9 +499,10 @@ Note that <code>x == NaN</code> is <em>not</em> a correct way to test for <code>
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="index.html#NonNull" class="name-ref">NonNull</a>) -&gt; <a href="Number.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="Number.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (this) -&gt; <a href="Number.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="Number.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns <code>this |&gt; transform</code> if <code>this</code> is non-null, and <code>null</code> otherwise.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's <code>map</code> and <code>flatMap</code> methods.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's
+<code>map</code> and <code>flatMap</code> methods.</p></div>
               </div>
             </div>
           </li>
@@ -526,8 +535,8 @@ the even integer.</p></div>
                 <div class="doc-comment"><p>Rounds this number to the next mathematical integer towards zero.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>If <code>this</code> is an <a href="Int.html"><code>Int</code></a>, returns <code>this</code>.
 If <code>this</code> is <a href="index.html#NaN"><code>NaN</code></a>, <a href="index.html#Infinity"><code>Infinity</code></a>, -<code>Infinity</code>, <code>0.0</code>, or <code>-0.0</code>, returns <code>this</code>.
-If <code>this</code> is less than zero, returns the smallest <a href="Float.html"><code>Float</code></a> that is greater than or equal to <code>this</code>
-and is equal to a mathematical integer.
+If <code>this</code> is less than zero, returns the smallest <a href="Float.html"><code>Float</code></a> that is greater than or equal to
+<code>this</code> and is equal to a mathematical integer.
 Otherwise, returns the largest <code>Float</code> that is less than or equal to <code>this</code>
 and is equal to a mathematical integer.</p></div>
               </div>
@@ -573,7 +582,8 @@ If <code>this</code> is not representable in <code>Float</code>, returns the <co
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">toFixed</span>(<span class="param1">fractionDigits</span>: <a href="Int.html" class="name-ref">Int</a>(this.isBetween(0, 20))): <a href="String.html" class="name-ref">String</a></div>
-                <div class="doc-comment"><p>Converts this number to a decimal fixed-point representation with <code>fractionDigits</code> digits after the decimal point.</p></div>
+                <div class="doc-comment"><p>Converts this number to a decimal fixed-point representation with <code>fractionDigits</code> digits
+after the decimal point.</p></div>
               </div>
             </div>
           </li>
@@ -613,7 +623,8 @@ If <code>this</code> is not representable in <code>Float</code>, returns the <co
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isBetween</span>(<span class="param1">start</span>: <a href="Number.html" class="name-ref">Number</a>, <span class="param2">inclusiveEnd</span>: <a href="Number.html" class="name-ref">Number</a>): <a href="Boolean.html" class="name-ref">Boolean</a></div>
-                <div class="doc-comment"><p>Tells if this number is greater than or equal to <code>start</code> and less than or equal to <code>inclusiveEnd</code>.</p></div>
+                <div class="doc-comment"><p>Tells if this number is greater than or equal to <code>start</code> and less than or equal to
+<code>inclusiveEnd</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
 <pre><code>3.2.isBetween(2.6, 4)
 3.2.isBetween(2.6, 3.2)

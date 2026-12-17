@@ -1,25 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
   <head>
-    <title>List (pkl/base:0.27.1) • Packages</title>
+    <meta charset="UTF-8">
+    <title>List (pkl/base:0.33.1) • Packages</title>
     <script src="../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../data/pkl/_/base/List.json" with { type: "json" }
+      import perPackageVersionData from "../../../data/pkl/0.33.1/base/List.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "0.33.1");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
     <script src="../../../scripts/scroll-into-view.min.js" defer="defer"></script>
-    <script src="../../../data/pkl/0.27.1/base/List.js" defer="defer"></script>
     <link href="../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../../../images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../../../images/favicon-16x16.png">
-    <meta charset="UTF-8">
   </head>
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../index.html">Packages</a></div>
-      <div id="search"><i id="search-icon" class="material-icons">search</i><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.27.1" data-package-url-prefix="../" data-module-name="pkl.base" data-class-name="List" data-root-url-prefix="../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.33.1" data-package-url-prefix="../" data-module-name="pkl.base" data-class-name="List" data-root-url-prefix="../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../index.html">pkl</a> &gt; <a class="declaration-parent-link" href="index.html">pkl.base</a>
       <div id="Element" class="anchor-param1"> </div>
-      <h1 id="declaration-title">List<span id="declaration-version">0.27.1</span></h1>
+      <h1 id="declaration-title">List<span id="declaration-version">0.33.1</span></h1>
       <ul class="member-group-links">
         <li><a href="#_overview">Overview</a></li>
         <li><a href="#_properties">Properties</a></li>
@@ -30,9 +37,9 @@
         <div class="member-signature">external class <span class="name-decl">List</span>&lt;out <a class="param1">Element</a>&gt; extends <a href="Collection.html" class="name-ref">Collection</a>&lt;<a href="List.html#Element" class="name-ref">Element</a>&gt;</div>
         <div class="doc-comment"><p>An indexed sequence of elements.</p></div>
         <dl class="member-info">
-          <dt class="runtime-data hidden">Known subtypes:</dt>
+          <dt class="runtime-data hidden">Known subtypes in package:</dt>
           <dd id="known-subtypes" class="runtime-data hidden"></dd>
-          <dt class="runtime-data hidden">Known usages:</dt>
+          <dt class="runtime-data hidden">Known usages in package:</dt>
           <dd id="known-usages" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">All versions:</dt>
           <dd id="known-versions" class="runtime-data hidden"></dd>
@@ -74,6 +81,22 @@ List().length == 0
                 <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
 <pre><code>!List(1, 2, 3).isEmpty
 List().isEmpty
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="isNotEmpty" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isNotEmpty">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">isNotEmpty</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
+                <div class="doc-comment"><p>Tells whether this collection is not empty.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
+<pre><code>List(1, 2, 3).isNotEmpty
+!List().isNotEmpty
 </code></pre></div>
               </div>
             </div>
@@ -229,7 +252,8 @@ throws(() -&gt; List(1, 2, 3).single)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">max</span>: <a href="List.html#Element" class="name-ref">Element</a></div>
-                <div class="doc-comment"><p>Returns the first element in this collection that is greater than or equal to any other element.</p></div>
+                <div class="doc-comment"><p>Returns the first element in this collection that is greater than or equal to any other
+element.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Shorthand for <code>maxWith((a, b) -&gt; a &lt; b)</code>.</p>
 <p>Throws if this collection is empty, or if any two elements cannot be compared with <code>&lt;</code>.</p></div>
               </div>
@@ -315,7 +339,7 @@ List(1, 2, 1).distinct == List(1, 2)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a><span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a>&lt;this&gt;<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns the class of <code>this</code>.</p></div>
               </div>
             </div>
@@ -342,9 +366,10 @@ List(1, 2, 1).distinct == List(1, 2)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="index.html#NonNull" class="name-ref">NonNull</a>) -&gt; <a href="List.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="List.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (this) -&gt; <a href="List.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="List.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns <code>this |&gt; transform</code> if <code>this</code> is non-null, and <code>null</code> otherwise.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's <code>map</code> and <code>flatMap</code> methods.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's
+<code>map</code> and <code>flatMap</code> methods.</p></div>
               </div>
             </div>
           </li>
@@ -444,70 +469,6 @@ Throws if <code>index</code> is outside range <code>0</code>..<code>length</code
             </div>
           </li>
           <li>
-            <div id="indexOf()" class="anchor"> </div>
-            <div id="indexOf().element" class="anchor-param1"> </div>
-            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#indexOf()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">indexOf</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>The zero-based index of the first occurrence of <code>element</code> in this collection.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if this collection does not contains <code>element</code>.</p>
-<p>Facts:</p>
-<pre><code>List(1, 2, 3).indexOf(2) == 1
-List(1, 2, 2).indexOf(2) == 1
-import(&quot;pkl:test&quot;).catch(() -&gt; List(1, 2, 3).indexOf(4))
-</code></pre></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="indexOfOrNull()" class="anchor"> </div>
-            <div id="indexOfOrNull().element" class="anchor-param1"> </div>
-            <div class="member"><a class="member-selflink material-icons" href="#indexOfOrNull()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">indexOfOrNull</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
-                <div class="doc-comment"><p>Same as <a href="List.html#indexOf()"><code>indexOf()</code></a> but returns <code>null</code> if this collection does not contain <code>element</code>.</p></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="lastIndexOf()" class="anchor"> </div>
-            <div id="lastIndexOf().element" class="anchor-param1"> </div>
-            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#lastIndexOf()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">lastIndexOf</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>The zero-based index of the last occurrence of <code>element</code> in this collection.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if this collection does not contain <code>element</code>.</p>
-<p>Facts:</p>
-<pre><code>List(1, 2, 3).lastIndexOf(2) == 1
-List(1, 2, 2).lastIndexOf(2) == 2
-import(&quot;pkl:test&quot;).catch(() -&gt; List(1, 2, 3).lastIndexOf(4))
-</code></pre></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="lastIndexOfOrNull()" class="anchor"> </div>
-            <div id="lastIndexOfOrNull().element" class="anchor-param1"> </div>
-            <div class="member"><a class="member-selflink material-icons" href="#lastIndexOfOrNull()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">lastIndexOfOrNull</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
-                <div class="doc-comment"><p>Same as <a href="List.html#lastIndexOf()"><code>lastIndexOf()</code></a> but returns <code>null</code> if this collection does not contain <code>element</code>.</p></div>
-              </div>
-            </div>
-          </li>
-          <li>
             <div id="find()" class="anchor"> </div>
             <div id="find().predicate" class="anchor-param1"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#find()">link</a>
@@ -535,7 +496,8 @@ import(&quot;pkl:test&quot;).catch(() -&gt; List(5, 7, 9).find((n) -&gt; n.isEve
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">findOrNull</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="List.html#Element" class="name-ref">Element</a>?</div>
-                <div class="doc-comment"><p>Same as <a href="List.html#find()"><code>find()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this collection.</p></div>
+                <div class="doc-comment"><p>Same as <a href="List.html#find()"><code>find()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this
+collection.</p></div>
               </div>
             </div>
           </li>
@@ -567,71 +529,8 @@ List(5, 7, 9).findLast((n) -&gt; n.isEven) == null
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">findLastOrNull</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="List.html#Element" class="name-ref">Element</a>?</div>
-                <div class="doc-comment"><p>Same as <a href="List.html#findLast()"><code>findLast()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this collection.</p></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="findIndex()" class="anchor"> </div>
-            <div id="findIndex().predicate" class="anchor-param1"> </div>
-            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#findIndex()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">findIndex</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>The index of the first element for which <code>predicate</code> returns <code>true</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws  if <code>predicate</code> does not hold for any element in this collection.</p>
-<p>Facts:</p>
-<pre><code>List(5, 6, 7).findIndex((n) -&gt; n.isEven) == 1
-List(4, 6, 8).findIndex((n) -&gt; n.isEven) == 0
-import(&quot;pkl:test&quot;).catch(() -&gt; List(5, 7, 9).findLast((n) -&gt; n.isEven))
-</code></pre></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="findIndexOrNull()" class="anchor"> </div>
-            <div id="findIndexOrNull().predicate" class="anchor-param1"> </div>
-            <div class="member"><a class="member-selflink material-icons" href="#findIndexOrNull()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">findIndexOrNull</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
-                <div class="doc-comment"><p>Same as <a href="List.html#findIndex()"><code>findIndex()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this collection.</p></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="findLastIndex()" class="anchor"> </div>
-            <div id="findLastIndex().predicate" class="anchor-param1"> </div>
-            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#findLastIndex()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">findLastIndex</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>The index of the last element for which <code>predicate</code> returns <code>true</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>predicate</code> does not hold for any element in this collection.</p>
-<p>Facts:</p>
-<pre><code>List(5, 6, 7).findLastIndex((n) -&gt; n.isEven) == 1
-List(4, 6, 8).findLastIndex((n) -&gt; n.isEven) == 2
-import(&quot;pkl:test&quot;).catch(() -&gt; List(5, 7, 9).findLastIndex((n) -&gt; n.isEven))
-</code></pre></div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div id="findLastIndexOrNull()" class="anchor"> </div>
-            <div id="findLastIndexOrNull().predicate" class="anchor-param1"> </div>
-            <div class="member"><a class="member-selflink material-icons" href="#findLastIndexOrNull()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="name-decl">findLastIndexOrNull</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
-                <div class="doc-comment"><p>Same as <a href="List.html#findLastIndex()"><code>findLastIndex()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this collection.</p></div>
+                <div class="doc-comment"><p>Same as <a href="List.html#findLast()"><code>findLast()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this
+collection.</p></div>
               </div>
             </div>
           </li>
@@ -683,7 +582,7 @@ List().every((n) -&gt; n.isOdd)
                 <div class="doc-comment"><p>Tests whether <code>predicate</code> holds for at least one element in this collection.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
 <pre><code>List(1, 2, 3).any((n) -&gt; n.isEven)
-!List(1, 2, 3).any((n) -&gt; n.isEven)
+!List(1, 3, 5).any((n) -&gt; n.isEven)
 !List().any((n) -&gt; n.isEven)
 </code></pre></div>
               </div>
@@ -749,7 +648,7 @@ List(1, 2, 3).filterIndexed((i, n) -&gt; i.isEven &amp;&amp; n &gt; 2) == List(3
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">filterIsInstance</span>&lt;<a class="param1">Type</a>&gt;(<span class="param2">clazz</span>: <a href="Class.html" class="name-ref">Class</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#filterIsInstance().Type" class="name-ref">Type</a>&gt;</div>
+                <div class="member-signature"><span class="name-decl">filterIsInstance</span>&lt;<a class="param1">Type</a>&gt;(<span class="param2">clazz</span>: <a href="Class.html" class="name-ref">Class</a>&lt;<a href="List.html#filterIsInstance().Type" class="name-ref">Type</a>&gt;): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#filterIsInstance().Type" class="name-ref">Type</a>&gt;</div>
                 <div class="doc-comment"><p>Retains elements whose class is a subclass of <code>clazz</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Shorthand for <code>filter((it) -&gt; it is X)</code>.</p>
 <p>Facts:</p>
@@ -805,10 +704,31 @@ List(1, 2, 3).mapIndexed((i, n) -&gt; i.isOdd &amp;&amp; n.isEven) == List(false
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">mapNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="List.html#mapNonNull().Result" class="name-ref">Result</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#mapNonNull().Result" class="name-ref">Result</a>(this != null)&gt;</div>
-                <div class="doc-comment"><p>Transforms this collection by applying <code>transform</code> to each element and removing resulting <code>null</code> elements.</p></div>
+                <div class="doc-comment"><p>Transforms this collection by applying <code>transform</code> to each element and removing resulting
+<code>null</code> elements.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Equivalent to <code>map(transform).filterNonNull()</code>.</p>
 <p>Facts:</p>
 <pre><code>List(1, 2, 3).mapNonNull((n) -&gt; if (n.isOdd) null else n + 2) == List(4)
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="mapNonNullIndexed()" class="anchor"> </div>
+            <div id="mapNonNullIndexed().Result" class="anchor-param1"> </div>
+            <div id="mapNonNullIndexed().transform" class="anchor-param2"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#mapNonNullIndexed()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">mapNonNullIndexed</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="Int.html" class="name-ref">Int</a>, <a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="List.html#mapNonNullIndexed().Result" class="name-ref">Result</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#mapNonNullIndexed().Result" class="name-ref">Result</a>(this != null)&gt;</div>
+                <div class="doc-comment"><p>Transforms this collection by applying <code>transform</code> to each element and removing resulting
+<code>null</code> elements.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p><code>transform</code> takes two arguments: the index of the element, and the element itself.</p>
+<p>Facts:</p>
+<pre><code>List(1, 2, 3, 4).mapNonNullIndexed((i, n) -&gt; if (n.isOdd) null else n * i) == List(2, 12)
+List(1, 2, 3, 4, null).mapNonNullIndexed((i, n) -&gt; if (n?.isOdd ?? true) null else n * i) == List(2, 12)
 </code></pre></div>
               </div>
             </div>
@@ -1089,7 +1009,8 @@ and concatenates the resulting collections.</p></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">minBy</span>(<span class="param1">selector</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="index.html#Comparable" class="name-ref">Comparable</a>): <a href="List.html#Element" class="name-ref">Element</a></div>
-                <div class="doc-comment"><p>Returns the first element in this collection that is less than or equal to any other element after applying <code>selector</code>.</p></div>
+                <div class="doc-comment"><p>Returns the first element in this collection that is less than or equal to any other element
+after applying <code>selector</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Shorthand for <code>minWith((a, b) -&gt; selector.apply(a) &lt; selector.apply(b))</code>.</p>
 <p>Throws if this collection is empty or if any two elements cannot be compared with <code>&lt;</code>.</p></div>
               </div>
@@ -1117,8 +1038,10 @@ and concatenates the resulting collections.</p></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">minWith</span>(<span class="param1">comparator</span>: (<a href="List.html#Element" class="name-ref">Element</a>, <a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="List.html#Element" class="name-ref">Element</a></div>
-                <div class="doc-comment"><p>Returns the first element in this collection that is less than or equal to any other element according to <code>comparator</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p><code>comparator</code> should return <code>true</code> if its first argument is less than its second argument, and <code>false</code> otherwise.</p>
+                <div class="doc-comment"><p>Returns the first element in this collection that is less than or equal to any other element
+according to <code>comparator</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p><code>comparator</code> should return <code>true</code> if its first argument is less than its second argument, and
+<code>false</code> otherwise.</p>
 <p>Throws if this collection is empty.</p></div>
               </div>
             </div>
@@ -1145,9 +1068,11 @@ and concatenates the resulting collections.</p></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">maxBy</span>(<span class="param1">selector</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="index.html#Comparable" class="name-ref">Comparable</a>): <a href="List.html#Element" class="name-ref">Element</a></div>
-                <div class="doc-comment"><p>Returns the first element in this collection that is greater than or equal to any other element after applying <code>selector</code>.</p></div>
+                <div class="doc-comment"><p>Returns the first element in this collection that is greater than or equal to any other
+element after applying <code>selector</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Shorthand for <code>maxWith((a, b) -&gt; selector.apply(a) &lt; selector.apply(b))</code>.</p>
-<p>Throws if this collection is empty, or if any two elements cannot be compared with <code>&lt;</code> after applying <code>selector</code>.</p></div>
+<p>Throws if this collection is empty, or if any two elements cannot be compared with <code>&lt;</code> after
+applying <code>selector</code>.</p></div>
               </div>
             </div>
           </li>
@@ -1173,8 +1098,10 @@ and concatenates the resulting collections.</p></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">maxWith</span>(<span class="param1">comparator</span>: (<a href="List.html#Element" class="name-ref">Element</a>, <a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="List.html#Element" class="name-ref">Element</a></div>
-                <div class="doc-comment"><p>Returns the first element in this collection that is greater than or equal to any other element according to <code>comparator</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p><code>comparator</code> should return <code>true</code> if its first argument is less than its second argument, and <code>false</code> otherwise.</p>
+                <div class="doc-comment"><p>Returns the first element in this collection that is greater than or equal to any other
+element according to <code>comparator</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p><code>comparator</code> should return <code>true</code> if its first argument is less than its second argument, and
+<code>false</code> otherwise.</p>
 <p>Throws if this collection is empty.</p></div>
               </div>
             </div>
@@ -1217,7 +1144,8 @@ and concatenates the resulting collections.</p></div>
                 <div class="member-signature"><span class="name-decl">sortBy</span>(<span class="param1">selector</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="index.html#Comparable" class="name-ref">Comparable</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#Element" class="name-ref">Element</a>&gt;</div>
                 <div class="doc-comment"><p>Sorts this collection in ascending order after applying <code>selector</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Shorthand for <code>sortWith((a, b) -&gt; selector.apply(a) &lt; selector.apply(b))</code>.</p>
-<p>Throws if any two elements in this collection cannot be compared with <code>&lt;</code> after applying <code>selector</code>.</p></div>
+<p>Throws if any two elements in this collection cannot be compared with <code>&lt;</code> after applying
+<code>selector</code>.</p></div>
               </div>
             </div>
           </li>
@@ -1271,21 +1199,6 @@ List(1, 2, 3).zip(List(4, 5, 6, 7, 8)) == List(Pair(1, 4), Pair(2, 5), Pair(3, 6
             </div>
           </li>
           <li>
-            <div id="transpose()" class="anchor"> </div>
-            <div class="member inherited expandable hidden collapsed with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#transpose()">link</a>
-              <div class="member-left">
-                <div class="member-modifiers">abstract function </div>
-              </div>
-              <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Collection.html" class="name-ref">Collection</a>.</span><span class="name-decl">transpose</span>(): <a href="Collection.html" class="name-ref">Collection</a><span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
-                <div class="doc-comment"><p>Transposes this two-dimensional collection of collections.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>The <em>n</em>th row of the resulting collection corresponds to the
-<em>n</em>th column of this collection.
-Throws if an element of this collection is not itself a collection.</p></div>
-              </div>
-            </div>
-          </li>
-          <li>
             <div id="join()" class="anchor"> </div>
             <div id="join().separator" class="anchor-param1"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#join()">link</a>
@@ -1294,7 +1207,8 @@ Throws if an element of this collection is not itself a collection.</p></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">join</span>(<span class="param1">separator</span>: <a href="String.html" class="name-ref">String</a>): <a href="String.html" class="name-ref">String</a></div>
-                <div class="doc-comment"><p>Converts the elements of this collection to strings and concatenates them inserting <code>separator</code> between elements.</p></div>
+                <div class="doc-comment"><p>Converts the elements of this collection to strings and concatenates them inserting
+<code>separator</code> between elements.</p></div>
               </div>
             </div>
           </li>
@@ -1336,7 +1250,8 @@ Throws if an element of this collection is not itself a collection.</p></div>
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">toMap</span>&lt;<a class="param1">Key</a>, <a class="param2">Value</a>&gt;(<span class="param3">keyExtractor</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="List.html#toMap().Key" class="name-ref">Key</a>, <span class="param4">valueExtractor</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="List.html#toMap().Value" class="name-ref">Value</a>): <a href="Map.html" class="name-ref">Map</a>&lt;<a href="List.html#toMap().Key" class="name-ref">Key</a>, <a href="List.html#toMap().Value" class="name-ref">Value</a>&gt;</div>
-                <div class="doc-comment"><p>Converts this collection to a map by extracting a key and value from each element using the given functions.</p></div>
+                <div class="doc-comment"><p>Converts this collection to a map by extracting a key and value from each element using the
+given functions.</p></div>
               </div>
             </div>
           </li>
@@ -1397,7 +1312,8 @@ List(3, 9, 6).getOrNull(99) == null
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">sublist</span>(<span class="param1">start</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param2">exclusiveEnd</span>: <a href="Int.html" class="name-ref">Int</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#Element" class="name-ref">Element</a>&gt;</div>
                 <div class="doc-comment"><p>Returns the sublist from <code>start</code> until <code>exclusiveEnd</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>start</code> is outside range <code>0</code>..<a href="List.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range <code>start</code>..<code>length</code>.</p>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>start</code> is outside range <code>0</code>..<a href="List.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range
+<code>start</code>..<code>length</code>.</p>
 <p>Facts:</p>
 <pre><code>List(3, 9, 6).sublist(0, 1) == List(3)
 List(3, 9, 6).sublist(0, 2) == List(3, 9)
@@ -1421,7 +1337,8 @@ List(3, 9, 6).sublist(9, 99) // error
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">sublistOrNull</span>(<span class="param1">start</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param2">exclusiveEnd</span>: <a href="Int.html" class="name-ref">Int</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#Element" class="name-ref">Element</a>&gt;?</div>
                 <div class="doc-comment"><p>Returns the sublist from <code>start</code> until <code>exclusiveEnd</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if <code>start</code> is outside range <code>0</code>..<a href="List.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range <code>start</code>..<code>length</code>.</p>
+                <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if <code>start</code> is outside range <code>0</code>..<a href="List.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range
+<code>start</code>..<code>length</code>.</p>
 <p>Facts:</p>
 <pre><code>List(3, 9, 6).sublistOrNull(0, 1) == List(3)
 List(3, 9, 6).sublistOrNull(0, 2) == List(3, 9)
@@ -1449,7 +1366,7 @@ List(3, 9, 6).sublistOrNull(9, 99) == null
                   <dd><code>isUniqueBy</code></dd>
                 </dl>
                 <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
-<pre><code>List(&quot;a&quot;, &quot;b&quot;, &quot;abc&quot;).isDistinctBy((it) -&gt; it.length)
+<pre><code>List(&quot;a&quot;, &quot;bb&quot;, &quot;ccc&quot;).isDistinctBy((it) -&gt; it.length)
 !List(&quot;a&quot;, &quot;ab&quot;, &quot;c&quot;).isDistinctBy((it) -&gt; it.length)
 </code></pre></div>
               </div>
@@ -1464,13 +1381,14 @@ List(3, 9, 6).sublistOrNull(9, 99) == null
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">distinctBy</span>(<span class="param1">selector</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Any.html" class="name-ref">Any</a>): <a href="List.html" class="name-ref">List</a>&lt;<a href="List.html#Element" class="name-ref">Element</a>&gt;</div>
-                <div class="doc-comment"><p>Removes elements that are duplicates after applying <code>selector</code> from this list, preserving the first occurrence.</p></div>
+                <div class="doc-comment"><p>Removes elements that are duplicates after applying <code>selector</code> from this list, preserving the
+first occurrence.</p></div>
                 <dl class="member-info expandable hidden collapsed">
                   <dt>Also known as:</dt>
                   <dd><code>uniqueBy</code></dd>
                 </dl>
                 <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
-<pre><code>List(&quot;a&quot;, &quot;b&quot;, &quot;abc&quot;).distinctBy((it) -&gt; it.length) == List(&quot;a&quot;, &quot;b&quot;, &quot;abc&quot;)
+<pre><code>List(&quot;a&quot;, &quot;bb&quot;, &quot;ccc&quot;).distinctBy((it) -&gt; it.length) == List(&quot;a&quot;, &quot;bb&quot;, &quot;ccc&quot;)
 List(&quot;a&quot;, &quot;ab&quot;, &quot;c&quot;).distinctBy((it) -&gt; it.length) == List(&quot;a&quot;, &quot;ab&quot;)
 </code></pre></div>
               </div>
@@ -1520,8 +1438,8 @@ List(&quot;a&quot;, &quot;ab&quot;, &quot;c&quot;).distinctBy((it) -&gt; it.leng
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">replaceRange</span>&lt;<a class="param1">Other</a>&gt;(<span class="param2">start</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param3">exclusiveEnd</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param4">replacement</span>: <a href="Collection.html" class="name-ref">Collection</a>&lt;<a href="List.html#replaceRange().Other" class="name-ref">Other</a>&gt;): <a href="List.html" class="name-ref">List</a>&lt;(<a href="List.html#Element" class="name-ref">Element</a>|<a href="List.html#replaceRange().Other" class="name-ref">Other</a>)&gt;</div>
-                <div class="doc-comment"><p>Replaces the elements between indices <a href="not_found"><code>range</code></a> and <code>exclusiveEnd</code> with <code>replacement</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if <a href="not_found"><code>range</code></a> or <code>exclusiveEnd</code> is outside the bounds of this list.</p></div>
+                <div class="doc-comment"><p>Replaces the elements between indices <code>start</code> and <code>exclusiveEnd</code> with <code>replacement</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>start</code> or <code>exclusiveEnd</code> is outside the bounds of this list.</p></div>
               </div>
             </div>
           </li>
@@ -1537,8 +1455,167 @@ List(&quot;a&quot;, &quot;ab&quot;, &quot;c&quot;).distinctBy((it) -&gt; it.leng
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">replaceRangeOrNull</span>&lt;<a class="param1">Other</a>&gt;(<span class="param2">start</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param3">exclusiveEnd</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param4">replacement</span>: <a href="Collection.html" class="name-ref">Collection</a>&lt;<a href="List.html#replaceRangeOrNull().Other" class="name-ref">Other</a>&gt;): <a href="List.html" class="name-ref">List</a>&lt;(<a href="List.html#Element" class="name-ref">Element</a>|<a href="List.html#replaceRangeOrNull().Other" class="name-ref">Other</a>)&gt;?</div>
-                <div class="doc-comment"><p>Replaces the elements between indices <a href="not_found"><code>range</code></a> and <code>exclusiveEnd</code> with <code>replacement</code>.</p></div>
+                <div class="doc-comment"><p>Replaces the elements between indices <code>start</code> and <code>exclusiveEnd</code> with <code>replacement</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if <a href="not_found"><code>range</code></a> or <code>exclusiveEnd</code> is outside the bounds of this list.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="findIndex()" class="anchor"> </div>
+            <div id="findIndex().predicate" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#findIndex()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">findIndex</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a></div>
+                <div class="doc-comment"><p>The index of the first element for which <code>predicate</code> returns <code>true</code>.</p></div>
+                <dl class="member-info expandable hidden collapsed">
+                  <dt>Also known as:</dt>
+                  <dd><code>indexWhere</code></dd>
+                </dl>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws  if <code>predicate</code> does not hold for any element in this collection.</p>
+<p>Facts:</p>
+<pre><code>List(5, 6, 7).findIndex((n) -&gt; n.isEven) == 1
+List(4, 6, 8).findIndex((n) -&gt; n.isEven) == 0
+import(&quot;pkl:test&quot;).catch(() -&gt; List(5, 7, 9).findLast((n) -&gt; n.isEven))
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="findIndexOrNull()" class="anchor"> </div>
+            <div id="findIndexOrNull().predicate" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#findIndexOrNull()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">findIndexOrNull</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
+                <div class="doc-comment"><p>Same as <a href="List.html#findIndex()"><code>findIndex()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in this
+collection.</p></div>
+                <dl class="member-info expandable hidden collapsed">
+                  <dt>Also known as:</dt>
+                  <dd><code>indexWhere</code></dd>
+                </dl>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="findLastIndex()" class="anchor"> </div>
+            <div id="findLastIndex().predicate" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#findLastIndex()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">findLastIndex</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a></div>
+                <div class="doc-comment"><p>The index of the last element for which <code>predicate</code> returns <code>true</code>.</p></div>
+                <dl class="member-info expandable hidden collapsed">
+                  <dt>Also known as:</dt>
+                  <dd><code>lastIndexWhere</code></dd>
+                </dl>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>predicate</code> does not hold for any element in this collection.</p>
+<p>Facts:</p>
+<pre><code>List(5, 6, 7).findLastIndex((n) -&gt; n.isEven) == 1
+List(4, 6, 8).findLastIndex((n) -&gt; n.isEven) == 2
+import(&quot;pkl:test&quot;).catch(() -&gt; List(5, 7, 9).findLastIndex((n) -&gt; n.isEven))
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="findLastIndexOrNull()" class="anchor"> </div>
+            <div id="findLastIndexOrNull().predicate" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#findLastIndexOrNull()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">findLastIndexOrNull</span>(<span class="param1">predicate</span>: (<a href="List.html#Element" class="name-ref">Element</a>) -&gt; <a href="Boolean.html" class="name-ref">Boolean</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
+                <div class="doc-comment"><p>Same as <a href="List.html#findLastIndex()"><code>findLastIndex()</code></a> but returns <code>null</code> if <code>predicate</code> does not hold for any element in
+this collection.</p></div>
+                <dl class="member-info expandable hidden collapsed">
+                  <dt>Also known as:</dt>
+                  <dd><code>lastIndexWhere</code></dd>
+                </dl>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="indexOf()" class="anchor"> </div>
+            <div id="indexOf().element" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#indexOf()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">indexOf</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a></div>
+                <div class="doc-comment"><p>The zero-based index of the first occurrence of <code>element</code> in this collection.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if this collection does not contains <code>element</code>.</p>
+<p>Facts:</p>
+<pre><code>List(1, 2, 3).indexOf(2) == 1
+List(1, 2, 2).indexOf(2) == 1
+import(&quot;pkl:test&quot;).catch(() -&gt; List(1, 2, 3).indexOf(4))
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="indexOfOrNull()" class="anchor"> </div>
+            <div id="indexOfOrNull().element" class="anchor-param1"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#indexOfOrNull()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">indexOfOrNull</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
+                <div class="doc-comment"><p>Same as <a href="List.html#indexOf()"><code>indexOf()</code></a> but returns <code>null</code> if this collection does not contain <code>element</code>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="lastIndexOf()" class="anchor"> </div>
+            <div id="lastIndexOf().element" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#lastIndexOf()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">lastIndexOf</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a></div>
+                <div class="doc-comment"><p>The zero-based index of the last occurrence of <code>element</code> in this collection.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if this collection does not contain <code>element</code>.</p>
+<p>Facts:</p>
+<pre><code>List(1, 2, 3).lastIndexOf(2) == 1
+List(1, 2, 2).lastIndexOf(2) == 2
+import(&quot;pkl:test&quot;).catch(() -&gt; List(1, 2, 3).lastIndexOf(4))
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="lastIndexOfOrNull()" class="anchor"> </div>
+            <div id="lastIndexOfOrNull().element" class="anchor-param1"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#lastIndexOfOrNull()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">lastIndexOfOrNull</span>(<span class="param1">element</span>: <a href="Any.html" class="name-ref">Any</a>): <a href="Int.html" class="name-ref">Int</a>?</div>
+                <div class="doc-comment"><p>Same as <a href="List.html#lastIndexOf()"><code>lastIndexOf()</code></a> but returns <code>null</code> if this collection does not contain <code>element</code>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="toBytes()" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#toBytes()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">toBytes</span>(): <a href="Bytes.html" class="name-ref">Bytes</a></div>
+                <div class="doc-comment"><p>Converts this list to <a href="Bytes.html"><code>Bytes</code></a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws a type error if any of its elements are not <a href="index.html#UInt8"><code>UInt8</code></a>.</p></div>
               </div>
             </div>
           </li>

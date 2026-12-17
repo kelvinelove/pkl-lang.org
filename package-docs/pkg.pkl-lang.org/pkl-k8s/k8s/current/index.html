@@ -1,24 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
   <head>
-    <title>pkg.pkl-lang.org/pkl-k8s/k8s (1.1.1) • Packages</title>
+    <meta charset="UTF-8">
+    <title>pkg.pkl-lang.org/pkl-k8s/k8s (1.4.1) • Packages</title>
     <script src="../../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../../data/pkg.pkl-lang.org/pkl-k8s/k8s/_/index.json" with { type: "json" }
+      import perPackageVersionData from "../../../../data/pkg.pkl-lang.org/pkl-k8s/k8s/1.4.1/index.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "1.4.1");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
     <script src="../../../../scripts/scroll-into-view.min.js" defer="defer"></script>
-    <script src="../../../../data/pkg.pkl-lang.org/pkl-k8s/k8s/1.1.1/index.js" defer="defer"></script>
     <link href="../../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../../../../images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../../images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../../../../images/favicon-16x16.png">
-    <meta charset="UTF-8">
   </head>
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../../index.html">Packages</a></div>
-      <div id="search"><i id="search-icon" class="material-icons">search</i><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkg.pkl-lang.org/pkl-k8s/k8s" data-package-version="1.1.1" data-package-url-prefix="" data-root-url-prefix="../../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkg.pkl-lang.org/pkl-k8s/k8s" data-package-version="1.4.1" data-package-url-prefix="" data-root-url-prefix="../../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../../index.html">Packages</a>
-      <h1 id="declaration-title">pkg.pkl-lang.org/pkl-k8s/k8s<span id="declaration-version">1.1.1</span></h1>
+      <h1 id="declaration-title">pkg.pkl-lang.org/pkl-k8s/k8s<span id="declaration-version">1.4.1</span></h1>
       <ul class="member-group-links">
         <li><a href="#_overview">Overview</a></li>
         <li><a href="#_modules">Modules</a></li>
@@ -32,15 +39,15 @@ a system for automating deployment, scaling, and management of containerized app
           <dt class="">Pkl version:</dt>
           <dd>0.25.0 or higher</dd>
           <dt class="">URI:</dt>
-          <dd><span class="import-uri">package://pkg.pkl-lang.org/pkl-k8s/k8s@1.1.1</span><i class="copy-uri-button material-icons">content_copy</i></dd>
+          <dd><span class="import-uri">package://pkg.pkl-lang.org/pkl-k8s/k8s@1.4.1</span><i class="copy-uri-button material-icons">content_copy</i></dd>
           <dt class="">Authors:</dt>
           <dd>The Pkl Team &lt;pkl-oss@group.apple.com&gt;</dd>
           <dt class="">Version:</dt>
-          <dd>1.1.1</dd>
+          <dd>1.4.1</dd>
           <dt class="">Source code:</dt>
           <dd><a href="https://github.com/apple/pkl-k8s">https://github.com/apple/pkl-k8s</a></dd>
           <dt class="">Checksum:</dt>
-          <dd>8c3d369d9533312c41b57cd2405484fc3430716a9fa1ec1caa0745f2fd876612</dd>
+          <dd>0520f82219c074d2f4b69ab9c57a4a1c1d0b3c4acc1e5d12749e72e0d567d9bf</dd>
           <dt class="runtime-data hidden">Known usages:</dt>
           <dd id="known-usages" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">All versions:</dt>
@@ -186,6 +193,18 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.apimachinery.pkg.apis.meta.v1.LabelSelectorRequirement" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.apimachinery.pkg.apis.meta.v1.LabelSelectorRequirement">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./apimachinery/pkg/apis/meta/v1/LabelSelectorRequirement/index.html">k8s.apimachinery.pkg.apis.meta.v1.LabelSelectorRequirement</a></div>
+                <div class="doc-comment"><p>A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.apimachinery.pkg.apis.meta.v1.LabelSelector" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.apimachinery.pkg.apis.meta.v1.LabelSelector">link</a>
               <div class="member-left">
@@ -194,6 +213,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./apimachinery/pkg/apis/meta/v1/LabelSelector/index.html">k8s.apimachinery.pkg.apis.meta.v1.LabelSelector</a></div>
                 <div class="doc-comment"><p>A label selector is a label query over a set of resources.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.apimachinery.pkg.apis.meta.v1.GroupResource" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.apimachinery.pkg.apis.meta.v1.GroupResource">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./apimachinery/pkg/apis/meta/v1/GroupResource/index.html">k8s.apimachinery.pkg.apis.meta.v1.GroupResource</a></div>
+                <div class="doc-comment"><p>GroupResource specifies a Group and a Resource, but does not force a version.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.apimachinery.pkg.apis.meta.v1.FieldSelectorRequirement" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.apimachinery.pkg.apis.meta.v1.FieldSelectorRequirement">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./apimachinery/pkg/apis/meta/v1/FieldSelectorRequirement/index.html">k8s.apimachinery.pkg.apis.meta.v1.FieldSelectorRequirement</a></div>
+                <div class="doc-comment"><p>FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.</p></div>
               </div>
             </div>
           </li>
@@ -318,6 +361,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.storagemigration.v1beta1.StorageVersionMigrationList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storagemigration.v1beta1.StorageVersionMigrationList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/storagemigration/v1beta1/StorageVersionMigrationList/index.html">k8s.api.storagemigration.v1beta1.StorageVersionMigrationList</a></div>
+                <div class="doc-comment"><p>StorageVersionMigrationList is a collection of storage version migrations.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.storagemigration.v1beta1.StorageVersionMigration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storagemigration.v1beta1.StorageVersionMigration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/storagemigration/v1beta1/StorageVersionMigration/index.html">k8s.api.storagemigration.v1beta1.StorageVersionMigration</a></div>
+                <div class="doc-comment"><p>StorageVersionMigration represents a migration of stored data to the latest storage version.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.storagemigration.v1alpha1.StorageVersionMigrationList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storagemigration.v1alpha1.StorageVersionMigrationList">link</a>
               <div class="member-left">
@@ -338,6 +405,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/storagemigration/v1alpha1/StorageVersionMigration/index.html">k8s.api.storagemigration.v1alpha1.StorageVersionMigration</a></div>
                 <div class="doc-comment"><p>StorageVersionMigration represents a migration of stored data to the latest storage version.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.storage.v1beta1.VolumeAttributesClassList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storage.v1beta1.VolumeAttributesClassList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/storage/v1beta1/VolumeAttributesClassList/index.html">k8s.api.storage.v1beta1.VolumeAttributesClassList</a></div>
+                <div class="doc-comment"><p>VolumeAttributesClassList is a collection of VolumeAttributesClass objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.storage.v1beta1.VolumeAttributesClass" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storage.v1beta1.VolumeAttributesClass">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/storage/v1beta1/VolumeAttributesClass/index.html">k8s.api.storage.v1beta1.VolumeAttributesClass</a></div>
+                <div class="doc-comment"><p>VolumeAttributesClass represents a specification of mutable volume attributes defined by the CSI driver.</p></div>
               </div>
             </div>
           </li>
@@ -534,6 +625,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.storage.v1.VolumeAttributesClassList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storage.v1.VolumeAttributesClassList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/storage/v1/VolumeAttributesClassList/index.html">k8s.api.storage.v1.VolumeAttributesClassList</a></div>
+                <div class="doc-comment"><p>VolumeAttributesClassList is a collection of VolumeAttributesClass objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.storage.v1.VolumeAttributesClass" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storage.v1.VolumeAttributesClass">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/storage/v1/VolumeAttributesClass/index.html">k8s.api.storage.v1.VolumeAttributesClass</a></div>
+                <div class="doc-comment"><p>VolumeAttributesClass represents a specification of mutable volume attributes defined by the CSI driver.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.storage.v1.VolumeAttachmentList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.storage.v1.VolumeAttachmentList">link</a>
               <div class="member-left">
@@ -702,6 +817,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.scheduling.v1alpha1.WorkloadList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.scheduling.v1alpha1.WorkloadList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/scheduling/v1alpha1/WorkloadList/index.html">k8s.api.scheduling.v1alpha1.WorkloadList</a></div>
+                <div class="doc-comment"><p>WorkloadList contains a list of Workload resources.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.scheduling.v1alpha1.Workload" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.scheduling.v1alpha1.Workload">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/scheduling/v1alpha1/Workload/index.html">k8s.api.scheduling.v1alpha1.Workload</a></div>
+                <div class="doc-comment"><p>Workload allows for expressing scheduling constraints that should be used when managing lifecycle of workloads from scheduling perspective, including scheduling, preemption, eviction and other phases.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.scheduling.v1alpha1.PriorityClassList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.scheduling.v1alpha1.PriorityClassList">link</a>
               <div class="member-left">
@@ -746,6 +885,498 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/scheduling/v1/PriorityClass/index.html">k8s.api.scheduling.v1.PriorityClass</a></div>
                 <div class="doc-comment"><p>PriorityClass defines mapping from a priority class name to the priority integer value.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceSliceList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceSliceList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceSliceList/index.html">k8s.api.resource.v1beta2.ResourceSliceList</a></div>
+                <div class="doc-comment"><p>ResourceSliceList is a collection of ResourceSlices.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceSlice" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceSlice">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceSlice/index.html">k8s.api.resource.v1beta2.ResourceSlice</a></div>
+                <div class="doc-comment"><p>ResourceSlice represents one or more resources in a pool of similar resources, managed by a common driver.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceClaimTemplateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceClaimTemplateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceClaimTemplateList/index.html">k8s.api.resource.v1beta2.ResourceClaimTemplateList</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplateList is a collection of claim templates.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceClaimTemplate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceClaimTemplate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceClaimTemplate/index.html">k8s.api.resource.v1beta2.ResourceClaimTemplate</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplate is used to produce ResourceClaim objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceClaimSpec" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceClaimSpec">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceClaimSpec/index.html">k8s.api.resource.v1beta2.ResourceClaimSpec</a></div>
+                <div class="doc-comment"><p>ResourceClaimSpec defines what is being requested in a ResourceClaim and how to configure it.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceClaimList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceClaimList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceClaimList/index.html">k8s.api.resource.v1beta2.ResourceClaimList</a></div>
+                <div class="doc-comment"><p>ResourceClaimList is a collection of claims.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.ResourceClaim" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.ResourceClaim">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/ResourceClaim/index.html">k8s.api.resource.v1beta2.ResourceClaim</a></div>
+                <div class="doc-comment"><p>ResourceClaim describes a request for access to resources in the cluster, for use by workloads.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.OpaqueDeviceConfiguration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.OpaqueDeviceConfiguration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/OpaqueDeviceConfiguration/index.html">k8s.api.resource.v1beta2.OpaqueDeviceConfiguration</a></div>
+                <div class="doc-comment"><p>OpaqueDeviceConfiguration contains configuration parameters for a driver in a format defined by the driver vendor.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.DeviceToleration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.DeviceToleration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/DeviceToleration/index.html">k8s.api.resource.v1beta2.DeviceToleration</a></div>
+                <div class="doc-comment"><p>The ResourceClaim this DeviceToleration is attached to tolerates any taint that matches the triple &lt;key,value,effect&gt; using the matching operator <operator>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.DeviceSelector" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.DeviceSelector">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/DeviceSelector/index.html">k8s.api.resource.v1beta2.DeviceSelector</a></div>
+                <div class="doc-comment"><p>DeviceSelector must have exactly one field set.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.DeviceClassList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.DeviceClassList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/DeviceClassList/index.html">k8s.api.resource.v1beta2.DeviceClassList</a></div>
+                <div class="doc-comment"><p>DeviceClassList is a collection of classes.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta2.DeviceClass" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta2.DeviceClass">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta2/DeviceClass/index.html">k8s.api.resource.v1beta2.DeviceClass</a></div>
+                <div class="doc-comment"><p>DeviceClass is a vendor- or admin-provided resource that contains device configuration and selectors.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceSliceList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceSliceList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceSliceList/index.html">k8s.api.resource.v1beta1.ResourceSliceList</a></div>
+                <div class="doc-comment"><p>ResourceSliceList is a collection of ResourceSlices.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceSlice" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceSlice">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceSlice/index.html">k8s.api.resource.v1beta1.ResourceSlice</a></div>
+                <div class="doc-comment"><p>ResourceSlice represents one or more resources in a pool of similar resources, managed by a common driver.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceClaimTemplateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceClaimTemplateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceClaimTemplateList/index.html">k8s.api.resource.v1beta1.ResourceClaimTemplateList</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplateList is a collection of claim templates.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceClaimTemplate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceClaimTemplate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceClaimTemplate/index.html">k8s.api.resource.v1beta1.ResourceClaimTemplate</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplate is used to produce ResourceClaim objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceClaimSpec" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceClaimSpec">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceClaimSpec/index.html">k8s.api.resource.v1beta1.ResourceClaimSpec</a></div>
+                <div class="doc-comment"><p>ResourceClaimSpec defines what is being requested in a ResourceClaim and how to configure it.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceClaimList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceClaimList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceClaimList/index.html">k8s.api.resource.v1beta1.ResourceClaimList</a></div>
+                <div class="doc-comment"><p>ResourceClaimList is a collection of claims.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.ResourceClaim" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.ResourceClaim">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/ResourceClaim/index.html">k8s.api.resource.v1beta1.ResourceClaim</a></div>
+                <div class="doc-comment"><p>ResourceClaim describes a request for access to resources in the cluster, for use by workloads.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.OpaqueDeviceConfiguration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.OpaqueDeviceConfiguration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/OpaqueDeviceConfiguration/index.html">k8s.api.resource.v1beta1.OpaqueDeviceConfiguration</a></div>
+                <div class="doc-comment"><p>OpaqueDeviceConfiguration contains configuration parameters for a driver in a format defined by the driver vendor.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.DeviceToleration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.DeviceToleration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/DeviceToleration/index.html">k8s.api.resource.v1beta1.DeviceToleration</a></div>
+                <div class="doc-comment"><p>The ResourceClaim this DeviceToleration is attached to tolerates any taint that matches the triple &lt;key,value,effect&gt; using the matching operator <operator>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.DeviceSelector" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.DeviceSelector">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/DeviceSelector/index.html">k8s.api.resource.v1beta1.DeviceSelector</a></div>
+                <div class="doc-comment"><p>DeviceSelector must have exactly one field set.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.DeviceClassList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.DeviceClassList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/DeviceClassList/index.html">k8s.api.resource.v1beta1.DeviceClassList</a></div>
+                <div class="doc-comment"><p>DeviceClassList is a collection of classes.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1beta1.DeviceClass" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1beta1.DeviceClass">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1beta1/DeviceClass/index.html">k8s.api.resource.v1beta1.DeviceClass</a></div>
+                <div class="doc-comment"><p>DeviceClass is a vendor- or admin-provided resource that contains device configuration and selectors.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceSliceList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceSliceList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceSliceList/index.html">k8s.api.resource.v1alpha3.ResourceSliceList</a></div>
+                <div class="doc-comment"><p>ResourceSliceList is a collection of ResourceSlices.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceSlice" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceSlice">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceSlice/index.html">k8s.api.resource.v1alpha3.ResourceSlice</a></div>
+                <div class="doc-comment"><p>ResourceSlice represents one or more resources in a pool of similar resources, managed by a common driver.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceClaimTemplateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceClaimTemplateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceClaimTemplateList/index.html">k8s.api.resource.v1alpha3.ResourceClaimTemplateList</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplateList is a collection of claim templates.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceClaimTemplate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceClaimTemplate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceClaimTemplate/index.html">k8s.api.resource.v1alpha3.ResourceClaimTemplate</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplate is used to produce ResourceClaim objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceClaimSpec" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceClaimSpec">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceClaimSpec/index.html">k8s.api.resource.v1alpha3.ResourceClaimSpec</a></div>
+                <div class="doc-comment"><p>ResourceClaimSpec defines what is being requested in a ResourceClaim and how to configure it.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceClaimList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceClaimList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceClaimList/index.html">k8s.api.resource.v1alpha3.ResourceClaimList</a></div>
+                <div class="doc-comment"><p>ResourceClaimList is a collection of claims.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.ResourceClaim" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.ResourceClaim">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/ResourceClaim/index.html">k8s.api.resource.v1alpha3.ResourceClaim</a></div>
+                <div class="doc-comment"><p>ResourceClaim describes a request for access to resources in the cluster, for use by workloads.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.PodSchedulingContextList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.PodSchedulingContextList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/PodSchedulingContextList/index.html">k8s.api.resource.v1alpha3.PodSchedulingContextList</a></div>
+                <div class="doc-comment"><p>PodSchedulingContextList is a collection of Pod scheduling objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.PodSchedulingContext" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.PodSchedulingContext">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/PodSchedulingContext/index.html">k8s.api.resource.v1alpha3.PodSchedulingContext</a></div>
+                <div class="doc-comment"><p>PodSchedulingContext objects hold information that is needed to schedule a Pod with ResourceClaims that use &quot;WaitForFirstConsumer&quot; allocation mode.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.OpaqueDeviceConfiguration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.OpaqueDeviceConfiguration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/OpaqueDeviceConfiguration/index.html">k8s.api.resource.v1alpha3.OpaqueDeviceConfiguration</a></div>
+                <div class="doc-comment"><p>OpaqueDeviceConfiguration contains configuration parameters for a driver in a format defined by the driver vendor.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceToleration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceToleration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceToleration/index.html">k8s.api.resource.v1alpha3.DeviceToleration</a></div>
+                <div class="doc-comment"><p>The ResourceClaim this DeviceToleration is attached to tolerates any taint that matches the triple &lt;key,value,effect&gt; using the matching operator <operator>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceTaintRuleList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceTaintRuleList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceTaintRuleList/index.html">k8s.api.resource.v1alpha3.DeviceTaintRuleList</a></div>
+                <div class="doc-comment"><p>DeviceTaintRuleList is a collection of DeviceTaintRules.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceTaintRule" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceTaintRule">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceTaintRule/index.html">k8s.api.resource.v1alpha3.DeviceTaintRule</a></div>
+                <div class="doc-comment"><p>DeviceTaintRule adds one taint to all devices which match the selector.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceTaint" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceTaint">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceTaint/index.html">k8s.api.resource.v1alpha3.DeviceTaint</a></div>
+                <div class="doc-comment"><p>The device this taint is attached to has the &quot;effect&quot; on any claim which does not tolerate the taint and, through the claim, to pods using the claim.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceSelector" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceSelector">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceSelector/index.html">k8s.api.resource.v1alpha3.DeviceSelector</a></div>
+                <div class="doc-comment"><p>DeviceSelector must have exactly one field set.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceClassList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceClassList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceClassList/index.html">k8s.api.resource.v1alpha3.DeviceClassList</a></div>
+                <div class="doc-comment"><p>DeviceClassList is a collection of classes.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1alpha3.DeviceClass" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1alpha3.DeviceClass">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha3/DeviceClass/index.html">k8s.api.resource.v1alpha3.DeviceClass</a></div>
+                <div class="doc-comment"><p>DeviceClass is a vendor- or admin-provided resource that contains device configuration and selectors.</p></div>
               </div>
             </div>
           </li>
@@ -1058,6 +1689,150 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/resource/v1alpha1/PodScheduling/index.html">k8s.api.resource.v1alpha1.PodScheduling</a></div>
                 <div class="doc-comment"><p>PodScheduling objects hold information that is needed to schedule a Pod with ResourceClaims that use &quot;WaitForFirstConsumer&quot; allocation mode.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceSliceList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceSliceList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceSliceList/index.html">k8s.api.resource.v1.ResourceSliceList</a></div>
+                <div class="doc-comment"><p>ResourceSliceList is a collection of ResourceSlices.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceSlice" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceSlice">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceSlice/index.html">k8s.api.resource.v1.ResourceSlice</a></div>
+                <div class="doc-comment"><p>ResourceSlice represents one or more resources in a pool of similar resources, managed by a common driver.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceClaimTemplateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceClaimTemplateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceClaimTemplateList/index.html">k8s.api.resource.v1.ResourceClaimTemplateList</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplateList is a collection of claim templates.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceClaimTemplate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceClaimTemplate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceClaimTemplate/index.html">k8s.api.resource.v1.ResourceClaimTemplate</a></div>
+                <div class="doc-comment"><p>ResourceClaimTemplate is used to produce ResourceClaim objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceClaimSpec" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceClaimSpec">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceClaimSpec/index.html">k8s.api.resource.v1.ResourceClaimSpec</a></div>
+                <div class="doc-comment"><p>ResourceClaimSpec defines what is being requested in a ResourceClaim and how to configure it.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceClaimList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceClaimList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceClaimList/index.html">k8s.api.resource.v1.ResourceClaimList</a></div>
+                <div class="doc-comment"><p>ResourceClaimList is a collection of claims.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.ResourceClaim" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.ResourceClaim">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/ResourceClaim/index.html">k8s.api.resource.v1.ResourceClaim</a></div>
+                <div class="doc-comment"><p>ResourceClaim describes a request for access to resources in the cluster, for use by workloads.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.OpaqueDeviceConfiguration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.OpaqueDeviceConfiguration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/OpaqueDeviceConfiguration/index.html">k8s.api.resource.v1.OpaqueDeviceConfiguration</a></div>
+                <div class="doc-comment"><p>OpaqueDeviceConfiguration contains configuration parameters for a driver in a format defined by the driver vendor.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.DeviceToleration" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.DeviceToleration">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/DeviceToleration/index.html">k8s.api.resource.v1.DeviceToleration</a></div>
+                <div class="doc-comment"><p>The ResourceClaim this DeviceToleration is attached to tolerates any taint that matches the triple &lt;key,value,effect&gt; using the matching operator <operator>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.DeviceSelector" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.DeviceSelector">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/DeviceSelector/index.html">k8s.api.resource.v1.DeviceSelector</a></div>
+                <div class="doc-comment"><p>DeviceSelector must have exactly one field set.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.DeviceClassList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.DeviceClassList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/DeviceClassList/index.html">k8s.api.resource.v1.DeviceClassList</a></div>
+                <div class="doc-comment"><p>DeviceClassList is a collection of classes.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.resource.v1.DeviceClass" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.resource.v1.DeviceClass">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/resource/v1/DeviceClass/index.html">k8s.api.resource.v1.DeviceClass</a></div>
+                <div class="doc-comment"><p>DeviceClass is a vendor- or admin-provided resource that contains device configuration and selectors.</p></div>
               </div>
             </div>
           </li>
@@ -1626,6 +2401,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.networking.v1beta1.ServiceCIDRList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1beta1.ServiceCIDRList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1beta1/ServiceCIDRList/index.html">k8s.api.networking.v1beta1.ServiceCIDRList</a></div>
+                <div class="doc-comment"><p>ServiceCIDRList contains a list of ServiceCIDR objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.networking.v1beta1.ServiceCIDR" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1beta1.ServiceCIDR">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1beta1/ServiceCIDR/index.html">k8s.api.networking.v1beta1.ServiceCIDR</a></div>
+                <div class="doc-comment"><p>ServiceCIDR defines a range of IP addresses using CIDR format (e.g. 192.168.0.0/24 or 2001:db2::/64).</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.networking.v1beta1.IngressList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1beta1.IngressList">link</a>
               <div class="member-left">
@@ -1670,6 +2469,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/networking/v1beta1/Ingress/index.html">k8s.api.networking.v1beta1.Ingress</a></div>
                 <div class="doc-comment"><p>Ingress is a collection of rules that allow inbound connections to reach the endpoints defined by a backend.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.networking.v1beta1.IPAddressList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1beta1.IPAddressList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1beta1/IPAddressList/index.html">k8s.api.networking.v1beta1.IPAddressList</a></div>
+                <div class="doc-comment"><p>IPAddressList contains a list of IPAddress.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.networking.v1beta1.IPAddress" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1beta1.IPAddress">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1beta1/IPAddress/index.html">k8s.api.networking.v1beta1.IPAddress</a></div>
+                <div class="doc-comment"><p>IPAddress represents a single IP of a single IP Family.</p></div>
               </div>
             </div>
           </li>
@@ -1746,6 +2569,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.networking.v1.ServiceCIDRList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1.ServiceCIDRList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1/ServiceCIDRList/index.html">k8s.api.networking.v1.ServiceCIDRList</a></div>
+                <div class="doc-comment"><p>ServiceCIDRList contains a list of ServiceCIDR objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.networking.v1.ServiceCIDR" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1.ServiceCIDR">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1/ServiceCIDR/index.html">k8s.api.networking.v1.ServiceCIDR</a></div>
+                <div class="doc-comment"><p>ServiceCIDR defines a range of IP addresses using CIDR format (e.g. 192.168.0.0/24 or 2001:db2::/64).</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.networking.v1.NetworkPolicyList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1.NetworkPolicyList">link</a>
               <div class="member-left">
@@ -1814,6 +2661,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/networking/v1/Ingress/index.html">k8s.api.networking.v1.Ingress</a></div>
                 <div class="doc-comment"><p>Ingress is a collection of rules that allow inbound connections to reach the endpoints defined by a backend.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.networking.v1.IPAddressList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1.IPAddressList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1/IPAddressList/index.html">k8s.api.networking.v1.IPAddressList</a></div>
+                <div class="doc-comment"><p>IPAddressList contains a list of IPAddress.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.networking.v1.IPAddress" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.networking.v1.IPAddress">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/networking/v1/IPAddress/index.html">k8s.api.networking.v1.IPAddress</a></div>
+                <div class="doc-comment"><p>IPAddress represents a single IP of a single IP Family.</p></div>
               </div>
             </div>
           </li>
@@ -2173,7 +3044,7 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               </div>
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/discovery/v1/EndpointSlice/index.html">k8s.api.discovery.v1.EndpointSlice</a></div>
-                <div class="doc-comment"><p>EndpointSlice represents a subset of the endpoints that implement a service.</p></div>
+                <div class="doc-comment"><p>EndpointSlice represents a set of service endpoints.</p></div>
               </div>
             </div>
           </li>
@@ -2977,7 +3848,7 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               </div>
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/core/v1/EnvFromSource/index.html">k8s.api.core.v1.EnvFromSource</a></div>
-                <div class="doc-comment"><p>EnvFromSource represents the source of a set of ConfigMaps</p></div>
+                <div class="doc-comment"><p>EnvFromSource represents the source of a set of ConfigMaps or Secrets</p></div>
               </div>
             </div>
           </li>
@@ -2985,11 +3856,11 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             <div id="k8s.api.core.v1.EndpointsList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.core.v1.EndpointsList">link</a>
               <div class="member-left">
-                <div class="member-modifiers">module </div>
+                <div class="member-modifiers member-deprecated">module </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><a class="name-decl" href="./api/core/v1/EndpointsList/index.html">k8s.api.core.v1.EndpointsList</a></div>
-                <div class="doc-comment"><p>EndpointsList is a list of endpoints.</p></div>
+                <div class="member-signature member-deprecated"><a class="name-decl" href="./api/core/v1/EndpointsList/index.html">k8s.api.core.v1.EndpointsList</a></div>
+                <div class="doc-comment">Deprecated.</div>
               </div>
             </div>
           </li>
@@ -2997,11 +3868,23 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             <div id="k8s.api.core.v1.Endpoints" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.core.v1.Endpoints">link</a>
               <div class="member-left">
+                <div class="member-modifiers member-deprecated">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature member-deprecated"><a class="name-decl" href="./api/core/v1/Endpoints/index.html">k8s.api.core.v1.Endpoints</a></div>
+                <div class="doc-comment">Deprecated.</div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.core.v1.ContainerRestartRule" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.core.v1.ContainerRestartRule">link</a>
+              <div class="member-left">
                 <div class="member-modifiers">module </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><a class="name-decl" href="./api/core/v1/Endpoints/index.html">k8s.api.core.v1.Endpoints</a></div>
-                <div class="doc-comment"><p>Endpoints is a collection of endpoints that implement the actual service.</p></div>
+                <div class="member-signature"><a class="name-decl" href="./api/core/v1/ContainerRestartRule/index.html">k8s.api.core.v1.ContainerRestartRule</a></div>
+                <div class="doc-comment"><p>ContainerRestartRule describes how a container exit is handled.</p></div>
               </div>
             </div>
           </li>
@@ -3081,11 +3964,11 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             <div id="k8s.api.core.v1.Binding" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.core.v1.Binding">link</a>
               <div class="member-left">
-                <div class="member-modifiers member-deprecated">module </div>
+                <div class="member-modifiers">module </div>
               </div>
               <div class="member-main">
-                <div class="member-signature member-deprecated"><a class="name-decl" href="./api/core/v1/Binding/index.html">k8s.api.core.v1.Binding</a></div>
-                <div class="doc-comment">Deprecated.</div>
+                <div class="member-signature"><a class="name-decl" href="./api/core/v1/Binding/index.html">k8s.api.core.v1.Binding</a></div>
+                <div class="doc-comment"><p>Binding ties one object to another; for example, a pod is bound to a node by a scheduler.</p></div>
               </div>
             </div>
           </li>
@@ -3138,6 +4021,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.coordination.v1beta1.LeaseCandidateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1beta1.LeaseCandidateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/coordination/v1beta1/LeaseCandidateList/index.html">k8s.api.coordination.v1beta1.LeaseCandidateList</a></div>
+                <div class="doc-comment"><p>LeaseCandidateList is a list of Lease objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.coordination.v1beta1.LeaseCandidate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1beta1.LeaseCandidate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/coordination/v1beta1/LeaseCandidate/index.html">k8s.api.coordination.v1beta1.LeaseCandidate</a></div>
+                <div class="doc-comment"><p>LeaseCandidate defines a candidate for a Lease object.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.coordination.v1beta1.Lease" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1beta1.Lease">link</a>
               <div class="member-left">
@@ -3146,6 +4053,54 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/coordination/v1beta1/Lease/index.html">k8s.api.coordination.v1beta1.Lease</a></div>
                 <div class="doc-comment"><p>Lease defines a lease concept.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.coordination.v1alpha2.LeaseCandidateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1alpha2.LeaseCandidateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/coordination/v1alpha2/LeaseCandidateList/index.html">k8s.api.coordination.v1alpha2.LeaseCandidateList</a></div>
+                <div class="doc-comment"><p>LeaseCandidateList is a list of Lease objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.coordination.v1alpha2.LeaseCandidate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1alpha2.LeaseCandidate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/coordination/v1alpha2/LeaseCandidate/index.html">k8s.api.coordination.v1alpha2.LeaseCandidate</a></div>
+                <div class="doc-comment"><p>LeaseCandidate defines a candidate for a Lease object.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.coordination.v1alpha1.LeaseCandidateList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1alpha1.LeaseCandidateList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/coordination/v1alpha1/LeaseCandidateList/index.html">k8s.api.coordination.v1alpha1.LeaseCandidateList</a></div>
+                <div class="doc-comment"><p>LeaseCandidateList is a list of Lease objects.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.coordination.v1alpha1.LeaseCandidate" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.coordination.v1alpha1.LeaseCandidate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/coordination/v1alpha1/LeaseCandidate/index.html">k8s.api.coordination.v1alpha1.LeaseCandidate</a></div>
+                <div class="doc-comment"><p>LeaseCandidate defines a candidate for a Lease object.</p></div>
               </div>
             </div>
           </li>
@@ -3174,6 +4129,54 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.certificates.v1beta1.PodCertificateRequestList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1beta1.PodCertificateRequestList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/certificates/v1beta1/PodCertificateRequestList/index.html">k8s.api.certificates.v1beta1.PodCertificateRequestList</a></div>
+                <div class="doc-comment"><p>PodCertificateRequestList is a collection of PodCertificateRequest objects</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.certificates.v1beta1.PodCertificateRequest" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1beta1.PodCertificateRequest">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/certificates/v1beta1/PodCertificateRequest/index.html">k8s.api.certificates.v1beta1.PodCertificateRequest</a></div>
+                <div class="doc-comment"><p>PodCertificateRequest encodes a pod requesting a certificate from a given signer.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.certificates.v1beta1.ClusterTrustBundleList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1beta1.ClusterTrustBundleList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/certificates/v1beta1/ClusterTrustBundleList/index.html">k8s.api.certificates.v1beta1.ClusterTrustBundleList</a></div>
+                <div class="doc-comment"><p>ClusterTrustBundleList is a collection of ClusterTrustBundle objects</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.certificates.v1beta1.ClusterTrustBundle" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1beta1.ClusterTrustBundle">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/certificates/v1beta1/ClusterTrustBundle/index.html">k8s.api.certificates.v1beta1.ClusterTrustBundle</a></div>
+                <div class="doc-comment"><p>ClusterTrustBundle is a cluster-scoped container for X.509 trust anchors (root certificates).</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.certificates.v1beta1.CertificateSigningRequestList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1beta1.CertificateSigningRequestList">link</a>
               <div class="member-left">
@@ -3193,6 +4196,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/certificates/v1beta1/CertificateSigningRequest/index.html">k8s.api.certificates.v1beta1.CertificateSigningRequest</a></div>
                 <div class="doc-comment"><p>Describes a certificate signing request</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.certificates.v1alpha1.PodCertificateRequestList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1alpha1.PodCertificateRequestList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/certificates/v1alpha1/PodCertificateRequestList/index.html">k8s.api.certificates.v1alpha1.PodCertificateRequestList</a></div>
+                <div class="doc-comment"><p>PodCertificateRequestList is a collection of PodCertificateRequest objects</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.certificates.v1alpha1.PodCertificateRequest" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.certificates.v1alpha1.PodCertificateRequest">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/certificates/v1alpha1/PodCertificateRequest/index.html">k8s.api.certificates.v1alpha1.PodCertificateRequest</a></div>
+                <div class="doc-comment"><p>PodCertificateRequest encodes a pod requesting a certificate from a given signer.</p></div>
               </div>
             </div>
           </li>
@@ -3893,6 +4920,18 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.admissionregistration.v1beta1.Variable" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.Variable">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/Variable/index.html">k8s.api.admissionregistration.v1beta1.Variable</a></div>
+                <div class="doc-comment"><p>Variable is the definition of a variable that is used for composition.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.admissionregistration.v1beta1.ValidatingWebhookConfigurationList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.ValidatingWebhookConfigurationList">link</a>
               <div class="member-left">
@@ -3977,6 +5016,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.admissionregistration.v1beta1.ParamRef" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.ParamRef">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/ParamRef/index.html">k8s.api.admissionregistration.v1beta1.ParamRef</a></div>
+                <div class="doc-comment"><p>ParamRef describes how to locate the params to be used as input to expressions of rules applied by a policy binding.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1beta1.ParamKind" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.ParamKind">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/ParamKind/index.html">k8s.api.admissionregistration.v1beta1.ParamKind</a></div>
+                <div class="doc-comment"><p>ParamKind is a tuple of Group Kind and Version.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.admissionregistration.v1beta1.MutatingWebhookConfigurationList" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MutatingWebhookConfigurationList">link</a>
               <div class="member-left">
@@ -4001,6 +5064,54 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/MutatingAdmissionPolicyList/index.html">k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyList</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicyList is a list of MutatingAdmissionPolicy.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyBindingList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyBindingList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/MutatingAdmissionPolicyBindingList/index.html">k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyBindingList</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicyBindingList is a list of MutatingAdmissionPolicyBinding.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyBinding" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyBinding">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/MutatingAdmissionPolicyBinding/index.html">k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicyBinding</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicyBinding binds the MutatingAdmissionPolicy with parametrized resources.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicy" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicy">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/MutatingAdmissionPolicy/index.html">k8s.api.admissionregistration.v1beta1.MutatingAdmissionPolicy</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicy describes the definition of an admission mutation policy that mutates the object coming into admission chain.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.admissionregistration.v1beta1.MatchResources" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MatchResources">link</a>
               <div class="member-left">
@@ -4009,6 +5120,30 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/MatchResources/index.html">k8s.api.admissionregistration.v1beta1.MatchResources</a></div>
                 <div class="doc-comment"><p>MatchResources decides whether to run the admission control policy on an object based on whether it meets the match criteria.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1beta1.MatchCondition" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1beta1.MatchCondition">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1beta1/MatchCondition/index.html">k8s.api.admissionregistration.v1beta1.MatchCondition</a></div>
+                <div class="doc-comment"><p>MatchCondition represents a condition which must be fulfilled for a request to be sent to a webhook.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.Variable" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.Variable">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/Variable/index.html">k8s.api.admissionregistration.v1alpha1.Variable</a></div>
+                <div class="doc-comment"><p>Variable is the definition of a variable that is used for composition.</p></div>
               </div>
             </div>
           </li>
@@ -4061,6 +5196,78 @@ indicating the Kubernetes version that it was either introduced or removed in.</
             </div>
           </li>
           <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.ParamRef" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.ParamRef">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/ParamRef/index.html">k8s.api.admissionregistration.v1alpha1.ParamRef</a></div>
+                <div class="doc-comment"><p>ParamRef describes how to locate the params to be used as input to expressions of rules applied by a policy binding.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.ParamKind" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.ParamKind">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/ParamKind/index.html">k8s.api.admissionregistration.v1alpha1.ParamKind</a></div>
+                <div class="doc-comment"><p>ParamKind is a tuple of Group Kind and Version.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/MutatingAdmissionPolicyList/index.html">k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyList</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicyList is a list of MutatingAdmissionPolicy.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyBindingList" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyBindingList">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/MutatingAdmissionPolicyBindingList/index.html">k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyBindingList</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicyBindingList is a list of MutatingAdmissionPolicyBinding.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyBinding" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyBinding">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/MutatingAdmissionPolicyBinding/index.html">k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicyBinding</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicyBinding binds the MutatingAdmissionPolicy with parametrized resources.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicy" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicy">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/MutatingAdmissionPolicy/index.html">k8s.api.admissionregistration.v1alpha1.MutatingAdmissionPolicy</a></div>
+                <div class="doc-comment"><p>MutatingAdmissionPolicy describes the definition of an admission mutation policy that mutates the object coming into admission chain.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="k8s.api.admissionregistration.v1alpha1.MatchResources" class="anchor"> </div>
             <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.MatchResources">link</a>
               <div class="member-left">
@@ -4069,6 +5276,17 @@ indicating the Kubernetes version that it was either introduced or removed in.</
               <div class="member-main">
                 <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/MatchResources/index.html">k8s.api.admissionregistration.v1alpha1.MatchResources</a></div>
                 <div class="doc-comment"><p>MatchResources decides whether to run the admission control policy on an object based on whether it meets the match criteria.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="k8s.api.admissionregistration.v1alpha1.MatchCondition" class="anchor"> </div>
+            <div class="member with-page-link"><a class="member-selflink material-icons" href="#k8s.api.admissionregistration.v1alpha1.MatchCondition">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">module </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><a class="name-decl" href="./api/admissionregistration/v1alpha1/MatchCondition/index.html">k8s.api.admissionregistration.v1alpha1.MatchCondition</a></div>
               </div>
             </div>
           </li>

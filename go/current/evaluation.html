@@ -7,15 +7,19 @@
     <link rel="canonical" href="https://pkl-lang.org/go/current/evaluation.html">
     <link rel="prev" href="quickstart.html">
     <link rel="next" href="codegen.html">
-    <meta name="generator" content="Antora 3.1.7">
+    <meta name="generator" content="Antora 3.2.0">
     <link rel="stylesheet" href="../../_/css/site.css">
+<link rel="stylesheet" href="../../_/css/theme-vars.css">
+<link rel="stylesheet" href="../../_/css/theme-switch.css">
 <link rel="stylesheet" href="../../_/css/site-extra.css">
 <link rel="stylesheet" href="../../_/css/search.css">
+<link rel="stylesheet" href="../../_/css/syntax-highlights.css">
 <link rel="stylesheet" href="../../_/css/vendor/tabs.css">
 <link rel="icon" type="image/svg+xml" href="../../_/img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../_/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../_/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../../_/img/favicon-16x16.png">
+<script src="../../_/js/theme-switcher.js"></script>
   </head>
   <body class="article">
 <header class="header">
@@ -40,7 +44,14 @@
         </div>
       </div>
       <div class="navbar-end">
-        <a class="navbar-item" href="../../main/current/index.html">Language</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a href="../../main/current/index.html" class="navbar-link">Language</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="../../main/current/introduction/index.html">Introduction</a>
+            <a class="navbar-item" href="../../main/current/language-reference/index.html">Reference</a>
+            <a class="navbar-item" href="../../main/current/pkl-cli/index.html">CLI</a>
+          </div>
+        </div>
         <div class="navbar-item has-dropdown is-hoverable">
           <a href="../../main/current/language-bindings.html" class="navbar-link">Bindings</a>
           <div class="navbar-dropdown">
@@ -69,14 +80,15 @@
           <a href="../../main/current/resources.html" class="navbar-link">Resources</a>
           <div class="navbar-dropdown">
             <a class="navbar-item" href="https://github.com/apple/pkl">GitHub</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/pkl/current/index.html">Standard Library</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/">Package Docs</a>
+            <a class="navbar-item" href="../../package-docs/pkl/current/index.html">Standard Library</a>
+            <a class="navbar-item" href="../../package-docs/">Package Docs</a>
             <a class="navbar-item" href="../../main/current/style-guide/index.html">Style Guide</a>
+            <a class="navbar-item" href="../../main/current/release-notes/index.html">Release Notes</a>
             <a class="navbar-item" href="../../security.html">Security</a>
           </div>
         </div>
         <div class="navbar-item has-dropdown is-hoverable">
-          <a href="../../main/current/community.html" class="navbar-link">Community</a>
+          <a href="../../community.html" class="navbar-link">Community</a>
           <div class="navbar-dropdown is-right">
             <a class="navbar-item" href="https://github.com/apple/pkl/discussions" target="_blank">GitHub Discussions</a>
             <a class="navbar-item" href="../../blog/index.html">Blog</a>
@@ -87,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="go" data-version="0.9.0">
+<div class="nav-container" data-component="go" data-version="0.15.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -120,29 +132,53 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Go Bindings</span>
-    <span class="version">0.9.0</span>
+    <span class="version">0.15</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../intellij/current/index.html">0.31.1</a>
+          <a href="../../intellij/current/index.html">0.39</a>
         </li>
         <li class="version">
-          <a href="../../intellij/0.30.1/index.html">0.30.1</a>
+          <a href="../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
-          <a href="../../intellij/0.29.0/index.html">0.29.0</a>
+          <a href="../../intellij/0.37/index.html">0.37</a>
         </li>
         <li class="version">
-          <a href="../../intellij/0.28.0/index.html">0.28.0</a>
+          <a href="../../intellij/0.36/index.html">0.36</a>
         </li>
         <li class="version">
-          <a href="../../intellij/0.27.0/index.html">0.27.0</a>
+          <a href="../../intellij/0.35/index.html">0.35</a>
         </li>
         <li class="version">
-          <a href="../../intellij/0.26.0/index.html">0.26.0</a>
+          <a href="../../intellij/0.34/index.html">0.34</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.33/index.html">0.33</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.32/index.html">0.32</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.26/index.html">0.26</a>
         </li>
       </ul>
     </li>
@@ -150,16 +186,34 @@
       <div class="title"><a href="../../main/current/index.html">Main Project</a></div>
       <ul class="versions">
         <li class="version">
-          <a href="../../main/latest/index.html">0.28.0-dev</a>
+          <a href="../../main/latest/index.html">0.34.0-dev</a>
         </li>
         <li class="version is-latest">
-          <a href="../../main/current/index.html">0.27.1</a>
+          <a href="../../main/current/index.html">0.33</a>
         </li>
         <li class="version">
-          <a href="../../main/0.26.3/index.html">0.26.3</a>
+          <a href="../../main/0.32/index.html">0.32</a>
         </li>
         <li class="version">
-          <a href="../../main/0.25.3/index.html">0.25.3</a>
+          <a href="../../main/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../main/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../main/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../main/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../main/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../main/0.26/index.html">0.26</a>
+        </li>
+        <li class="version">
+          <a href="../../main/0.25/index.html">0.25</a>
         </li>
       </ul>
     </li>
@@ -167,7 +221,7 @@
       <div class="title"><a href="../../neovim/current/index.html">Neovim Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../neovim/current/index.html">0.6.0</a>
+          <a href="../../neovim/current/index.html">0.6</a>
         </li>
       </ul>
     </li>
@@ -178,19 +232,72 @@
       <div class="title"><a href="index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.9.0</a>
+          <a href="index.html">0.15</a>
         </li>
         <li class="version">
-          <a href="../0.8.0/index.html">0.8.0</a>
+          <a href="../0.14/index.html">0.14</a>
         </li>
         <li class="version">
-          <a href="../0.7.0/index.html">0.7.0</a>
+          <a href="../0.13/index.html">0.13</a>
         </li>
         <li class="version">
-          <a href="../0.6.0/index.html">0.6.0</a>
+          <a href="../0.12/index.html">0.12</a>
         </li>
         <li class="version">
-          <a href="../0.5.3/index.html">0.5.3</a>
+          <a href="../0.11/index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../0.10/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../0.5/index.html">0.5</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../lsp/current/index.html">Pkl Language Server</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.2/index.html">0.2</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.1/index.html">0.1</a>
         </li>
       </ul>
     </li>
@@ -198,18 +305,34 @@
       <div class="title"><a href="../../swift/current/index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../swift/current/index.html">0.3.0</a>
+          <a href="../../swift/current/index.html">0.11</a>
         </li>
         <li class="version">
-          <a href="../../swift/0.2.3/index.html">0.2.3</a>
+          <a href="../../swift/0.10/index.html">0.10</a>
         </li>
-      </ul>
-    </li>
-    <li class="component">
-      <div class="title"><a href="../../lsp/current/index.html">pkl-lsp</a></div>
-      <ul class="versions">
-        <li class="version is-latest">
-          <a href="../../lsp/current/index.html">0.1.2</a>
+        <li class="version">
+          <a href="../../swift/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../swift/0.2/index.html">0.2</a>
         </li>
       </ul>
     </li>
@@ -220,10 +343,16 @@
       <div class="title"><a href="../../spring/current/index.html">Spring Boot Integration</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../spring/current/index.html">0.16.0</a>
+          <a href="../../spring/current/index.html">0.18</a>
         </li>
         <li class="version">
-          <a href="../../spring/0.15.0/index.html">0.15.0</a>
+          <a href="../../spring/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../spring/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../spring/0.15/index.html">0.15</a>
         </li>
       </ul>
     </li>
@@ -231,16 +360,37 @@
       <div class="title"><a href="../../vscode/current/index.html">VS Code Extension</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../vscode/current/index.html">0.18.2</a>
+          <a href="../../vscode/current/index.html">0.25</a>
         </li>
         <li class="version">
-          <a href="../../vscode/0.17.0/index.html">0.17.0</a>
+          <a href="../../vscode/0.24/index.html">0.24</a>
         </li>
         <li class="version">
-          <a href="../../vscode/0.16.0/index.html">0.16.0</a>
+          <a href="../../vscode/0.23/index.html">0.23</a>
         </li>
         <li class="version">
-          <a href="../../vscode/0.11.0/index.html">0.11.0</a>
+          <a href="../../vscode/0.22/index.html">0.22</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.21/index.html">0.21</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.20/index.html">0.20</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.19/index.html">0.19</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.18/index.html">0.18</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../vscode/0.11/index.html">0.11</a>
         </li>
       </ul>
     </li>
@@ -260,16 +410,22 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.9.0</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.15</button>
   <div class="version-menu">
-    <a class="version is-current" href="evaluation.html">0.9.0</a>
-    <a class="version" href="../0.8.0/evaluation.html">0.8.0</a>
-    <a class="version" href="../0.7.0/evaluation.html">0.7.0</a>
-    <a class="version" href="../0.6.0/evaluation.html">0.6.0</a>
-    <a class="version" href="../0.5.3/evaluation.html">0.5.3</a>
+    <a class="version is-current" href="evaluation.html">0.15</a>
+    <a class="version" href="../0.14/evaluation.html">0.14</a>
+    <a class="version" href="../0.13/evaluation.html">0.13</a>
+    <a class="version" href="../0.12/evaluation.html">0.12</a>
+    <a class="version" href="../0.11/evaluation.html">0.11</a>
+    <a class="version" href="../0.10/evaluation.html">0.10</a>
+    <a class="version" href="../0.9/evaluation.html">0.9</a>
+    <a class="version" href="../0.8/evaluation.html">0.8</a>
+    <a class="version" href="../0.7/evaluation.html">0.7</a>
+    <a class="version" href="../0.6/evaluation.html">0.6</a>
+    <a class="version" href="../0.5/evaluation.html">0.5</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-go/edit/release/0.9/docs/modules/ROOT/pages/evaluation.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-go/edit/release/0.15/docs/modules/ROOT/pages/evaluation.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -283,8 +439,65 @@
 <p>pkl-go provides a rich API for evaluating Pkl files in Go via <a href="https://pkg.go.dev/github.com/apple/pkl-go/pkl#Evaluator"><code>pkl.Evaluator</code></a>. It can be configured with <a href="#custom-readers">custom readers</a>, have its own security settings, control
 external property inputs, and more.</p>
 </div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="binding-to-pkl"><a class="anchor" href="#binding-to-pkl"></a><a class="link" href="#binding-to-pkl">Binding to Pkl</a></h2>
+<div class="sectionbody">
 <div class="paragraph">
-<p>Evaluation occurs by spawning the <code>pkl</code> cli as a child process, and communicates via message passing.</p>
+<p>There are two ways to bind to Pkl.</p>
+</div>
+<div class="sect2">
+<h3 id="spawning-a-child-process"><a class="anchor" href="#spawning-a-child-process"></a><a class="link" href="#spawning-a-child-process">Spawning a child process</a></h3>
+<div class="paragraph">
+<p>pkl-go can call into Pkl by spawning the <code>pkl</code> CLI as a child process.
+This binding mode requires that the CLI be available on the machine&#8217;s <code>PATH</code>.</p>
+</div>
+<div class="paragraph">
+<p>This is the default binding for pkl-go.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="calling-into-libpkl"><a class="anchor" href="#calling-into-libpkl"></a><a class="link" href="#calling-into-libpkl">Calling into <code>libpkl</code></a></h3>
+<div class="paragraph">
+<p>pkl-go can call into Pkl&#8217;s C library, <a href="https://pkl-lang.org/main/current/libpkl/index.html">libpkl</a>.
+This means that Go applications call into Pkl as an in-process method call.
+This also means that your application must be built using CGO.</p>
+</div>
+<div class="paragraph">
+<p>When linking to libpkl, it is possible to link either to the static library, or the dynamic library.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Linking to the static library means that libpkl will be copied into your final executable, so that your executable can be used standalone without a system dependency.
+However, this affects the binary size of your executable (libpkl is about 100MB).</p>
+</li>
+<li>
+<p>Linking to the dynamic library means that libpkl must be installed on the host machine that runs your executable.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>To build against libpkl, your Go application should include build tag <code>libpkl</code>, and build with CGO.</p>
+</div>
+<div class="paragraph">
+<p>Example:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">CGO_ENABLED=1 go build main.go -tags libpkl</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>By default, this links to the shared library.
+To link to the static library, add tag <code>libpkl_static</code>:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">CGO_ENABLED=1 go build main.go -tags libpkl,libpkl_static</code></pre>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -305,13 +518,12 @@ external property inputs, and more.</p>
 </ol>
 </div>
 <div class="paragraph">
-<p>These two constructors are distinguished by how they manage the lifecycle of the underlying <code>pkl</code> child process.
-<code>pkl.NewEvaluator</code> will spawn a child process per-evaluator, whereas <code>pkl.EvaluatorManager.NewEvalutor</code> will spawn a
-child process for the lifetime of the evaluator manager.</p>
+<p>These two constructors are distinguished by how they manage the lifecycle of the underlying executor<sup class="footnote" id="_footnote_executor">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup>.
+<code>pkl.NewEvaluator</code> will spawn an executor per-evaluator, whereas <code>pkl.EvaluatorManager.NewEvalutor</code> will spawn an executor for the lifetime of the evaluator manager.</p>
 </div>
 <div class="paragraph">
-<p>For most use-cases, it is sufficient to use the <code>pkl.NewEvaluator</code> constructor. If multiple evaluators are desired,
-for example, to maintain separate caches or to have different settings, the evaluator manager should be used.</p>
+<p>For most use-cases, it is sufficient to use the <code>pkl.NewEvaluator</code> constructor.
+If multiple evaluators are desired, for example, to maintain separate caches or to have different settings, the evaluator manager should be used.</p>
 </div>
 </div>
 </div>
@@ -554,6 +766,12 @@ a reader may be registered to resolve the Pkl expression <code>read("secret:FOO"
 </div>
 </div>
 </div>
+<div id="footnotes">
+<hr>
+<div class="footnote" id="_footnotedef_1">
+<a href="#_footnoteref_1">1</a>. When binding to Pkl as a child process, an "executor" is a child process instance. When binding to libpkl, an "executor" is a thread.
+</div>
+</div>
 <nav class="pagination">
   <span class="prev"><a href="quickstart.html">Quickstart</a></span>
   <span class="next"><a href="codegen.html">Code Generation</a></span>
@@ -563,9 +781,19 @@ a reader may be registered to resolve the Pkl expression <code>read("secret:FOO"
 </main>
 </div>
 <footer class="footer">
-  <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+  <div class="footer-content">
+    <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+    <div class="theme-selector">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select" class="theme-dropdown">
+        <option value="system">💻 System</option>
+        <option value="light">☀️ Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+    </div>
+  </div>
 </footer>
-<script src="../../_/js/site.js"></script>
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
 <script src="../../_/js/site-support.js"></script>
 <script async src="../../_/js/vendor/highlight.js"></script>
 <script async src="../../_/js/vendor/tabs.js"></script>

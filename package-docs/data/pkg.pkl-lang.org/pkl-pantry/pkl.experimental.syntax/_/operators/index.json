@@ -1,0 +1,36 @@
+{
+  "knownVersions": [
+    {
+      "text": "1.2.2",
+      "href": "../../1.2.2/operators/index.html"
+    },
+    {
+      "text": "1.2.1",
+      "href": "../../1.2.1/operators/index.html"
+    },
+    {
+      "text": "1.2.0",
+      "href": "../../1.2.0/operators/index.html"
+    },
+    {
+      "text": "1.1.0",
+      "href": "../../1.1.0/operators/index.html"
+    },
+    {
+      "text": "1.0.3",
+      "href": "../../1.0.3/operators/index.html"
+    },
+    {
+      "text": "1.0.2",
+      "href": "../../1.0.2/operators/index.html"
+    },
+    {
+      "text": "1.0.1",
+      "href": "../../1.0.1/operators/index.html"
+    },
+    {
+      "text": "1.0.0",
+      "href": "../../1.0.0/operators/index.html"
+    }
+  ]
+}

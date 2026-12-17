@@ -1,24 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
   <head>
-    <title>String (pkl/base:0.27.1) • Packages</title>
+    <meta charset="UTF-8">
+    <title>String (pkl/base:0.33.1) • Packages</title>
     <script src="../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../data/pkl/_/base/String.json" with { type: "json" }
+      import perPackageVersionData from "../../../data/pkl/0.33.1/base/String.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "0.33.1");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
     <script src="../../../scripts/scroll-into-view.min.js" defer="defer"></script>
-    <script src="../../../data/pkl/0.27.1/base/String.js" defer="defer"></script>
     <link href="../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../../../images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../../../images/favicon-16x16.png">
-    <meta charset="UTF-8">
   </head>
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../index.html">Packages</a></div>
-      <div id="search"><i id="search-icon" class="material-icons">search</i><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.27.1" data-package-url-prefix="../" data-module-name="pkl.base" data-class-name="String" data-root-url-prefix="../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.33.1" data-package-url-prefix="../" data-module-name="pkl.base" data-class-name="String" data-root-url-prefix="../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../index.html">pkl</a> &gt; <a class="declaration-parent-link" href="index.html">pkl.base</a>
-      <h1 id="declaration-title">String<span id="declaration-version">0.27.1</span></h1>
+      <h1 id="declaration-title">String<span id="declaration-version">0.33.1</span></h1>
       <ul class="member-group-links">
         <li><a href="#_overview">Overview</a></li>
         <li><a href="#_properties">Properties</a></li>
@@ -29,9 +36,9 @@
         <div class="member-signature">external class <span class="name-decl">String</span> extends <a href="Any.html" class="name-ref">Any</a></div>
         <div class="doc-comment"><p>A sequence of Unicode characters (code points).</p></div>
         <dl class="member-info">
-          <dt class="runtime-data hidden">Known subtypes:</dt>
+          <dt class="runtime-data hidden">Known subtypes in package:</dt>
           <dd id="known-subtypes" class="runtime-data hidden"></dd>
-          <dt class="runtime-data hidden">Known usages:</dt>
+          <dt class="runtime-data hidden">Known usages in package:</dt>
           <dd id="known-usages" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">All versions:</dt>
           <dd id="known-versions" class="runtime-data hidden"></dd>
@@ -102,6 +109,22 @@ str1 + str2 // concatenation
             </div>
           </li>
           <li>
+            <div id="isNotEmpty" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isNotEmpty">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">isNotEmpty</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
+                <div class="doc-comment"><p>Tells whether this string is not empty.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
+<pre><code>!&quot;&quot;.isNotEmpty
+&quot;abc&quot;.isNotEmpty
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="isBlank" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isBlank">link</a>
               <div class="member-left">
@@ -120,6 +143,24 @@ str1 + str2 // concatenation
             </div>
           </li>
           <li>
+            <div id="isNotBlank" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isNotBlank">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">isNotBlank</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
+                <div class="doc-comment"><p>Tells if at least one character is not Unicode &quot;White_Space&quot;.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
+<pre><code>!&quot;&quot;.isNotBlank
+!&quot;   &quot;.isNotBlank
+!&quot;\t\n\r&quot;.isNotBlank
+&quot;abc&quot;.isNotBlank
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="isRegex" class="anchor"> </div>
             <div class="member"><a class="member-selflink material-icons" href="#isRegex">link</a>
               <div class="member-left">
@@ -128,6 +169,57 @@ str1 + str2 // concatenation
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">isRegex</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
                 <div class="doc-comment"><p>Tells if this string is a valid regular expression according to <a href="Regex.html"><code>Regex</code></a>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="isGlobPattern" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isGlobPattern">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">isGlobPattern</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
+                <div class="doc-comment"><p>Tells if this string is a valid glob pattern.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>For reference, see
+<a href="https://pkl-lang.org/main/current/language-reference/index.html#glob-patterns">https://pkl-lang.org/main/current/language-reference/index.html#glob-patterns</a>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="isBase64" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isBase64">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">isBase64</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
+                <div class="doc-comment"><p>Tells if this is a valid base64-encoded string.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
+<pre><code>&quot;AQIDBA==&quot;.isBase64
+!&quot;hello there&quot;.isBase64
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="isValidUrl" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#isValidUrl">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">isValidUrl</span>: <a href="Boolean.html" class="name-ref">Boolean</a></div>
+                <div class="doc-comment"><p>Tells if this is a valid absolute URL according to
+<a href="https://www.rfc-editor.org/rfc/rfc3986">RFC 3986</a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Stricter than <a href="../net/index.html#Url()"><code>net.Url()</code></a>, which also parses a relative reference, and which percent-encodes
+whatever cannot appear literally in a URL component.</p>
+<p>Facts:</p>
+<pre><code>&quot;https://example.com/a?q=1#f&quot;.isValidUrl
+&quot;mailto:user@example.com&quot;.isValidUrl
+!&quot;./foo&quot;.isValidUrl
+!&quot;http://example.com/some path&quot;.isValidUrl
+</code></pre></div>
               </div>
             </div>
           </li>
@@ -215,6 +307,21 @@ cryptographic hash of this string's UTF-8 byte sequence.</p></div>
             </div>
           </li>
           <li>
+            <div id="base64DecodedBytes" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#base64DecodedBytes">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">base64DecodedBytes</span>: <a href="Bytes.html" class="name-ref">Bytes</a></div>
+                <div class="doc-comment"><p>Converts this base64-format string into <a href="Bytes.html"><code>Bytes</code></a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
+<pre><code>&quot;AQIDBA==&quot;.base64DecodedBytes = Bytes(1, 2, 3, 4)
+</code></pre></div>
+              </div>
+            </div>
+          </li>
+          <li>
             <div id="chars" class="anchor"> </div>
             <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#chars">link</a>
               <div class="member-left">
@@ -257,7 +364,7 @@ cryptographic hash of this string's UTF-8 byte sequence.</p></div>
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a><span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="Class.html" class="name-ref">Class</a>&lt;this&gt;<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns the class of <code>this</code>.</p></div>
               </div>
             </div>
@@ -284,9 +391,10 @@ cryptographic hash of this string's UTF-8 byte sequence.</p></div>
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="index.html#NonNull" class="name-ref">NonNull</a>) -&gt; <a href="String.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="String.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
+                <div class="member-signature"><span class="context"><a href="Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (this) -&gt; <a href="String.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="String.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="index.html" class="name-ref">pkl.base</a>)</span></div>
                 <div class="doc-comment"><p>Returns <code>this |&gt; transform</code> if <code>this</code> is non-null, and <code>null</code> otherwise.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's <code>map</code> and <code>flatMap</code> methods.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's
+<code>map</code> and <code>flatMap</code> methods.</p></div>
               </div>
             </div>
           </li>
@@ -321,7 +429,8 @@ cryptographic hash of this string's UTF-8 byte sequence.</p></div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">substring</span>(<span class="param1">start</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param2">exclusiveEnd</span>: <a href="Int.html" class="name-ref">Int</a>): <a href="String.html" class="name-ref">String</a></div>
                 <div class="doc-comment"><p>Returns the substring from <code>start</code> until <code>exclusiveEnd</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>start</code> is outside range <code>0</code>..<a href="String.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range <code>start</code>..<code>length</code>.</p>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if <code>start</code> is outside range <code>0</code>..<a href="String.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range
+<code>start</code>..<code>length</code>.</p>
 <p>Facts:</p>
 <pre><code>&quot;abcde&quot;.substring(0, 0) == &quot;&quot;
 &quot;abcde&quot;.substring(0, 1) == &quot;a&quot;
@@ -343,7 +452,8 @@ cryptographic hash of this string's UTF-8 byte sequence.</p></div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">substringOrNull</span>(<span class="param1">start</span>: <a href="Int.html" class="name-ref">Int</a>, <span class="param2">exclusiveEnd</span>: <a href="Int.html" class="name-ref">Int</a>): <a href="String.html" class="name-ref">String</a>?</div>
                 <div class="doc-comment"><p>Returns the substring from <code>start</code> until <code>exclusiveEnd</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if <code>start</code> is outside range <code>0</code>..<a href="String.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range <code>start</code>..<code>length</code>.</p>
+                <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if <code>start</code> is outside range <code>0</code>..<a href="String.html#length"><code>length</code></a> or <code>exclusiveEnd</code> is outside range
+<code>start</code>..<code>length</code>.</p>
 <p>Facts:</p>
 <pre><code>&quot;abcde&quot;.substringOrNull(0, 0) == &quot;&quot;
 &quot;abcde&quot;.substringOrNull(0, 1) == &quot;a&quot;
@@ -768,7 +878,8 @@ in this string, or <code>null</code> if <code>pattern</code> does not occur in t
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">trim</span>(): <a href="String.html" class="name-ref">String</a></div>
-                <div class="doc-comment"><p>Removes any leading and trailing characters with Unicode property &quot;White_Space&quot; from this string.</p></div>
+                <div class="doc-comment"><p>Removes any leading and trailing characters with Unicode property &quot;White_Space&quot; from this
+string.</p></div>
                 <dl class="member-info expandable hidden collapsed">
                   <dt>Also known as:</dt>
                   <dd><code>strip</code></dd>
@@ -871,7 +982,8 @@ in this string, or <code>null</code> if <code>pattern</code> does not occur in t
                 <div class="member-signature"><span class="name-decl">splitLimit</span>(<span class="param1">pattern</span>: <a href="String.html" class="name-ref">String</a>|<a href="Regex.html" class="name-ref">Regex</a>, <span class="param2">limit</span>: <a href="Int.html" class="name-ref">Int</a>(this &gt; 0)): <a href="List.html" class="name-ref">List</a>&lt;<a href="String.html" class="name-ref">String</a>&gt;</div>
                 <div class="doc-comment"><p>Splits this string matches of <code>pattern</code>, up to <code>limit</code> substrings.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Returns a <a href="List.html"><code>List</code></a> with at most <code>limit</code> elements.
-If the limit has been reached, the last entry will contain the un-split remainder of this string.</p>
+If the limit has been reached, the last entry will contain the un-split remainder of this
+string.</p>
 <p>Facts:</p>
 <pre><code>&quot;a.b.c&quot;.splitLimit(&quot;.&quot;, 2) == List(&quot;a&quot;, &quot;b.c&quot;)
 &quot;a.b.c&quot;.splitLimit(&quot;.&quot;, 1) == List(&quot;a.b.c&quot;)
@@ -923,8 +1035,15 @@ If the limit has been reached, the last entry will contain the un-split remainde
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">toInt</span>(): <a href="Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>Parses this string as a signed decimal (base 10) integer.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Throws if this string cannot be parsed as a signed decimal integer,
+                <div class="doc-comment"><p>Parses this string as a signed integer.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Supports integer formats supported by Pkl:</p>
+<ul>
+<li>Decimal (base 10)</li>
+<li>Hexadecimal (base 16) with prefix <code>0x</code></li>
+<li>Binary (base 2) with prefix <code>0b</code></li>
+<li>Octal (base 8) with prefix <code>0o</code></li>
+</ul>
+<p>Throws if this string cannot be parsed,
 or if the integer is too large to fit into <a href="Int.html"><code>Int</code></a>.</p></div>
               </div>
             </div>
@@ -937,8 +1056,15 @@ or if the integer is too large to fit into <a href="Int.html"><code>Int</code></
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">toIntOrNull</span>(): <a href="Int.html" class="name-ref">Int</a>?</div>
-                <div class="doc-comment"><p>Parses this string as a signed decimal (base 10) integer.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if this string cannot be parsed as a signed decimal integer,
+                <div class="doc-comment"><p>Parses this string as a signed integer.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Supports integer formats supported by Pkl:</p>
+<ul>
+<li>Decimal (base 10)</li>
+<li>Hexadecimal (base 16) with prefix <code>0x</code></li>
+<li>Binary (base 2) with prefix <code>0b</code></li>
+<li>Octal (base 8) with prefix <code>0o</code></li>
+</ul>
+<p>Returns <code>null</code> if this string cannot be parsed,
 or if the integer is too large to fit into <a href="Int.html"><code>Int</code></a>.</p></div>
               </div>
             </div>
@@ -992,6 +1118,22 @@ or if the integer is too large to fit into <a href="Int.html"><code>Int</code></
                 <div class="member-signature"><span class="name-decl">toBooleanOrNull</span>(): <a href="Boolean.html" class="name-ref">Boolean</a>?</div>
                 <div class="doc-comment"><p>Parses <code>&quot;true&quot;</code> to <code>true</code> and <code>&quot;false&quot;</code> to <code>false</code> (case-insensitive).</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if this string is neither <code>&quot;true&quot;</code> nor <code>&quot;false&quot;</code> (case-insensitive).</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="encodeToBytes()" class="anchor"> </div>
+            <div id="encodeToBytes().charset" class="anchor-param1"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#encodeToBytes()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">encodeToBytes</span>(<span class="param1">charset</span>: <a href="index.html#Charset" class="name-ref">Charset</a>): <a href="Bytes.html" class="name-ref">Bytes</a></div>
+                <div class="doc-comment"><p>Returns the bytes of this string, encoded using <code>charset</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Facts:</p>
+<pre><code>&quot;Parrot&quot;.encodeToBytes(&quot;UTF-8&quot;) == Bytes(80, 97, 114, 114, 111, 116)
+</code></pre></div>
               </div>
             </div>
           </li>

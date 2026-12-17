@@ -1,0 +1,20 @@
+{
+  "knownVersions": [
+    {
+      "text": "1.9.2",
+      "href": "../../../../../1.9.2/actions/create-github-app-token/v3/CreateGithubAppToken/With.html"
+    },
+    {
+      "text": "1.9.1",
+      "href": "../../../../../1.9.1/actions/create-github-app-token/v3/CreateGithubAppToken/With.html"
+    },
+    {
+      "text": "1.9.0",
+      "href": "../../../../../1.9.0/actions/create-github-app-token/v3/CreateGithubAppToken/With.html"
+    },
+    {
+      "text": "1.8.0",
+      "href": "../../../../../1.8.0/actions/create-github-app-token/v3/CreateGithubAppToken/With.html"
+    }
+  ]
+}

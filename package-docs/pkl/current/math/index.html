@@ -1,24 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
   <head>
-    <title>math (pkl:0.27.1) • Packages</title>
+    <meta charset="UTF-8">
+    <title>math (pkl:0.33.1) • Packages</title>
     <script src="../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../data/pkl/_/math/index.json" with { type: "json" }
+      import perPackageVersionData from "../../../data/pkl/0.33.1/math/index.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "0.33.1");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
     <script src="../../../scripts/scroll-into-view.min.js" defer="defer"></script>
-    <script src="../../../data/pkl/0.27.1/math/index.js" defer="defer"></script>
     <link href="../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../../../images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../../../images/favicon-16x16.png">
-    <meta charset="UTF-8">
   </head>
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../index.html">Packages</a></div>
-      <div id="search"><i id="search-icon" class="material-icons">search</i><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.27.1" data-package-url-prefix="../" data-module-name="pkl.math" data-root-url-prefix="../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkl" data-package-version="0.33.1" data-package-url-prefix="../" data-module-name="pkl.math" data-root-url-prefix="../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../index.html">pkl</a>
-      <h1 id="declaration-title">pkl.math<span id="declaration-version">0.27.1</span></h1>
+      <h1 id="declaration-title">pkl.math<span id="declaration-version">0.33.1</span></h1>
       <ul class="member-group-links">
         <li><a href="#_overview">Overview</a></li>
         <li><a href="#_properties">Properties</a></li>
@@ -32,10 +39,10 @@
           <dt class="">Module URI:</dt>
           <dd><span class="import-uri">pkl:math</span><i class="copy-uri-button material-icons">content_copy</i></dd>
           <dt class="">Pkl version:</dt>
-          <dd>0.27.0 or higher</dd>
-          <dt class="runtime-data hidden">Known subtypes:</dt>
+          <dd>0.33.1 or higher</dd>
+          <dt class="runtime-data hidden">Known subtypes in package:</dt>
           <dd id="known-subtypes" class="runtime-data hidden"></dd>
-          <dt class="runtime-data hidden">Known usages:</dt>
+          <dt class="runtime-data hidden">Known usages in package:</dt>
           <dd id="known-usages" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">All versions:</dt>
           <dd id="known-versions" class="runtime-data hidden"></dd>
@@ -54,9 +61,10 @@ are directly defined in classes <a href="../base/Number.html"><code>Number</code
                 <div class="member-modifiers">hidden </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">output</span>: <a href="../base/ModuleOutput.html" class="name-ref">ModuleOutput</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L93-L107">Source</a></div>
+                <div class="member-signature"><span class="name-decl">output</span>: <a href="../base/ModuleOutput.html" class="name-ref">ModuleOutput</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L105-L138">Source</a></div>
                 <div class="doc-comment"><p>The output of this module.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Defaults to all module properties rendered as either Pcf or the format specified on the command line.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Defaults to all module properties rendered as either Pcf or the format specified on the
+command line.</p></div>
               </div>
             </div>
           </li>
@@ -216,7 +224,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">minFiniteFloat</span>: <a href="../base/Float.html" class="name-ref">Float</a></div>
                 <div class="doc-comment"><p>The minimum finite <a href="../base/Float.html"><code>Float</code></a> value: <code>-1.7976931348623157e308</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Operations whose value is less than <code>minFiniteFloat</code> return -<a href="not_found"><code>infinity</code></a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Operations whose value is less than <code>minFiniteFloat</code> return -<a href="../base/index.html#Infinity"><code>Infinity</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -229,7 +237,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">maxFiniteFloat</span>: <a href="../base/Float.html" class="name-ref">Float</a></div>
                 <div class="doc-comment"><p>The maximum finite <a href="../base/Float.html"><code>Float</code></a> value: <code>1.7976931348623157e308</code>.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>Operations whose value is greater than <code>maxFiniteFloat</code> return <a href="not_found"><code>infinity</code></a>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Operations whose value is greater than <code>maxFiniteFloat</code> return <a href="../base/index.html#Infinity"><code>Infinity</code></a>.</p></div>
               </div>
             </div>
           </li>
@@ -253,7 +261,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">e</span>: <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>The number <a href="not_found">e</a>.</p></div>
+                <div class="doc-comment"><p>The number <a href="https://en.wikipedia.org/wiki/E_(mathematical_constant)">e</a>.</p></div>
               </div>
             </div>
           </li>
@@ -265,7 +273,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">pi</span>: <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>The number <a href="not_found">π</a>.</p></div>
+                <div class="doc-comment"><p>The number <a href="https://en.wikipedia.org/wiki/Pi">π</a>.</p></div>
               </div>
             </div>
           </li>
@@ -282,7 +290,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">getClass</span>(): <a href="../base/Class.html" class="name-ref">Class</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L43-L43">Source</a></div>
+                <div class="member-signature"><span class="name-decl">getClass</span>(): <a href="../base/Class.html" class="name-ref">Class</a>&lt;this&gt;<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L51-L51">Source</a></div>
                 <div class="doc-comment"><p>Returns the class of <code>this</code>.</p></div>
               </div>
             </div>
@@ -294,7 +302,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">toString</span>(): <a href="../base/String.html" class="name-ref">String</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L48-L48">Source</a></div>
+                <div class="member-signature"><span class="name-decl">toString</span>(): <a href="../base/String.html" class="name-ref">String</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L56-L56">Source</a></div>
                 <div class="doc-comment"><p>Returns a string representation of <code>this</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>This method is used to convert the values of string interpolation expressions to strings.</p></div>
               </div>
@@ -309,9 +317,10 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (<a href="../base/index.html#NonNull" class="name-ref">NonNull</a>) -&gt; <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L53-L53">Source</a></div>
+                <div class="member-signature"><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (this) -&gt; <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="index.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L62-L62">Source</a></div>
                 <div class="doc-comment"><p>Returns <code>this |&gt; transform</code> if <code>this</code> is non-null, and <code>null</code> otherwise.</p></div>
-                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's <code>map</code> and <code>flatMap</code> methods.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's
+<code>map</code> and <code>flatMap</code> methods.</p></div>
               </div>
             </div>
           </li>
@@ -323,7 +332,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">hasProperty</span>(<span class="param1">name</span>: <a href="../base/String.html" class="name-ref">String</a>): <a href="../base/Boolean.html" class="name-ref">Boolean</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L1723-L1723">Source</a></div>
+                <div class="member-signature"><span class="name-decl">hasProperty</span>(<span class="param1">name</span>: <a href="../base/String.html" class="name-ref">String</a>): <a href="../base/Boolean.html" class="name-ref">Boolean</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L2011-L2011">Source</a></div>
                 <div class="doc-comment"><p>Tells if this object has a property with the given <code>name</code>.</p></div>
               </div>
             </div>
@@ -336,7 +345,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">getProperty</span>(<span class="param1">name</span>: <a href="../base/String.html" class="name-ref">String</a>): unknown<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L1728-L1728">Source</a></div>
+                <div class="member-signature"><span class="name-decl">getProperty</span>(<span class="param1">name</span>: <a href="../base/String.html" class="name-ref">String</a>): unknown<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L2016-L2016">Source</a></div>
                 <div class="doc-comment"><p>Returns the value of the property with the given <code>name</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Throws if a property with this name does not exist.</p></div>
               </div>
@@ -350,7 +359,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">getPropertyOrNull</span>(<span class="param1">name</span>: <a href="../base/String.html" class="name-ref">String</a>): unknown?<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L1733-L1733">Source</a></div>
+                <div class="member-signature"><span class="name-decl">getPropertyOrNull</span>(<span class="param1">name</span>: <a href="../base/String.html" class="name-ref">String</a>): unknown?<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L2021-L2021">Source</a></div>
                 <div class="doc-comment"><p>Returns the value of the property with the given <code>name</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if a property with this name does not exist.</p></div>
               </div>
@@ -363,7 +372,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">toDynamic</span>(): <a href="../base/Dynamic.html" class="name-ref">Dynamic</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L1736-L1736">Source</a></div>
+                <div class="member-signature"><span class="name-decl">toDynamic</span>(): <a href="../base/Dynamic.html" class="name-ref">Dynamic</a><span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L2024-L2024">Source</a></div>
                 <div class="doc-comment"><p>Converts this object to a <a href="../base/Dynamic.html"><code>Dynamic</code></a> object.</p></div>
               </div>
             </div>
@@ -375,7 +384,7 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">toMap</span>(): <a href="../base/Map.html" class="name-ref">Map</a>&lt;<a href="../base/String.html" class="name-ref">String</a>, unknown&gt;<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L1739-L1739">Source</a></div>
+                <div class="member-signature"><span class="name-decl">toMap</span>(): <a href="../base/Map.html" class="name-ref">Map</a>&lt;<a href="../base/String.html" class="name-ref">String</a>, unknown&gt;<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L2027-L2027">Source</a></div>
                 <div class="doc-comment"><p>Converts this object to a <a href="../base/Map.html"><code>Map</code></a>.</p></div>
               </div>
             </div>
@@ -388,13 +397,15 @@ That is, <a href="../base/index.html#UInt"><code>UInt</code></a> has half the ra
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">relativePathTo</span>(<span class="param1">other</span>: <a href="../base/Module.html" class="name-ref">Module</a>): <a href="../base/List.html" class="name-ref">List</a>&lt;<a href="../base/String.html" class="name-ref">String</a>&gt;<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.27.1/stdlib/stdlib/base.pkl#L88-L88">Source</a></div>
+                <div class="member-signature"><span class="name-decl">relativePathTo</span>(<span class="param1">other</span>: <a href="../base/Module.html" class="name-ref">Module</a>): <a href="../base/List.html" class="name-ref">List</a>&lt;<a href="../base/String.html" class="name-ref">String</a>&gt;<span class="context"> (<a href="../base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.1/stdlib/stdlib/base.pkl#L99-L99">Source</a></div>
                 <div class="doc-comment"><p>Returns the relative, descendent directory path between this module and <code>other</code>.</p></div>
                 <div class="doc-comment expandable hidden collapsed"><p>Throws if no such path exists.</p>
-<p>For example, if module <code>mod1</code> has path <code>/dir1/mod1.pkl</code>, and module <code>mod2</code> has path <code>/dir1/dir2/dir3/mod2.pkl</code>,
-then <code>mod1.relativePathTo(mod2)</code> will return <code>List(&quot;dir2&quot;, &quot;dir3&quot;)</code>.</p>
-<p>A common use case is to compute the directory path between a template located at the root of a hierarchy
-(say <code>rootModule.pkl</code>) and the currently evaluated module (accessible via the <code>module</code> keyword):</p>
+<p>For example, if module <code>mod1</code> has path <code>/dir1/mod1.pkl</code>, and module <code>mod2</code> has path
+<code>/dir1/dir2/dir3/mod2.pkl</code>, then <code>mod1.relativePathTo(mod2)</code> will return
+<code>List(&quot;dir2&quot;, &quot;dir3&quot;)</code>.</p>
+<p>A common use case is to compute the directory path between a template located at the root of a
+hierarchy (say <code>rootModule.pkl</code>) and the currently evaluated module (accessible via the
+<code>module</code> keyword):</p>
 <pre><code>import &quot;rootModule.pkl&quot; // self-import
 path = rootModule.relativePathTo(module)
 </code></pre></div>
@@ -410,7 +421,8 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">exp</span>(<span class="param1">exponent</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns e raised to the power of <code>exponent</code>.</p></div>
+                <div class="doc-comment"><p>Returns e <a href="https://en.wikipedia.org/wiki/Exponential_function">raised to the power</a> of
+<code>exponent</code>.</p></div>
               </div>
             </div>
           </li>
@@ -423,7 +435,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">sqrt</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">square root</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Square_root">square root</a> of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -436,7 +448,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">cbrt</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">cube root</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Cube_root">cube root</a> of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -449,7 +461,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">log</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">natural logarithm</a> (base e logarithm) of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Natural_logarithm">natural logarithm</a> (base e logarithm) of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -462,7 +474,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">log2</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">base 2 logarithm</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Binary_logarithm">base 2 logarithm</a> of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -475,7 +487,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">log10</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">base 10 logarithm</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Common_logarithm">base 10 logarithm</a> of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -488,7 +500,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">sin</span>(<span class="param1">angle</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">sine</a> of <code>angle</code> given in radians.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Sine_and_cosine">sine</a> of <code>angle</code> given in radians.</p></div>
               </div>
             </div>
           </li>
@@ -501,7 +513,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">cos</span>(<span class="param1">angle</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">cosine</a> of <code>angle</code> given in radians.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Sine_and_cosine">cosine</a> of <code>angle</code> given in radians.</p></div>
               </div>
             </div>
           </li>
@@ -514,7 +526,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">tan</span>(<span class="param1">angle</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">tangent</a> of <code>angle</code> given in radians.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Tangent">tangent</a> of <code>angle</code> given in radians.</p></div>
               </div>
             </div>
           </li>
@@ -527,7 +539,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">asin</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">arcsine</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Inverse_trigonometric_functions">arcsine</a> of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -540,7 +552,7 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">acos</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">arccosine</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Inverse_trigonometric_functions">arccosine</a> of <code>x</code>.</p></div>
               </div>
             </div>
           </li>
@@ -553,7 +565,21 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">atan</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">arctangent</a> of <code>x</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Inverse_trigonometric_functions">arctangent</a> of <code>x</code>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="atan2()" class="anchor"> </div>
+            <div id="atan2().x" class="anchor-param1"> </div>
+            <div id="atan2().y" class="anchor-param2"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#atan2()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">atan2</span>(<span class="param1">x</span>: <a href="../base/Number.html" class="name-ref">Number</a>, <span class="param2">y</span>: <a href="../base/Number.html" class="name-ref">Number</a>): <a href="../base/Float.html" class="name-ref">Float</a></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Atan2">2-argument arctangent</a> of <code>x</code> and <code>y</code>.</p></div>
               </div>
             </div>
           </li>
@@ -567,7 +593,8 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">gcd</span>(<span class="param1">x</span>: <a href="../base/Int.html" class="name-ref">Int</a>, <span class="param2">y</span>: <a href="../base/Int.html" class="name-ref">Int</a>): <a href="../base/Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">greatest common divisor</a> of <code>x</code> and <code>y</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Greatest_common_divisor">greatest common divisor</a> of
+<code>x</code> and <code>y</code>.</p></div>
               </div>
             </div>
           </li>
@@ -581,7 +608,8 @@ path = rootModule.relativePathTo(module)
               </div>
               <div class="member-main">
                 <div class="member-signature"><span class="name-decl">lcm</span>(<span class="param1">x</span>: <a href="../base/Int.html" class="name-ref">Int</a>, <span class="param2">y</span>: <a href="../base/Int.html" class="name-ref">Int</a>): <a href="../base/Int.html" class="name-ref">Int</a></div>
-                <div class="doc-comment"><p>Returns the <a href="not_found">least common multiple</a> of <code>x</code> and <code>y</code>.</p></div>
+                <div class="doc-comment"><p>Returns the <a href="https://en.wikipedia.org/wiki/Least_common_multiple">least common multiple</a> of <code>x</code>
+and <code>y</code>.</p></div>
               </div>
             </div>
           </li>

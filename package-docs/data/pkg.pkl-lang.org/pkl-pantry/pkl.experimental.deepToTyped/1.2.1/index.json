@@ -1,0 +1,20 @@
+{
+  "knownUsages": [
+    {
+      "text": "pkg.pkl-lang.org/pkl-pantry/com.github.actions.contrib",
+      "href": "../../com.github.actions.contrib/1.0.20/index.html"
+    },
+    {
+      "text": "pkg.pkl-lang.org/pkl-pantry/k8s.contrib.crd",
+      "href": "../../k8s.contrib.crd/4.2.9/index.html"
+    },
+    {
+      "text": "pkg.pkl-lang.org/pkl-pantry/pkl.experimental.structuredRead",
+      "href": "../../pkl.experimental.structuredRead/1.0.7/index.html"
+    },
+    {
+      "text": "pkg.pkl-lang.org/pkl-pantry/pkl.github.dependabotManagedActions",
+      "href": "../../pkl.github.dependabotManagedActions/1.2.0/index.html"
+    }
+  ]
+}

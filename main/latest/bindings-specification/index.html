@@ -5,17 +5,21 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Language Binding Specification :: Pkl Docs</title>
     <link rel="canonical" href="https://pkl-lang.org/main/current/bindings-specification/index.html">
-    <link rel="prev" href="../../../go/current/index.html">
+    <link rel="prev" href="../libpkl/index.html">
     <link rel="next" href="message-passing-api.html">
-    <meta name="generator" content="Antora 3.1.7">
+    <meta name="generator" content="Antora 3.2.0">
     <link rel="stylesheet" href="../../../_/css/site.css">
+<link rel="stylesheet" href="../../../_/css/theme-vars.css">
+<link rel="stylesheet" href="../../../_/css/theme-switch.css">
 <link rel="stylesheet" href="../../../_/css/site-extra.css">
 <link rel="stylesheet" href="../../../_/css/search.css">
+<link rel="stylesheet" href="../../../_/css/syntax-highlights.css">
 <link rel="stylesheet" href="../../../_/css/vendor/tabs.css">
 <link rel="icon" type="image/svg+xml" href="../../../_/img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../../_/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../../_/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../../../_/img/favicon-16x16.png">
+<script src="../../../_/js/theme-switcher.js"></script>
   </head>
   <body class="article">
 <header class="header">
@@ -40,7 +44,14 @@
         </div>
       </div>
       <div class="navbar-end">
-        <a class="navbar-item" href="../../../main/current/index.html">Language</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a href="../../../main/current/index.html" class="navbar-link">Language</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="../../../main/current/introduction/index.html">Introduction</a>
+            <a class="navbar-item" href="../../../main/current/language-reference/index.html">Reference</a>
+            <a class="navbar-item" href="../../../main/current/pkl-cli/index.html">CLI</a>
+          </div>
+        </div>
         <div class="navbar-item has-dropdown is-hoverable">
           <a href="../../../main/current/language-bindings.html" class="navbar-link">Bindings</a>
           <div class="navbar-dropdown">
@@ -69,14 +80,15 @@
           <a href="../../../main/current/resources.html" class="navbar-link">Resources</a>
           <div class="navbar-dropdown">
             <a class="navbar-item" href="https://github.com/apple/pkl">GitHub</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/pkl/current/index.html">Standard Library</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/">Package Docs</a>
+            <a class="navbar-item" href="../../../package-docs/pkl/current/index.html">Standard Library</a>
+            <a class="navbar-item" href="../../../package-docs/">Package Docs</a>
             <a class="navbar-item" href="../../../main/current/style-guide/index.html">Style Guide</a>
+            <a class="navbar-item" href="../../../main/current/release-notes/index.html">Release Notes</a>
             <a class="navbar-item" href="../../../security.html">Security</a>
           </div>
         </div>
         <div class="navbar-item has-dropdown is-hoverable">
-          <a href="../../../main/current/community.html" class="navbar-link">Community</a>
+          <a href="../../../community.html" class="navbar-link">Community</a>
           <div class="navbar-dropdown is-right">
             <a class="navbar-item" href="https://github.com/apple/pkl/discussions" target="_blank">GitHub Discussions</a>
             <a class="navbar-item" href="../../../blog/index.html">Blog</a>
@@ -87,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="main" data-version="0.28.0-dev">
+<div class="nav-container" data-component="main" data-version="0.34.0-dev">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -177,6 +189,9 @@
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="../../../go/current/index.html">Go</a>
   </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../libpkl/index.html">libpkl</a>
+  </li>
   <li class="nav-item is-current-page" data-depth="3">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="index.html">Specification</a>
@@ -227,9 +242,30 @@
     <a class="nav-link" href="../examples.html">Examples</a>
   </li>
   <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../evolution-and-roadmap.html">Evolution and Roadmap</a>
+  </li>
+  <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../release-notes/index.html">Release Notes</a>
 <ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.34.html">0.34 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.33.html">0.33 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.32.html">0.32 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.31.html">0.31 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.30.html">0.30 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.29.html">0.29 Release Notes</a>
+  </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="../release-notes/0.28.html">0.28 Release Notes</a>
   </li>
@@ -255,29 +291,53 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Main Project</span>
-    <span class="version">0.28.0-dev</span>
+    <span class="version">0.34.0-dev</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../intellij/current/index.html">0.31.1</a>
+          <a href="../../../intellij/current/index.html">0.39</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.30.1/index.html">0.30.1</a>
+          <a href="../../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.29.0/index.html">0.29.0</a>
+          <a href="../../../intellij/0.37/index.html">0.37</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.28.0/index.html">0.28.0</a>
+          <a href="../../../intellij/0.36/index.html">0.36</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.27.0/index.html">0.27.0</a>
+          <a href="../../../intellij/0.35/index.html">0.35</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.26.0/index.html">0.26.0</a>
+          <a href="../../../intellij/0.34/index.html">0.34</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.33/index.html">0.33</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.32/index.html">0.32</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.26/index.html">0.26</a>
         </li>
       </ul>
     </li>
@@ -285,16 +345,34 @@
       <div class="title"><a href="../../current/index.html">Main Project</a></div>
       <ul class="versions">
         <li class="version is-current">
-          <a href="../index.html">0.28.0-dev</a>
+          <a href="../index.html">0.34.0-dev</a>
         </li>
         <li class="version is-latest">
-          <a href="../../current/index.html">0.27.1</a>
+          <a href="../../current/index.html">0.33</a>
         </li>
         <li class="version">
-          <a href="../../0.26.3/index.html">0.26.3</a>
+          <a href="../../0.32/index.html">0.32</a>
         </li>
         <li class="version">
-          <a href="../../0.25.3/index.html">0.25.3</a>
+          <a href="../../0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../0.26/index.html">0.26</a>
+        </li>
+        <li class="version">
+          <a href="../../0.25/index.html">0.25</a>
         </li>
       </ul>
     </li>
@@ -302,7 +380,7 @@
       <div class="title"><a href="../../../neovim/current/index.html">Neovim Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../neovim/current/index.html">0.6.0</a>
+          <a href="../../../neovim/current/index.html">0.6</a>
         </li>
       </ul>
     </li>
@@ -313,19 +391,72 @@
       <div class="title"><a href="../../../go/current/index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../go/current/index.html">0.9.0</a>
+          <a href="../../../go/current/index.html">0.15</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.8.0/index.html">0.8.0</a>
+          <a href="../../../go/0.14/index.html">0.14</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.7.0/index.html">0.7.0</a>
+          <a href="../../../go/0.13/index.html">0.13</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.6.0/index.html">0.6.0</a>
+          <a href="../../../go/0.12/index.html">0.12</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.5.3/index.html">0.5.3</a>
+          <a href="../../../go/0.11/index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.10/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.5/index.html">0.5</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../../lsp/current/index.html">Pkl Language Server</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.2/index.html">0.2</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.1/index.html">0.1</a>
         </li>
       </ul>
     </li>
@@ -333,18 +464,34 @@
       <div class="title"><a href="../../../swift/current/index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../swift/current/index.html">0.3.0</a>
+          <a href="../../../swift/current/index.html">0.11</a>
         </li>
         <li class="version">
-          <a href="../../../swift/0.2.3/index.html">0.2.3</a>
+          <a href="../../../swift/0.10/index.html">0.10</a>
         </li>
-      </ul>
-    </li>
-    <li class="component">
-      <div class="title"><a href="../../../lsp/current/index.html">pkl-lsp</a></div>
-      <ul class="versions">
-        <li class="version is-latest">
-          <a href="../../../lsp/current/index.html">0.1.2</a>
+        <li class="version">
+          <a href="../../../swift/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.2/index.html">0.2</a>
         </li>
       </ul>
     </li>
@@ -355,10 +502,16 @@
       <div class="title"><a href="../../../spring/current/index.html">Spring Boot Integration</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../spring/current/index.html">0.16.0</a>
+          <a href="../../../spring/current/index.html">0.18</a>
         </li>
         <li class="version">
-          <a href="../../../spring/0.15.0/index.html">0.15.0</a>
+          <a href="../../../spring/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.15/index.html">0.15</a>
         </li>
       </ul>
     </li>
@@ -366,16 +519,37 @@
       <div class="title"><a href="../../../vscode/current/index.html">VS Code Extension</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../vscode/current/index.html">0.18.2</a>
+          <a href="../../../vscode/current/index.html">0.25</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.17.0/index.html">0.17.0</a>
+          <a href="../../../vscode/0.24/index.html">0.24</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.16.0/index.html">0.16.0</a>
+          <a href="../../../vscode/0.23/index.html">0.23</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.11.0/index.html">0.11.0</a>
+          <a href="../../../vscode/0.22/index.html">0.22</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.21/index.html">0.21</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.20/index.html">0.20</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.19/index.html">0.19</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.18/index.html">0.18</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.11/index.html">0.11</a>
         </li>
       </ul>
     </li>
@@ -397,12 +571,18 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.28.0-dev</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.34.0-dev</button>
   <div class="version-menu">
-    <a class="version is-current" href="index.html">0.28.0-dev</a>
-    <a class="version" href="../../current/bindings-specification/index.html">0.27.1</a>
-    <a class="version" href="../../0.26.3/bindings-specification/index.html">0.26.3</a>
-    <a class="version" href="../../0.25.3/bindings-specification/index.html">0.25.3</a>
+    <a class="version is-current" href="index.html">0.34.0-dev</a>
+    <a class="version" href="../../current/bindings-specification/index.html">0.33</a>
+    <a class="version" href="../../0.32/bindings-specification/index.html">0.32</a>
+    <a class="version" href="../../0.31/bindings-specification/index.html">0.31</a>
+    <a class="version" href="../../0.30/bindings-specification/index.html">0.30</a>
+    <a class="version" href="../../0.29/bindings-specification/index.html">0.29</a>
+    <a class="version" href="../../0.28/bindings-specification/index.html">0.28</a>
+    <a class="version" href="../../0.27/bindings-specification/index.html">0.27</a>
+    <a class="version" href="../../0.26/bindings-specification/index.html">0.26</a>
+    <a class="version" href="../../0.25/bindings-specification/index.html">0.25</a>
   </div>
 </div>
 <div class="edit-this-page"><a href="https://github.com/apple/pkl/edit/main/docs/modules/bindings-specification/pages/index.adoc">Edit this Page</a></div>
@@ -421,7 +601,17 @@ The host application has access to low level controls.
 It is able to manage the lifecycle of evaluators, as well as provide custom modules and resources to Pkl.</p>
 </div>
 <div class="paragraph">
-<p>Currently, Pkl must be embedded as a child process, by shelling out to the CLI using the <a href="../pkl-cli/index.html#command-server" class="xref page"><code>pkl server</code></a> command. In the future, a C library will also be provided.</p>
+<p>Pkl can be embedded in one of two ways:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>By spawning <a href="../pkl-cli/index.html#command-server" class="xref page"><code>pkl server</code></a> as a subprocess, and communicating with it via STDIN/STDOUT.</p>
+</li>
+<li>
+<p>By linking to the <a href="../libpkl/index.html" class="xref page">libpkl library</a>.</p>
+</li>
+</ol>
 </div>
 <div class="paragraph">
 <p>When embedded, communication between a host application and Pkl happens via message passing.
@@ -453,7 +643,7 @@ Pkl&#8217;s Java and Kotlin libraries binds to Pkl directly, and do not use mess
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>A client that spawns <code>pkl server</code>, and talks to it using message passing.</p>
+<p>A client that either spawns <code>pkl server</code> or links to <code>libpkl</code>, and talks to it using message passing.</p>
 </li>
 <li>
 <p>A deserializer that turns <a href="binary-encoding.html" class="xref page">pkl binary encoding</a> into a structure in the host language.</p>
@@ -478,7 +668,7 @@ For examples of code generators, consult <a href="https://github.com/apple/pkl-g
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">module</span> <span class="hljs-title class_">MyModule</span>
 
-<span class="hljs-property">theModules</span> <span class="hljs-operator">=</span> <span class="hljs-built_in">import*</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;customfs:/*.pkl&quot;</span><span class="hljs-punctuation">)</span></code></pre>
+<span class="hljs-property">theModules</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">import*</span><span class="hljs-punctuation">(</span><span class="hljs-string">&quot;customfs:/*.pkl&quot;</span><span class="hljs-punctuation">)</span></code></pre>
 </div>
 </div>
 <div class="olist arabic">
@@ -642,7 +832,7 @@ It is recommended that clients also use this environment variable to enable debu
 </div>
 </div>
 <nav class="pagination">
-  <span class="prev"><a href="../../../go/current/index.html">Go</a></span>
+  <span class="prev"><a href="../libpkl/index.html">libpkl</a></span>
   <span class="next"><a href="message-passing-api.html">Message Passing API</a></span>
 </nav>
 </article>
@@ -650,9 +840,19 @@ It is recommended that clients also use this environment variable to enable debu
 </main>
 </div>
 <footer class="footer">
-  <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+  <div class="footer-content">
+    <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+    <div class="theme-selector">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select" class="theme-dropdown">
+        <option value="system">💻 System</option>
+        <option value="light">☀️ Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+    </div>
+  </div>
 </footer>
-<script src="../../../_/js/site.js"></script>
+<script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
 <script src="../../../_/js/site-support.js"></script>
 <script async src="../../../_/js/vendor/highlight.js"></script>
 <script async src="../../../_/js/vendor/tabs.js"></script>

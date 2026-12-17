@@ -7,15 +7,19 @@
     <link rel="canonical" href="https://pkl-lang.org/main/current/pkl-cli/index.html">
     <link rel="prev" href="../introduction/comparison.html">
     <link rel="next" href="../language-tutorial/index.html">
-    <meta name="generator" content="Antora 3.1.7">
+    <meta name="generator" content="Antora 3.2.0">
     <link rel="stylesheet" href="../../../_/css/site.css">
+<link rel="stylesheet" href="../../../_/css/theme-vars.css">
+<link rel="stylesheet" href="../../../_/css/theme-switch.css">
 <link rel="stylesheet" href="../../../_/css/site-extra.css">
 <link rel="stylesheet" href="../../../_/css/search.css">
+<link rel="stylesheet" href="../../../_/css/syntax-highlights.css">
 <link rel="stylesheet" href="../../../_/css/vendor/tabs.css">
 <link rel="icon" type="image/svg+xml" href="../../../_/img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../../_/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../../_/img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../../../_/img/favicon-16x16.png">
+<script src="../../../_/js/theme-switcher.js"></script>
   </head>
   <body class="article">
 <header class="header">
@@ -40,7 +44,14 @@
         </div>
       </div>
       <div class="navbar-end">
-        <a class="navbar-item" href="../../../main/current/index.html">Language</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a href="../../../main/current/index.html" class="navbar-link">Language</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="../../../main/current/introduction/index.html">Introduction</a>
+            <a class="navbar-item" href="../../../main/current/language-reference/index.html">Reference</a>
+            <a class="navbar-item" href="../../../main/current/pkl-cli/index.html">CLI</a>
+          </div>
+        </div>
         <div class="navbar-item has-dropdown is-hoverable">
           <a href="../../../main/current/language-bindings.html" class="navbar-link">Bindings</a>
           <div class="navbar-dropdown">
@@ -69,14 +80,15 @@
           <a href="../../../main/current/resources.html" class="navbar-link">Resources</a>
           <div class="navbar-dropdown">
             <a class="navbar-item" href="https://github.com/apple/pkl">GitHub</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/pkl/current/index.html">Standard Library</a>
-            <a class="navbar-item" href="https://pkl-lang.org/package-docs/">Package Docs</a>
+            <a class="navbar-item" href="../../../package-docs/pkl/current/index.html">Standard Library</a>
+            <a class="navbar-item" href="../../../package-docs/">Package Docs</a>
             <a class="navbar-item" href="../../../main/current/style-guide/index.html">Style Guide</a>
+            <a class="navbar-item" href="../../../main/current/release-notes/index.html">Release Notes</a>
             <a class="navbar-item" href="../../../security.html">Security</a>
           </div>
         </div>
         <div class="navbar-item has-dropdown is-hoverable">
-          <a href="../../../main/current/community.html" class="navbar-link">Community</a>
+          <a href="../../../community.html" class="navbar-link">Community</a>
           <div class="navbar-dropdown is-right">
             <a class="navbar-item" href="https://github.com/apple/pkl/discussions" target="_blank">GitHub Discussions</a>
             <a class="navbar-item" href="../../../blog/index.html">Blog</a>
@@ -87,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="main" data-version="0.27.1">
+<div class="nav-container" data-component="main" data-version="0.33.1">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -178,6 +190,9 @@
     <a class="nav-link" href="../../../go/current/index.html">Go</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="../libpkl/index.html">libpkl</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../bindings-specification/index.html">Specification</a>
 <ul class="nav-list">
@@ -227,9 +242,30 @@
     <a class="nav-link" href="../examples.html">Examples</a>
   </li>
   <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../evolution-and-roadmap.html">Evolution and Roadmap</a>
+  </li>
+  <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
     <a class="nav-link" href="../release-notes/index.html">Release Notes</a>
 <ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.33.html">0.33 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.32.html">0.32 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.31.html">0.31 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.30.html">0.30 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.29.html">0.29 Release Notes</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../release-notes/0.28.html">0.28 Release Notes</a>
+  </li>
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="../release-notes/0.27.html">0.27 Release Notes</a>
   </li>
@@ -252,29 +288,53 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Main Project</span>
-    <span class="version">0.27.1</span>
+    <span class="version">0.33</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../intellij/current/index.html">0.31.1</a>
+          <a href="../../../intellij/current/index.html">0.39</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.30.1/index.html">0.30.1</a>
+          <a href="../../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.29.0/index.html">0.29.0</a>
+          <a href="../../../intellij/0.37/index.html">0.37</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.28.0/index.html">0.28.0</a>
+          <a href="../../../intellij/0.36/index.html">0.36</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.27.0/index.html">0.27.0</a>
+          <a href="../../../intellij/0.35/index.html">0.35</a>
         </li>
         <li class="version">
-          <a href="../../../intellij/0.26.0/index.html">0.26.0</a>
+          <a href="../../../intellij/0.34/index.html">0.34</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.33/index.html">0.33</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.32/index.html">0.32</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../../intellij/0.26/index.html">0.26</a>
         </li>
       </ul>
     </li>
@@ -282,16 +342,34 @@
       <div class="title"><a href="../index.html">Main Project</a></div>
       <ul class="versions">
         <li class="version">
-          <a href="../../latest/index.html">0.28.0-dev</a>
+          <a href="../../latest/index.html">0.34.0-dev</a>
         </li>
         <li class="version is-current is-latest">
-          <a href="../index.html">0.27.1</a>
+          <a href="../index.html">0.33</a>
         </li>
         <li class="version">
-          <a href="../../0.26.3/index.html">0.26.3</a>
+          <a href="../../0.32/index.html">0.32</a>
         </li>
         <li class="version">
-          <a href="../../0.25.3/index.html">0.25.3</a>
+          <a href="../../0.31/index.html">0.31</a>
+        </li>
+        <li class="version">
+          <a href="../../0.30/index.html">0.30</a>
+        </li>
+        <li class="version">
+          <a href="../../0.29/index.html">0.29</a>
+        </li>
+        <li class="version">
+          <a href="../../0.28/index.html">0.28</a>
+        </li>
+        <li class="version">
+          <a href="../../0.27/index.html">0.27</a>
+        </li>
+        <li class="version">
+          <a href="../../0.26/index.html">0.26</a>
+        </li>
+        <li class="version">
+          <a href="../../0.25/index.html">0.25</a>
         </li>
       </ul>
     </li>
@@ -299,7 +377,7 @@
       <div class="title"><a href="../../../neovim/current/index.html">Neovim Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../neovim/current/index.html">0.6.0</a>
+          <a href="../../../neovim/current/index.html">0.6</a>
         </li>
       </ul>
     </li>
@@ -310,19 +388,72 @@
       <div class="title"><a href="../../../go/current/index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../go/current/index.html">0.9.0</a>
+          <a href="../../../go/current/index.html">0.15</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.8.0/index.html">0.8.0</a>
+          <a href="../../../go/0.14/index.html">0.14</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.7.0/index.html">0.7.0</a>
+          <a href="../../../go/0.13/index.html">0.13</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.6.0/index.html">0.6.0</a>
+          <a href="../../../go/0.12/index.html">0.12</a>
         </li>
         <li class="version">
-          <a href="../../../go/0.5.3/index.html">0.5.3</a>
+          <a href="../../../go/0.11/index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.10/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../go/0.5/index.html">0.5</a>
+        </li>
+      </ul>
+    </li>
+    <li class="component">
+      <div class="title"><a href="../../../lsp/current/index.html">Pkl Language Server</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../../../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.2/index.html">0.2</a>
+        </li>
+        <li class="version">
+          <a href="../../../lsp/0.1/index.html">0.1</a>
         </li>
       </ul>
     </li>
@@ -330,18 +461,34 @@
       <div class="title"><a href="../../../swift/current/index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../swift/current/index.html">0.3.0</a>
+          <a href="../../../swift/current/index.html">0.11</a>
         </li>
         <li class="version">
-          <a href="../../../swift/0.2.3/index.html">0.2.3</a>
+          <a href="../../../swift/0.10/index.html">0.10</a>
         </li>
-      </ul>
-    </li>
-    <li class="component">
-      <div class="title"><a href="../../../lsp/current/index.html">pkl-lsp</a></div>
-      <ul class="versions">
-        <li class="version is-latest">
-          <a href="../../../lsp/current/index.html">0.1.2</a>
+        <li class="version">
+          <a href="../../../swift/0.9/index.html">0.9</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.8/index.html">0.8</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.7/index.html">0.7</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.6/index.html">0.6</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.5/index.html">0.5</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.4/index.html">0.4</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.3/index.html">0.3</a>
+        </li>
+        <li class="version">
+          <a href="../../../swift/0.2/index.html">0.2</a>
         </li>
       </ul>
     </li>
@@ -352,10 +499,16 @@
       <div class="title"><a href="../../../spring/current/index.html">Spring Boot Integration</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../spring/current/index.html">0.16.0</a>
+          <a href="../../../spring/current/index.html">0.18</a>
         </li>
         <li class="version">
-          <a href="../../../spring/0.15.0/index.html">0.15.0</a>
+          <a href="../../../spring/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../spring/0.15/index.html">0.15</a>
         </li>
       </ul>
     </li>
@@ -363,16 +516,37 @@
       <div class="title"><a href="../../../vscode/current/index.html">VS Code Extension</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../../vscode/current/index.html">0.18.2</a>
+          <a href="../../../vscode/current/index.html">0.25</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.17.0/index.html">0.17.0</a>
+          <a href="../../../vscode/0.24/index.html">0.24</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.16.0/index.html">0.16.0</a>
+          <a href="../../../vscode/0.23/index.html">0.23</a>
         </li>
         <li class="version">
-          <a href="../../../vscode/0.11.0/index.html">0.11.0</a>
+          <a href="../../../vscode/0.22/index.html">0.22</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.21/index.html">0.21</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.20/index.html">0.20</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.19/index.html">0.19</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.18/index.html">0.18</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.17/index.html">0.17</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.16/index.html">0.16</a>
+        </li>
+        <li class="version">
+          <a href="../../../vscode/0.11/index.html">0.11</a>
         </li>
       </ul>
     </li>
@@ -392,15 +566,21 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.27.1</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.33</button>
   <div class="version-menu">
-    <a class="version" href="../../latest/pkl-cli/index.html">0.28.0-dev</a>
-    <a class="version is-current" href="index.html">0.27.1</a>
-    <a class="version" href="../../0.26.3/pkl-cli/index.html">0.26.3</a>
-    <a class="version" href="../../0.25.3/pkl-cli/index.html">0.25.3</a>
+    <a class="version" href="../../latest/pkl-cli/index.html">0.34.0-dev</a>
+    <a class="version is-current" href="index.html">0.33</a>
+    <a class="version" href="../../0.32/pkl-cli/index.html">0.32</a>
+    <a class="version" href="../../0.31/pkl-cli/index.html">0.31</a>
+    <a class="version" href="../../0.30/pkl-cli/index.html">0.30</a>
+    <a class="version" href="../../0.29/pkl-cli/index.html">0.29</a>
+    <a class="version" href="../../0.28/pkl-cli/index.html">0.28</a>
+    <a class="version" href="../../0.27/pkl-cli/index.html">0.27</a>
+    <a class="version" href="../../0.26/pkl-cli/index.html">0.26</a>
+    <a class="version" href="../../0.25/pkl-cli/index.html">0.25</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl/edit/release/0.27/docs/modules/pkl-cli/pages/index.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl/edit/release/0.33/docs/modules/pkl-cli/pages/index.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -425,7 +605,7 @@ For interactive development, the CLI includes a Read-Eval-Print Loop (REPL).</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Native macOS executable for amd64 (tested on macOS 10.15)</p>
+<p>Native macOS executable for aarch64 (tested on macOS 10.15)</p>
 </li>
 <li>
 <p>Native Linux executable for amd64</p>
@@ -466,8 +646,7 @@ whereas, the Alpine Linux executable is statically linked against <em>musl libc<
 </div>
 <div class="paragraph">
 <p>The Java executable works on multiple platforms and has a smaller binary size than the native executables.
-However, it requires a Java 17 (or higher) runtime on the system path, has a noticeable startup delay,
-and runs complex Pkl code slower than the native executables.</p>
+However, it requires a Java 17 (or higher) runtime on the system path, and has a noticeable startup delay.</p>
 </div>
 <div class="paragraph">
 <p>All flavors are built from the same codebase and undergo the same automated testing.
@@ -497,6 +676,46 @@ brew upgrade pkl   # or just `brew upgrade`</code></pre>
 </div>
 </div>
 <div class="sect2">
+<h3 id="mise"><a class="anchor" href="#mise"></a><a class="link" href="#mise">Mise</a></h3>
+<div class="paragraph">
+<p>On macOS, Linux, and Windows, release versions can be installed with <a href="https://mise.jdx.dev">Mise</a>.</p>
+</div>
+<div class="paragraph">
+<p>To install Pkl, run:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell"># Install and activate Pkl globally
+mise use -g pkl@0.33.1
+
+# Install and activate Pkl locally
+mise use pkl@0.33.1</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="winget"><a class="anchor" href="#winget"></a><a class="link" href="#winget">Windows Package Manager</a></h3>
+<div class="paragraph">
+<p>On Windows, release versions can be installed with <a href="https://learn.microsoft.com/en-us/windows/package-manager/">Windows Package Manager</a>.</p>
+</div>
+<div class="paragraph">
+<p>To install Pkl, run:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">winget install Apple.Pkl</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>To update Pkl, run:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">winget upgrade Apple.Pkl</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
 <h3 id="download"><a class="anchor" href="#download"></a><a class="link" href="#download">Download</a></h3>
 <div class="paragraph">
 <p>Development and release versions can be downloaded and installed manually.</p>
@@ -504,22 +723,9 @@ brew upgrade pkl   # or just `brew upgrade`</code></pre>
 </div>
 <div class="sect2">
 <h3 id="macos-executable"><a class="anchor" href="#macos-executable"></a><a class="link" href="#macos-executable">macOS Executable</a></h3>
-<div class="paragraph">
-<p>On aarch64:</p>
-</div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.27.1/pkl-macos-aarch64'
-chmod +x pkl
-./pkl --version</code></pre>
-</div>
-</div>
-<div class="paragraph">
-<p>On amd64:</p>
-</div>
-<div class="listingblock">
-<div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.27.1/pkl-macos-amd64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.33.1/pkl-macos-aarch64'
 chmod +x pkl
 ./pkl --version</code></pre>
 </div>
@@ -529,7 +735,7 @@ chmod +x pkl
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.27.1 (macOS, native)</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.33.1 (macOS, native)</code></pre>
 </div>
 </div>
 </div>
@@ -544,7 +750,7 @@ For a statically linked executable, see <a href="#alpine-linux-executable">Alpin
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.27.1/pkl-linux-aarch64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.33.1/pkl-linux-aarch64'
 chmod +x pkl
 ./pkl --version</code></pre>
 </div>
@@ -554,7 +760,7 @@ chmod +x pkl
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.27.1/pkl-linux-amd64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.33.1/pkl-linux-amd64'
 chmod +x pkl
 ./pkl --version</code></pre>
 </div>
@@ -564,7 +770,7 @@ chmod +x pkl
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.27.1 (Linux, native)</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.33.1 (Linux, native)</code></pre>
 </div>
 </div>
 </div>
@@ -576,7 +782,7 @@ For a dynamically linked executable, see <a href="#linux-executable">Linux Execu
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.27.1/pkl-alpine-linux-amd64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl 'https://github.com/apple/pkl/releases/download/0.33.1/pkl-alpine-linux-amd64'
 chmod +x pkl
 ./pkl --version</code></pre>
 </div>
@@ -586,7 +792,7 @@ chmod +x pkl
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.27.1 (Linux, native)</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.33.1 (Linux, native)</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -606,7 +812,7 @@ We currently do not support the aarch64 architecture for Alpine Linux.
 <h3 id="windows-executable"><a class="anchor" href="#windows-executable"></a><a class="link" href="#windows-executable">Windows Executable</a></h3>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://github.com/apple/pkl/releases/download/0.27.1/pkl-windows-amd64.exe' -OutFile pkl.exe
+<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://github.com/apple/pkl/releases/download/0.33.1/pkl-windows-amd64.exe' -OutFile pkl.exe
 .\pkl --version</code></pre>
 </div>
 </div>
@@ -615,7 +821,7 @@ We currently do not support the aarch64 architecture for Alpine Linux.
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.27.1 (Windows 10.0, native)</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">Pkl 0.33.1 (Windows 10.0, native)</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -633,11 +839,41 @@ We currently do not support the aarch64 architecture for Windows.
 </div>
 <div class="sect2">
 <h3 id="java-executable"><a class="anchor" href="#java-executable"></a><a class="link" href="#java-executable">Java Executable</a></h3>
+<div class="paragraph">
+<p>The Java executable is a jar that can be executed directly on macOS, Linux, and Windows.</p>
+</div>
+<div class="paragraph">
+<p>It requires <code>java</code> to be installed, and available on <code>$PATH</code>.</p>
+</div>
+<div id="tabs-1" class="openblock tabs is-loading">
+<div class="content">
+<div class="ulist tablist">
+<ul>
+<li id="tabs-1-macoslinux" class="tab">
+<p>macOS/Linux</p>
+</li>
+<li id="tabs-1-windows" class="tab">
+<p>Windows</p>
+</li>
+</ul>
+</div>
+<div id="tabs-1-macoslinux--panel" class="tabpanel" aria-labelledby="tabs-1-macoslinux">
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o jpkl 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-cli-java/0.27.1/pkl-cli-java-0.27.1.jar'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o jpkl 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-cli-java/0.33.1/pkl-cli-java-0.33.1.jar'
 chmod +x jpkl
 ./jpkl --version</code></pre>
+</div>
+</div>
+</div>
+<div id="tabs-1-windows--panel" class="tabpanel" aria-labelledby="tabs-1-windows">
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-cli-java/0.33.1/pkl-cli-java-0.33.1.jar' -OutFile jpkl.bat
+.\jpkl --version</code></pre>
+</div>
+</div>
+</div>
 </div>
 </div>
 <div class="paragraph">
@@ -645,7 +881,7 @@ chmod +x jpkl
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">Pkl 0.27.1 (macOS 14.2, Java 17.0.10)</code></pre>
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">Pkl 0.33.1 (macOS 14.2, Java 17.0.10)</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -655,8 +891,7 @@ chmod +x jpkl
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-The Java executable does not work as an executable file on Windows.
-However, it will work as a jar, for example, with <code>java -jar jpkl</code>.
+The Java executable is named <code>jpkl</code>.
 </td>
 </tr>
 </table>
@@ -731,7 +966,7 @@ The default output renderer for a module supports the following formats:</p>
 <p><code>properties</code></p>
 </li>
 <li>
-<p><code>textproto</code></p>
+<p><code>textproto</code> (deprecated in Pkl 0.33)</p>
 </li>
 <li>
 <p><code>xml</code></p>
@@ -892,9 +1127,41 @@ Running the previous command is conceptually the same as if the below module wer
 <span class="hljs-punctuation">}</span>
 
 <span class="hljs-property">output</span> <span class="hljs-punctuation">{</span>
-  <span class="hljs-property">text</span> <span class="hljs-operator">=</span> <span class="hljs-property">metadata</span><span class="hljs-punctuation">.</span><span class="hljs-property">species</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">toString</span><span class="hljs-punctuation">(</span><span class="hljs-punctuation">)</span>
+  <span class="hljs-property">text</span> <span class="hljs-operator">=</span> metadata<span class="hljs-punctuation">.</span><span class="hljs-variable">species</span><span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">toString</span><span class="hljs-punctuation">(</span><span class="hljs-punctuation">)</span>
 <span class="hljs-punctuation">}</span></code></pre>
 </div>
+</div>
+</div>
+</details>
+<details id="power-assertions-eval">
+<summary class="title">--power-assertions, --no-power-assertions</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: enabled<br>
+Enable or disable power assertions for detailed assertion failure messages.
+When enabled, type constraint failures will show intermediate values in the assertion expression.
+Use <code>--no-power-assertions</code> to disable this feature if you prefer simpler output or better performance.</p>
+</div>
+</div>
+</details>
+<details id="profile-cpu-output">
+<summary class="title">--profile-cpu-output</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: (none)<br>
+The file to write profiler output to. Omitting this option disables CPU profiling entirely.<br></p>
+</div>
+<div class="paragraph">
+<p>The CPU profiler writes output in <a href="https://github.com/google/pprof">pprof</a> format.</p>
+</div>
+</div>
+</details>
+<details id="profile-cpu-sample-period">
+<summary class="title">--profile-cpu-sample-period</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: 10<br>
+The sampling duration for the CPU sampler, in milliseconds.</p>
 </div>
 </div>
 </details>
@@ -935,7 +1202,9 @@ Otherwise, failures result in exit code 1.</p>
 <dl>
 <dt class="hdlist1">&lt;modules&gt;</dt>
 <dd>
-<p>The absolute or relative URIs of the modules to test. Relative URIs are resolved against the working directory.</p>
+<p>The absolute or relative URIs of the modules to test.
+The module must extend <code>pkl:test</code>.
+Relative URIs are resolved against the working directory.</p>
 </dd>
 </dl>
 </div>
@@ -950,7 +1219,34 @@ Example: <code>./build/test-results</code><br>
 Directory where to store JUnit reports.</p>
 </div>
 <div class="paragraph">
+<p>By default, one file will be created for each test module. This behavior can be changed with <code>--junit-aggregate-reports</code>, which will instead create a single JUnit report file with all test results.</p>
+</div>
+<div class="paragraph">
 <p>No JUnit reports will be generated if this option is not present.</p>
+</div>
+</div>
+</details>
+<details id="junit-aggregate-reports">
+<summary class="title">--junit-aggregate-reports</summary>
+<div class="content">
+<div class="paragraph">
+<p>Aggregate JUnit reports into a single file.</p>
+</div>
+<div class="paragraph">
+<p>By default it will be <code>pkl-tests.xml</code> but you can override it using <code>--junit-aggregate-suite-name</code> flag.</p>
+</div>
+</div>
+</details>
+<details id="junit-aggregate-suite-name">
+<summary class="title">--junit-aggregate-suite-name</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: (none)<br>
+Example: <code>my-tests</code><br>
+The name of the root JUnit test suite.</p>
+</div>
+<div class="paragraph">
+<p>Used in combination with <code>--junit-aggregate-reports</code> flag.</p>
 </div>
 </div>
 </details>
@@ -963,9 +1259,56 @@ The old expected files will be deleted if present.</p>
 </div>
 </div>
 </details>
+<details id="power-assertions-test">
+<summary class="title">--power-assertions, --no-power-assertions</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: enabled<br>
+Enable or disable power assertions for detailed assertion failure messages.
+When enabled, test failures will show intermediate values in the assertion expression, making it easier to understand why a test failed.
+Use <code>--no-power-assertions</code> to disable this feature if you prefer simpler output.</p>
+</div>
+</div>
+</details>
+<details id="test-reporter">
+<summary class="title">--test-reporter</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>spec</code><br>
+Example: <code>--test-reporter minimal</code><br>
+Which test reporter to use for CLI output. Possible values are <code>spec</code> and <code>minimal</code>.</p>
+</div>
+</div>
+</details>
 <div class="paragraph">
 <p>This command also takes <a href="#common-options">common options</a>.</p>
 </div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="command-run"><a class="anchor" href="#command-run"></a><a class="link" href="#command-run"><code>pkl run</code></a></h3>
+<div class="paragraph">
+<p><strong>Synopsis:</strong> <code>pkl run [&lt;options&gt;] [&lt;module&gt;] [&lt;command options&gt;]</code></p>
+</div>
+<div class="paragraph">
+<p>Evaluate a <a href="#cli-tools">CLI command</a> defined by <code>&lt;module&gt;</code>.</p>
+</div>
+<div class="dlist">
+<dl>
+<dt class="hdlist1">&lt;module&gt;</dt>
+<dd>
+<p>The absolute or relative URIs of the command module to run.
+The module must extend <code>pkl:Command</code>.
+Relative URIs are resolved against the working directory.</p>
+</dd>
+<dt class="hdlist1">&lt;command options&gt;</dt>
+<dd>
+<p>Additional CLI options and arguments defined by <code>&lt;module&gt;</code>.</p>
+</dd>
+</dl>
+</div>
+<div class="paragraph">
+<p>This command also takes <a href="#common-options">common options</a>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -1090,11 +1433,53 @@ Directory where to store JUnit reports.</p>
 </div>
 </details>
 <details>
+<summary class="title">--junit-aggregate-reports</summary>
+<div class="content">
+<div class="paragraph">
+<p>Aggregate JUnit reports into a single file.</p>
+</div>
+<div class="paragraph">
+<p>By default it will be <code>pkl-tests.xml</code> but you can override it using <code>--junit-aggregate-suite-name</code> flag.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">--junit-aggregate-suite-name</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: (none)<br>
+Example: <code>my-tests</code><br>
+The name of the root JUnit test suite.</p>
+</div>
+<div class="paragraph">
+<p>Used in combination with <code>--junit-aggregate-reports</code> flag.</p>
+</div>
+</div>
+</details>
+<details>
 <summary class="title">--overwrite</summary>
 <div class="content">
 <div class="paragraph">
 <p>Force generation of expected examples.<br>
 The old expected files will be deleted if present.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">--test-reporter</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>spec</code><br>
+Example: <code>--test-reporter minimal</code><br>
+Which test reporter to use for CLI output. Possible values are <code>spec</code> and <code>minimal</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">--install</summary>
+<div class="content">
+<div class="paragraph">
+<p>Install the built package into the module cache dir.</p>
 </div>
 </div>
 </details>
@@ -1220,9 +1605,93 @@ pkl analyze imports src/*.pkl</code></pre>
 </div>
 </div>
 <div class="sect2">
+<h3 id="command-shell-completion"><a class="anchor" href="#command-shell-completion"></a><a class="link" href="#command-shell-completion"><code>pkl shell-completion</code></a></h3>
+<div class="paragraph">
+<p><strong>Synopsis</strong>: <code>pkl shell-completion &lt;shell&gt;</code></p>
+</div>
+<div class="paragraph">
+<p>Generate shell completion script. Supported shells are: <code>bash</code>, <code>zsh</code>, <code>fish</code>.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell"># Generate shell completion script for bash
+pkl shell-completion bash
+
+# Generate shell completion script for zsh
+pkl shell-completion zsh</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="command-format"><a class="anchor" href="#command-format"></a><a class="link" href="#command-format"><code>pkl format</code></a></h3>
+<div class="paragraph">
+<p><strong>Synopsis</strong>: <code>pkl format &lt;options&gt; [&lt;paths&gt;]</code></p>
+</div>
+<div class="paragraph">
+<p>This command formats or checks formatting of Pkl files.<br>
+Exit codes:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>0: No violations found or files were updated.</p>
+</li>
+<li>
+<p>1: An unexpected error happened (ex.: IO error)</p>
+</li>
+<li>
+<p>11: Violations were found (when running without <code>--write</code>).</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>If the path is a directory, recursively looks for files with a <code>.pkl</code> extension, or files named <code>PklProject</code>.</p>
+</div>
+<div class="paragraph">
+<p>By default, the input files are formatted, and written to standard out.</p>
+</div>
+<div class="sect3">
+<h4 id="options-7"><a class="anchor" href="#options-7"></a><a class="link" href="#options-7">Options</a></h4>
+<details>
+<summary class="title">--grammar-version</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>2</code> (latest version)<br>
+Select the grammar compatibility version for the formatter.
+New versions are created for each backward incompatible grammar change.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">-s, --silent</summary>
+<div class="content">
+<div class="paragraph">
+<p>Skip writing to standard out. Mutually exclusive with <code>--diff-name-only</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">-w, --write</summary>
+<div class="content">
+<div class="paragraph">
+<p>Format files in place, overwriting them. Implies <code>--diff-name-only</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">--diff-name-only</summary>
+<div class="content">
+<div class="paragraph">
+<p>Write the path of files with formatting violations to stdout.</p>
+</div>
+</div>
+</details>
+</div>
+</div>
+<div class="sect2">
 <h3 id="common-options"><a class="anchor" href="#common-options"></a><a class="link" href="#common-options">Common options</a></h3>
 <div class="paragraph">
-<p>The <a href="#command-eval"><code>pkl eval</code></a>, <a href="#command-test"><code>pkl test</code></a>, <a href="#command-repl"><code>pkl repl</code></a>, <a href="#command-project-resolve"><code>pkl project resolve</code></a>, <a href="#command-project-package"><code>pkl project package</code></a>, <a href="#command-download-package"><code>pkl download-package</code></a>, and <a href="#command-analyze-imports"><code>pkl analyze imports</code></a> commands support the following common options:</p>
+<p>The <a href="#command-eval"><code>pkl eval</code></a>, <a href="#command-test"><code>pkl test</code></a>, <a href="#command-run"><code>pkl run</code></a>, <a href="#command-repl"><code>pkl repl</code></a>, <a href="#command-project-resolve"><code>pkl project resolve</code></a>, <a href="#command-project-package"><code>pkl project package</code></a>, <a href="#command-download-package"><code>pkl download-package</code></a>, and <a href="#command-analyze-imports"><code>pkl analyze imports</code></a> commands support the following common options:</p>
 </div>
 <details id="allowed-modules">
 <summary class="title">--allowed-modules</summary>
@@ -1274,9 +1743,26 @@ Possible values:</p>
 <summary class="title">--cache-dir</summary>
 <div class="content">
 <div class="paragraph">
-<p>Default: <code>~/.pkl/cache</code><br>
-Example: <code>/path/to/module/cache/</code><br>
-The cache directory for storing packages.</p>
+<p>Example: <code>/path/to/module/cache/</code><br></p>
+</div>
+<div class="paragraph">
+<p>The cache directory for storing packages.</p>
+</div>
+<div class="paragraph">
+<p>If unset, defaults to the following locations:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><code>$XDG_CACHE_HOME/pkl</code></p>
+</li>
+<li>
+<p><code>$LOCALAPPDATA/pkl/Cache</code> (on Windows only)</p>
+</li>
+<li>
+<p><code>~/.cache/pkl</code> (if <code>$XDG_CACHE_HOME</code> and <code>$LOCALAPPDATA</code> are both unset)</p>
+</li>
+</ol>
 </div>
 </div>
 </details>
@@ -1349,7 +1835,7 @@ Any symlinks are resolved before this check is performed.</p>
 <p>Default: (none)<br>
 Example: <code>mySettings.pkl</code><br>
 File path of the Pkl settings file to use.
-If not set, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
+If not set, <code>~/.config/pkl/settings.pkl</code> on Unix or <code>%APPDATA%/pkl/settings.pkl</code> on Windows (or the legacy <code>~/.pkl/settings.pkl</code>), or defaults specified in the <code>pkl.settings</code> standard library module are used.</p>
 </div>
 </div>
 </details>
@@ -1361,14 +1847,6 @@ If not set, <code>~/.pkl/settings.pkl</code> or defaults specified in the <code>
 Example: <code>30</code><br>
 Duration, in seconds, after which evaluation of a source module will be timed out.
 Note that a timeout is treated the same as a program error in that any subsequent source modules will not be evaluated.</p>
-</div>
-</div>
-</details>
-<details>
-<summary class="title">-v, --version</summary>
-<div class="content">
-<div class="paragraph">
-<p>Display version information.</p>
 </div>
 </div>
 </details>
@@ -1420,6 +1898,52 @@ Hosts can be specified by name, IP address, or IP range using <a href="https://e
 </div>
 </div>
 </details>
+<details>
+<summary class="title">--http-rewrite</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: (none)<br>
+Example: <code>https://pkg.pkl-lang.org/=https://my.internal.mirror/</code><br>
+Replace outbound HTTP(S) requests from one URL with another URL.
+The left-hand side describes the source prefix, and the right-hand describes the target prefix.
+This option is commonly used to enable package mirroring.
+The above example will rewrite URL <code>https://pkg.pkl-lang.org/pkl-k8s/k8s@1.0.0</code> to <code>https://my.internal.mirror/pkl-k8s/k8s@1.0.0</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">--http-header</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: (none)<br>
+Example: <code>**=User-Agent: My User Agent</code><br></p>
+</div>
+<div class="paragraph">
+<p>Additional headers to add to outbound HTTP requests.</p>
+</div>
+<div class="paragraph">
+<p>The syntax is <code>&lt;glob pattern&gt;=&lt;header name&gt;:&lt;header value&gt;</code>, and any whitespace after the leading colon is trimmed.</p>
+</div>
+<div class="paragraph">
+<p>The glob pattern is used to match against the URLs of outbound HTTP calls, and the value is the header name and value to add.
+In the case of multiple matches, every header is added.</p>
+</div>
+<div class="paragraph">
+<p>To describe a prefix match, the <code>**</code> wildcard should be added to the pattern.
+For example, <code>https?://example.com/**</code> matches against every request to host <code>example.com</code>.</p>
+</div>
+</div>
+</details>
+<details>
+<summary class="title">--trace-mode</summary>
+<div class="content">
+<div class="paragraph">
+<p>Default: <code>compact</code><br>
+Specifies how <code>trace()</code> output is formatted.
+Possible options are <code>compact</code> and <code>pretty</code>.</p>
+</div>
+</div>
+</details>
 <div class="paragraph">
 <p>The <a href="#command-eval"><code>pkl eval</code></a>, <a href="#command-test"><code>pkl test</code></a>, <a href="#command-repl"><code>pkl repl</code></a>, <a href="#command-download-package"><code>pkl download-package</code></a>, and <a href="#command-analyze-imports"><code>pkl analyze imports</code></a> commands also take the following options:</p>
 </div>
@@ -1456,6 +1980,20 @@ Directory where the project lives.</p>
 </div>
 </details>
 </div>
+<div class="sect2">
+<h3 id="root-options"><a class="anchor" href="#root-options"></a><a class="link" href="#root-options">Root options</a></h3>
+<div class="paragraph">
+<p>The root <code>pkl</code> command supports the following options:</p>
+</div>
+<details>
+<summary class="title">-v, --version</summary>
+<div class="content">
+<div class="paragraph">
+<p>Display version information.</p>
+</div>
+</div>
+</details>
+</div>
 </div>
 </div>
 <div class="sect1">
@@ -1471,7 +2009,7 @@ Directory where the project lives.</p>
   <span class="hljs-property">species</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Pigeon&quot;</span>
   <span class="hljs-property">diet</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Seeds&quot;</span>
 <span class="hljs-punctuation">}</span>
-<span class="hljs-property">parrot</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-property">bird</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
+<span class="hljs-property">parrot</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span>bird<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span>
   <span class="hljs-property">species</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Parrot&quot;</span>
   <span class="hljs-property">diet</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;Berries&quot;</span>
 <span class="hljs-punctuation">}</span></code></pre>
@@ -1567,19 +2105,391 @@ The separator can be customized using the <code>--module-output-separator</code>
 </div>
 </div>
 <div class="sect1">
-<h2 id="repl"><a class="anchor" href="#repl"></a><a class="link" href="#repl">Working with the REPL</a></h2>
+<h2 id="cli-tools"><a class="anchor" href="#cli-tools"></a><a class="link" href="#cli-tools">Implementing CLI Tools</a></h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>To start a REPL session, run <code>pkl repl</code>:</p>
+<p>CLI tools can be implemented in Pkl by modules extending the <code>pkl:Command</code> module.
+With <code>pkl:Command</code>, you can define a script in Pkl that is executed by your shell, providing a better CLI experience.</p>
+</div>
+<div class="paragraph">
+<p>Regular evaluation requires use of <a href="../language-reference/index.html#resources" class="xref page">resources</a> like properties and evironment variables to provide parameters:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ pkl repl
-Welcome to Pkl 0.27.1.
-Type an expression to have it evaluated.
-Type :help or :examples for more information.
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ pkl eval script.pkl -p username=me -p password=password</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Commands provide a native, familiar CLI experience:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ pkl run script.pkl --username=admin --password=hunter2
+$ ./script.pkl --username=admin --password=hunter2</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Pkl commands have a few properties that distinguish them from standard module evaluation:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Users provide input to commands using familiar command line idioms, providing a better experience than deriving inputs from <a href="../language-reference/index.html#resources" class="xref page">resources</a> like external properties or environment variables.</p>
+</li>
+<li>
+<p>Commands can dynamically import modules when they are specified as command line options.</p>
+</li>
+<li>
+<p>Commands may write to standard output (via <code>output.text</code> or <code>output.bytes</code>) and the filesystem (via <code>output.files</code>) in the same evaluation.</p>
+</li>
+<li>
+<p>Command file output may write to any absolute path (not only relative to the <code>--multiple-file-output-path</code> option).</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Relative output paths are written relative to the current working directory (or <code>--working-dir</code>, if specified).</p>
+</li>
+<li>
+<p>Paths of output file are printed to the command&#8217;s standard error.</p>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+<div class="admonitionblock important">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-important" title="Important"></i>
+</td>
+<td class="content">
+Users of <code>pkl run</code> must be aware of the security implications of this behavior.
+Using <code>pkl eval</code> prevents accidental overwrites by not allowing absolute paths, but <code>pkl run</code> does not offer this protection.
+Commands may write to any path the invoking user has permissions to modify.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>Commands are implemented as regular modules and declare their supported command line flags and positional arguments using a class with annotated properties.</p>
+</div>
+<div class="sect2">
+<h3 id="defining-commands"><a class="anchor" href="#defining-commands"></a><a class="link" href="#defining-commands">Defining Commands</a></h3>
+<div class="paragraph">
+<p>Commands are defined by creating a module that extends <code>pkl:Command</code>:</p>
+</div>
+<div class="listingblock">
+<div class="title">my-tool.pkl</div>
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl%tested hljs" data-lang="pkl%tested">/// This doc comment becomes part of the command's CLI help!
+/// Markdown formatting is **allowed!**
+extends "pkl:Command"
 
-pkl&gt;</code></pre>
+options: Options <i class="conum" data-value="1"></i><b>(1)</b>
+
+class Options {
+  // Define CLI flags/arguments...
+}
+
+// Regular module code...</code></pre>
+</div>
+</div>
+<div class="colist arabic">
+<table>
+<tr>
+<td><i class="conum" data-value="1"></i><b>1</b></td>
+<td>Re-declaration of the <code>options</code> property&#8217;s type.</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>Like <code>pkl eval</code>, when a command completes without an evaluation error the process exits successfully (exit code 0).
+Commands can return a failure using <code>throw</code> (exit code 1), but otherwise may not control the exit code.</p>
+</div>
+<div class="paragraph">
+<p>Other than the differences listed above, commands behave like any other Pkl module.
+For example, there is no way to execute other programs or make arbitrary HTTP requests.
+If additional functionality is desired, <a href="../language-reference/index.html#external-readers" class="xref page">external readers</a> may be used to extends Pkl&#8217;s capabilities.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="command-options"><a class="anchor" href="#command-options"></a><a class="link" href="#command-options">Command Options</a></h3>
+<div class="paragraph">
+<p>Each property of a command&#8217;s options class becomes a command line option.
+Properties with the <code>local</code>, <code>hidden</code>, <code>fixed</code>, and/or <code>const</code> modifiers are not parsed as options
+A property&#8217;s doc comment, if present, becomes the corresponding option&#8217;s CLI help description.
+Doc comments are interpreted as Markdown text and formatted nicely when displayed to users.
+Properties must have <a href="../language-reference/index.html#type-annotations" class="xref page">type annotations</a> to determine how they are parsed.</p>
+</div>
+<div class="paragraph">
+<p>Properties may be <a href="../language-reference/index.html#annotations" class="xref page">annotated</a> to influence how they behave:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Properties annotated with <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/Command/Flag"><code>@Flag</code></a> become CLI flags named <code>--&lt;property name&gt;</code> that accept a value.</p>
+</li>
+<li>
+<p><code>Boolean</code> properties annotated with <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/Command/BooleanFlag"><code>@BooleanFlag</code></a> become CLI flags named <code>--&lt;property name&gt;</code> and <code>--no-&lt;property name&gt;</code> that result in <code>true</code> and <code>false</code> values, respectively.</p>
+</li>
+<li>
+<p><code>Int</code> (and type aliases of <code>Int</code>) properties annotated with <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/Command/CountedFlag"><code>@CountedFlag</code></a> become CLI flags named <code>--&lt;property name&gt;</code> that produce a value equal to the number of times they are present on the command line.</p>
+</li>
+<li>
+<p>Properties annotated with <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/Command/Argument"><code>@Argument</code></a> become positional CLI arguments and are parsed in the order they appear in the class.</p>
+</li>
+<li>
+<p>Properties with no annotation are treated the same as <code>@Flag</code> with no further customization.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Flag options may set a <code>shortName</code> property to define a single-character abbreviation (<code>-&lt;short name&gt;</code>).
+Flag abbreviations may be combined (e.g. <code>-a -b -v -v -q some-value</code> is equivalent to <code>-abvvq some-value</code>).</p>
+</div>
+<div class="admonitionblock caution">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-caution" title="Caution"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Flag names and short names may not conflict with <a href="#common-options">common options</a>.
+Future versions of Pkl may introduce additional common options and the names of these options will become forbidden for use in <code>pkl:Command</code>.
+Thus, any Pkl release that adds common options may introduce breaking changes for commands.</p>
+</div>
+<div class="paragraph">
+<p>While unfortunate, this behavior eliminates potentially dangerous or misleading ambiguities between Pkl-defined and user-defined options.</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>A <code>@Flag</code> or <code>@Argument</code> property&#8217;s type annotation determines how it is converted from the raw string value:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Type</th>
+<th class="tableblock halign-left valign-top">Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>String</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is used verbatim.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Char</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is used verbatim but must be exactly one character.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Boolean</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">True values: <code>true</code>, <code>t</code>, <code>1</code>, <code>yes</code>, <code>y</code>, <code>on</code></p>
+<p class="tableblock">False values: <code>false</code>, <code>f</code>, <code>0</code>, <code>no</code>, <code>n</code>, <code>off</code></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Number</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is parsed as an <code>Int</code> if possible, otherwise parsed as <code>Float</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Float</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is parsed as a <code>Float</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Int</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is parsed as a <code>Int</code>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Int8</code>, <code>Int16</code>, <code>Int32</code>, <code>UInt</code>, <code>UInt8</code>, <code>UInt16</code>, <code>UInt32</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is parsed as a <code>Int</code> and must be within the type&#8217;s range.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="../language-reference/index.html#union-types" class="xref page">Union</a> of <a href="../language-reference/index.html#string-literal-types" class="xref page">string literals</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is used verbatim but must match a member of the union.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>List&lt;Element&gt;</code>, <code>Listing&lt;Element&gt;</code>, <code>Set&lt;Element&gt;</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Each occurrence of the option becomes an element of the final value.</p>
+<p class="tableblock"><code>Element</code> values are parsed based on the above primitive types.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Map&lt;Key, Value&gt;</code>, <code>Mapping&lt;Key, Value&gt;</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Each occurrence of the option becomes an entry of the final value.</p>
+<p class="tableblock">Values are split on the first <code>"="</code> character; the first part is parsed as <code>Key</code> and the second as <code>Value</code>, both based on the above primitive types.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Pair&lt;First, Second&gt;</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Value is split on the first <code>"="</code> character; the first part is parsed as <code>First</code> and the second as <code>Second</code>, both based on the above primitive types.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>If a flag that accepts only a single value is provided multiple times, the last occurrence becomes the final value.</p>
+</div>
+<div class="paragraph">
+<p>Only a single positional argument accepting multiple values is permitted per command.</p>
+</div>
+<div class="paragraph">
+<p>A property with a <a href="../language-reference/index.html#nullable-types" class="xref page">nullable type</a> is optional and, if not specified on the command line, will have value <code>null</code>.
+Properties with default values are also optional.
+Type constraints are evaluated when the command is executed, so additional restrictions on option values are enforced at runtime.</p>
+</div>
+<div class="sect3">
+<h4 id="custom-option-conversion-and-aggregation"><a class="anchor" href="#custom-option-conversion-and-aggregation"></a><a class="link" href="#custom-option-conversion-and-aggregation">Custom Option Conversion and Aggregation</a></h4>
+<div class="paragraph">
+<p>A property may be annotated with any type if its <code>@Flag</code> or <code>@Argument</code> annotation sets the <code>convert</code> or <code>transformAll</code> properties.
+The <code>convert</code> property is a <a href="../language-reference/index.html#anonymous-functions" class="xref page">function</a> that overrides how <em>each</em> raw option value is interpreted.
+The <code>transformAll</code> property is a function that overrides how <em>all</em> parsed option values become the final property value.</p>
+</div>
+<div class="paragraph">
+<p>The <code>convert</code> and <code>transformAll</code> functions may return an <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/Command/Import" target="blank"><code>Import</code></a> value that is replaced during option parsing with the actual value of the module specified by its <code>uri</code> property.
+If <code>glob</code> is <code>true</code>, the replacement value is a <code>Mapping</code>; its keys are the <em>absolute</em> URIs of the matched modules and its values are the actual module values.
+When specifying glob import options on the command line, it is often necessary to quote the value to avoid it being interpreted by the shell.
+If the return value of <code>convert</code> or <code>transformAll</code> is a <code>List</code>, <code>Set</code>, <code>Map</code>, or <code>Pair</code>, each contained value (elements and entry keys/values) that are <code>Import</code> values are also replaced.</p>
+</div>
+<div class="admonitionblock important">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-important" title="Important"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>If an option has type <code>Mapping&lt;String, «some module type»&gt;</code> and should accept a single glob pattern value, the option&#8217;s annotation must also set <code>multiple = false</code> to override the default behavior of <code>Mapping</code> options accepting multiple values.
+Example:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-operator">@</span><span class="hljs-title class_">Flag</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-property">convert</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">it</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Import</span> <span class="hljs-punctuation">{</span> <span class="hljs-property">uri</span> <span class="hljs-operator">=</span> it; <span class="hljs-property">glob</span> <span class="hljs-operator">=</span> <span class="hljs-literal">true</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-property">multiple</span> <span class="hljs-operator">=</span> <span class="hljs-literal">false</span>
+<span class="hljs-punctuation">}</span>
+<span class="hljs-property">birds</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Mapping</span><span class="hljs-operator">&lt;</span><span class="hljs-title class_">String</span><span class="hljs-punctuation">,</span> <span class="hljs-title class_">Bird</span><span class="hljs-operator">&gt;</span></code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>If multiple glob patterns values should be accepted and merged, <code>transformAll</code> may be used to merge every glob-imported <code>Mapping</code>:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-operator">@</span><span class="hljs-title class_">Flag</span> <span class="hljs-punctuation">{</span>
+  <span class="hljs-property">convert</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation">(</span><span class="hljs-params">it</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Import</span> <span class="hljs-punctuation">{</span> <span class="hljs-property">uri</span> <span class="hljs-operator">=</span> it; <span class="hljs-property">glob</span> <span class="hljs-operator">=</span> <span class="hljs-literal">true</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-property">transformAll</span> <span class="hljs-operator">=</span>
+    <span class="hljs-punctuation">(</span><span class="hljs-params">values</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span> values<span class="hljs-punctuation">.</span><span class="hljs-title function_ invoke__">fold</span><span class="hljs-punctuation">(</span><span class="hljs-keyword">new</span> <span class="hljs-title class_">Mapping</span> <span class="hljs-punctuation">{</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span> <span class="hljs-punctuation">(</span><span class="hljs-params">result</span><span class="hljs-punctuation">,</span> <span class="hljs-params">element</span><span class="hljs-punctuation">)</span> <span class="hljs-punctuation">-&gt;</span>
+      <span class="hljs-punctuation">(</span>result<span class="hljs-punctuation">)</span> <span class="hljs-punctuation">{</span> ...element <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">)</span>
+<span class="hljs-punctuation">}</span>
+<span class="hljs-property">birds</span><span class="hljs-punctuation">:</span> <span class="hljs-title class_">Mapping</span><span class="hljs-operator">&lt;</span><span class="hljs-title class_">String</span><span class="hljs-punctuation">,</span> <span class="hljs-title class_">Bird</span><span class="hljs-operator">&gt;</span></code></pre>
+</div>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="subcommands"><a class="anchor" href="#subcommands"></a><a class="link" href="#subcommands">Subcommands</a></h3>
+<div class="paragraph">
+<p>Like many other command line libraries, <code>pkl:Command</code> allows building commands into a hierarchy with a root command and subcommands:</p>
+</div>
+<div class="listingblock">
+<div class="title">my-tool.pkl</div>
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl%tested hljs" data-lang="pkl%tested">extends "pkl:Command"
+
+command {
+  subcommands {
+    import("subcommand1.pkl")
+    import("subcommand2.pkl")
+    for (_, subcommand in import*("./subcommands/*.pkl")) {
+      subcommand
+    }
+  }
+}</code></pre>
+</div>
+</div>
+<div class="listingblock">
+<div class="title">subcommand1.pkl</div>
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl%tested hljs" data-lang="pkl%tested">extends "pkl:Command"
+
+import "my-tool.pkl"
+
+parent: `my-tool` <i class="conum" data-value="1"></i><b>(1)</b>
+
+// Regular module code...</code></pre>
+</div>
+</div>
+<div class="colist arabic">
+<table>
+<tr>
+<td><i class="conum" data-value="1"></i><b>1</b></td>
+<td>Optional; asserts that this is a subcommand of <code>my-tool</code> and simplifies accessing properties and options of the parent command</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>Each element of <code>subcommands</code> must have a unique value for <code>command.name</code>.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="testing-commands"><a class="anchor" href="#testing-commands"></a><a class="link" href="#testing-commands">Testing Commands</a></h3>
+<div class="paragraph">
+<p>Command modules are normal Pkl modules, so they may be imported and used like any other module.
+This is particularly helpful when testing commands, as the command&#8217;s <code>options</code> and <code>parent</code> properties can be populated by test code.</p>
+</div>
+<div class="paragraph">
+<p>Testing the above command and subcommand might look like this:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl%tested hljs" data-lang="pkl%tested">amends "pkl:test"
+
+import "my-tool.pkl"
+import "subcommand1.pkl"
+
+examples {
+  ["Test my-tool"] {
+    (`my-tool`) {
+      options {
+        // Set my-tool options here...
+      }
+    }.output.text
+  }
+  ["Test subcommand1"] {
+    (subcommand1) {
+      parent { // this amends `my-tool`
+        options {
+          // Set my-tool options here...
+        }
+      }
+      options {
+        // Set subcommand options here...
+      }
+    }.output.text
+  }
+}</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="commands-as-standalone-scripts"><a class="anchor" href="#commands-as-standalone-scripts"></a><a class="link" href="#commands-as-standalone-scripts">Commands as standalone scripts</a></h3>
+<div class="paragraph">
+<p>On *nix platforms, Pkl commands can be configured to run as standalone tools that can be invoked without the <code>pkl run</code> command.
+To achieve this, the command file must be marked executable (i.e. <code>chmod +x my-tool.pkl</code>) and a <a href="https://en.wikipedia.org/wiki/Shebang_(Unix)">shebang comment</a> must be added on the first line of the file:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-pkl%parsed hljs" data-lang="pkl%parsed">#!/usr/bin/env -S pkl run</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -1589,10 +2499,89 @@ pkl&gt;</code></pre>
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-The Java executable is named <code>jpkl</code>.
+The <code>-S</code> flag for <code>env</code> is required on Linux systems due to a limitation of shebang handling in the Linux kernel.
+While not required on other *nix platforms like macOS, but it should be included for compatibility.
 </td>
 </tr>
 </table>
+</div>
+<div class="sect3">
+<h4 id="shell-completion"><a class="anchor" href="#shell-completion"></a><a class="link" href="#shell-completion">Shell Completion</a></h4>
+<div class="paragraph">
+<p>Like with Pkl&#8217;s own CLI, <a href="#command-shell-completion">shell completions</a> can be generated for standalone scripts.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell"># Generate shell completion script for bash
+./my-tool.pkl shell-completion bash
+
+# Generate shell completion script for zsh
+./my-tool.pkl shell-completion zsh</code></pre>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="customizing-completion-candidates"><a class="anchor" href="#customizing-completion-candidates"></a><a class="link" href="#customizing-completion-candidates">Customizing Completion Candidates</a></h4>
+<div class="paragraph">
+<p><code>@Flag</code> and <code>@Argument</code> annotations may specify the <code>completionCandidates</code> to improve generated shell completions.</p>
+</div>
+<div class="paragraph">
+<p>Valid values include:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>A <code>Listing&lt;String&gt;</code> of literal string values to offer for completion.</p>
+</li>
+<li>
+<p>The literal string <code>"path"</code>, which offers local file paths for completion.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Options with a string literal union type implicitly offer the members of the union as completion candidates.</p>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="flag-name-ambiguities"><a class="anchor" href="#flag-name-ambiguities"></a><a class="link" href="#flag-name-ambiguities">Flag name ambiguities</a></h3>
+<div class="paragraph">
+<p>It is possible for commands to define flags with names or short names that collide with Pkl&#8217;s own command line options.
+To avoid ambiguity in parsing these options, all flags for Pkl itself (e.g. <code>--root-dir</code>) must be placed before the root command module&#8217;s URI.
+Command authors are encouraged to avoid overlapping with Pkl&#8217;s built-in flags, but this may not always be feasible, especially for single-character abbreviated names.</p>
+</div>
+<div class="paragraph">
+<p>This imposes a limitation around <a href="#commands-as-standalone-scripts">standalone commands</a> that prevents users from customizing Pkl evaluator options when they are invoked.
+There are two recommended workarounds for this limitation:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Use a <code>PklProject</code> to define evaluator settings instead of doing so on the command line.</p>
+</li>
+<li>
+<p>If the command line must be used, switch to invoking via <code>pkl run [&lt;flags&gt;] [&lt;root command module&gt;]</code>.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="repl"><a class="anchor" href="#repl"></a><a class="link" href="#repl">Working with the REPL</a></h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>To start a REPL session, run <code>pkl repl</code>:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ pkl repl
+Welcome to Pkl 0.33.1.
+Type an expression to have it evaluated.
+Type :help or :examples for more information.
+
+pkl&gt;</code></pre>
+</div>
 </div>
 <div class="sect2">
 <h3 id="loading-modules"><a class="anchor" href="#loading-modules"></a><a class="link" href="#loading-modules">Loading Modules</a></h3>
@@ -1750,17 +2739,45 @@ it works as follows:</p>
 <p>The Pkl settings file allows to customize the CLI experience.</p>
 </div>
 <div class="paragraph">
-<p>A settings file is a Pkl module amending the <code>pkl.settings</code> standard library module.
-Its default location is <code>~/.pkl/settings.pkl</code>.
-To use a different settings file, set the <code>--settings</code> command line option, for example <code>--settings mysettings.pkl</code>.
-To enforce default settings, use <code>--settings pkl:settings</code>.
-The settings file is also honored by (and configurable through) the Gradle plugin and <code>CliEvaluator</code> API.</p>
+<p>A settings file is a Pkl module amending the <code>pkl.settings</code> standard library module.</p>
+</div>
+<div class="paragraph">
+<p>Unless configured explicitly, Pkl will look in the following locations:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><code>$XDG_CONFIG_HOME/pkl/settings.pkl</code></p>
+</li>
+<li>
+<p><code>%APPDATA%/pkl/settings.pkl</code> (on Windows only)</p>
+</li>
+<li>
+<p><code>~/.config/pkl/settings.pkl</code></p>
+</li>
+<li>
+<p>Subdirectory <code>pkl/settings.pkl</code> within one of the paths described by <code>$XDG_CONFIG_DIRS</code></p>
+</li>
+<li>
+<p><code>/etc/xdg/pkl/settings.pkl</code></p>
+</li>
+<li>
+<p><code>~/.pkl/settings.pkl</code> (legacy location used by Pkl 0.32 and lower)</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>To use a different settings file, set the <code>--settings</code> command line option, for example <code>--settings mysettings.pkl</code>.
+To enforce default settings, use <code>--settings pkl:settings</code>.</p>
+</div>
+<div class="paragraph">
+<p>The settings file is also honored by (and configurable through) the Gradle plugin and <code>CliEvaluator</code> API.</p>
 </div>
 <div class="paragraph">
 <p>Here is a typical settings file:</p>
 </div>
 <div class="listingblock">
-<div class="title">~/.pkl/settings.pkl</div>
+<div class="title">~/.config/pkl/settings.pkl</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">amends</span> <span class="hljs-string">&quot;pkl:settings&quot;</span> <i class="conum" data-value="1"></i><b>(1)</b>
 
@@ -1784,7 +2801,7 @@ Other supported values are <code>System</code>, <code>GoLand</code>, <code>TextM
 <p>With the above settings file in place, <kbd>Cmd</kbd>+Double-clicking a source code link in a stack trace opens the corresponding file in IntelliJ IDEA at the correct location.</p>
 </div>
 <div class="paragraph">
-<p>To learn more about available settings, see <a href="https://pkl-lang.org/package-docs/pkl/0.27.1/settings/">pkl.settings</a>.</p>
+<p>To learn more about available settings, see <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/settings/">pkl.settings</a>.</p>
 </div>
 </div>
 </div>
@@ -1792,7 +2809,7 @@ Other supported values are <code>System</code>, <code>GoLand</code>, <code>TextM
 <h2 id="ca-certs"><a class="anchor" href="#ca-certs"></a><a class="link" href="#ca-certs">CA Certificates</a></h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>When making TLS requests, Pkl comes with its own set of <a href="https://github.com/apple/pkl/tree/0.27.1/pkl-commons-cli/src/main/resources/org/pkl/commons/cli/commands">CA certificates</a>.
+<p>When making TLS requests, Pkl comes with its own set of <a href="https://github.com/apple/pkl/tree/0.33.1/pkl-commons-cli/src/main/resources/org/pkl/commons/cli/commands">CA certificates</a>.
 These certificates can be overridden via either of the two options:</p>
 </div>
 <div class="ulist">
@@ -1801,13 +2818,38 @@ These certificates can be overridden via either of the two options:</p>
 <p>Set them directly via the CLI option <code>--ca-certificates &lt;path&gt;</code>.</p>
 </li>
 <li>
-<p>Add them to a directory at path <code>~/.pkl/cacerts/</code>.</p>
+<p>Add them to a user directory.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
+<p>If CA certificates are not explicitly configured, Pkl will look in the following locations:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><code>$XDG_CONFIG_HOME/pkl/cacerts</code></p>
+</li>
+<li>
+<p><code>%APPDATA%/pkl/cacerts</code> (on Windows only)</p>
+</li>
+<li>
+<p><code>~/.config/pkl/cacerts</code></p>
+</li>
+<li>
+<p>Subdirectory <code>pkl/cacerts</code> within one of the paths described by <code>$XDG_CONFIG_DIRS</code></p>
+</li>
+<li>
+<p><code>/etc/xdg/pkl/cacerts</code></p>
+</li>
+<li>
+<p><code>~/.pkl/cacerts</code> (legacy location used by Pkl 0.32 and lower)</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
 <p>Both these options will <strong>replace</strong> the default CA certificates bundled with Pkl.<br>
-The CLI option takes precedence over the certificates in <code>~/.pkl/cacerts/</code>.<br>
+The CLI option takes precedence over the certificates in the cacerts directory.<br>
 Certificates need to be X.509 certificates in PEM format.</p>
 </div>
 </div>
@@ -1909,9 +2951,19 @@ Pkl follows the rules described in <a href="https://about.gitlab.com/blog/2021/0
 </main>
 </div>
 <footer class="footer">
-  <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+  <div class="footer-content">
+    <p>Copyright © 2024-2025 Apple Inc. All rights reserved.</p>
+    <div class="theme-selector">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select" class="theme-dropdown">
+        <option value="system">💻 System</option>
+        <option value="light">☀️ Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+    </div>
+  </div>
 </footer>
-<script src="../../../_/js/site.js"></script>
+<script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
 <script src="../../../_/js/site-support.js"></script>
 <script async src="../../../_/js/vendor/highlight.js"></script>
 <script async src="../../../_/js/vendor/tabs.js"></script>

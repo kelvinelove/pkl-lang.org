@@ -1,0 +1,28 @@
+{
+  "knownVersions": [
+    {
+      "text": "1.8.1",
+      "href": "../../../../1.8.1/plugins/inputs/Jolokia2AgentInput/index.html"
+    },
+    {
+      "text": "1.8.0",
+      "href": "../../../../1.8.0/plugins/inputs/Jolokia2AgentInput/index.html"
+    },
+    {
+      "text": "1.7.0",
+      "href": "../../../../1.7.0/plugins/inputs/Jolokia2AgentInput/index.html"
+    },
+    {
+      "text": "1.6.0",
+      "href": "../../../../1.6.0/plugins/inputs/Jolokia2AgentInput/index.html"
+    },
+    {
+      "text": "1.5.0",
+      "href": "../../../../1.5.0/plugins/inputs/Jolokia2AgentInput/index.html"
+    },
+    {
+      "text": "1.4.0",
+      "href": "../../../../1.4.0/plugins/inputs/Jolokia2AgentInput/index.html"
+    }
+  ]
+}
